@@ -8,7 +8,7 @@
 
 ## Overview
 
-The **Mud Nuns** — formally *The Sisters of the Undulating Graces* — are an illegal barefoot order of mendicant women who believe divinity resides in all parts of life, including sweat, soot, and labor. They hold that purity is a lie of the privileged. 
+The **Mud Nuns** — formally *The Sisters of the Undulating Graces* — are an illegal barefoot order of mendicant women (and one male Goliath) who believe divinity resides in all parts of life, including sweat, soot, and labor. They hold that purity is a lie of the privileged.
 
 Their activities blur the line between charity, espionage, spirituality, and organized crime. They maintain trade routes for smuggled identities and safe passage for the persecuted, bribe officials to look away, and rob nobles whose feasts could feed a district.
 
@@ -37,7 +37,13 @@ The Mud Nuns follow three intertwined doctrines collectively known as **The Undu
 
 Few congregations live as rough as the Mud Nuns. Their theology is survival, only a notch more civilized than the city’s cutthroat alleys. In times of plenty, they share the graces, letting divinity flow like a tide of blessings through the lower wards. When times are harsh, they grow... pragmatic.
 
-On a good day there may be roast chestnuts, wine, musicians and enough saffron in the rice to make a visiting Seeker inquire, rather pointedly, how many days' worth of plain lentils that would have bought. The Sisters know to the day. They eat an awful lot of lentils.
+Every so often the Sisters come into a windfall and, even after asking around the Pots, can't find an obvious use for what's left. On these occasions they've been known to throw some absolutely wild parties. Sometimes a whole neighbourhood needs cheering up. After a particularly vicious crackdown it can do wonders for people's hopes to see half the street out dancing and discover just how many of their friends are still around.
+
+Sometimes Sister Dominic just has a really good idea.
+
+There may be roast chestnuts, wine, musicians and enough saffron in the rice to make a visiting Seeker inquire, rather pointedly, how many days' worth of plain lentils that would have bought. The Sisters know to the day. They eat an awful lot of lentils.
+
+It took the harbour pilots till well after sunrise to get the second orchestra down off the drawbridge.
 
 A Sister who insists on denying herself every luxury is cutting the top off the curve. Enjoy the good wine while it's going. Mind you don't develop a taste for it that spoils the water for you.
 
@@ -94,6 +100,22 @@ The Inner Council is built from a horizontal cell structure: Every member organi
 
 ### Sister Demorah, the Ledger-Hand
 A late middle-aged Tiefling, Demorah is pragmatic and deeply committed to the cause. She's the Sisterhood’s strategist and chief logistics officer. It’s said she never enters a room without ten exits mapped. If the Inner Council is the heart, Demorah is the pulse. Demorah organizes the meetings of the Inner council, setting rotating dates and places for the meetings, and making sure to know just enough to do her job well, and too little to be irreplaceable.
+
+### Sister Elikainu
+
+Sister Elikainu is a Goliath and the only male Sister in the Order. He was very young when he was snatched from his parents and smuggled into the City to be sold as a slave to somebody who fancied raising a Goliath bodyguard. The Sisters liberated him along with a great deal of other "property" and went to considerable trouble to find him a home.
+
+Elikainu was under the impression they'd found him one.
+
+He turned up at every little lecture the turmeric Sisters gave down by the harbour, where they taught the young and poor to read and write. When the lesson was over he'd help pack up the slates, take one end of the bench and follow the Sisters home. He wanted to be a Mud Nun. He was relentless.
+
+One of his earliest surviving exercises in penmanship is a list of all the reasons he'd been given why he couldn't be one. He'd left a good wide margin on the right for his replies.
+
+By the time the matter reached the Inner Council, the old ladies were rather curious about a few of the answers themselves. Male, female, was that the point? The Undulation of the Graces had put this child in their care and he'd made his wishes abundantly clear. If he was happy to be called Sister, live with the Sisters and do what was expected of any other Sister, why on earth shouldn't he?
+
+The Order remains almost exclusively female. Should a brotherhood wish to embrace the Undulation of the Graces, more power to them. The Inner Council feel they have quite enough on their hands keeping track of the younger adepts when all they're chasing is forks. Imagine adding sex to the mix.
+
+Sister Elikainu has been kind enough to point out a flaw in this reasoning.
 
 ---
 
