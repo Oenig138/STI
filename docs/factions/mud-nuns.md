@@ -37,10 +37,14 @@ The Mud Nuns follow three intertwined doctrines collectively known as **The Undu
 
 Few congregations live as rough as the Mud Nuns. Their theology is survival, only a notch more civilized than the city’s cutthroat alleys. In times of plenty, they share the graces, letting divinity flow like a tide of blessings through the lower wards. When times are harsh, they grow... pragmatic.
 
+On a good day there may be roast chestnuts, wine, musicians and enough saffron in the rice to make a visiting Seeker inquire, rather pointedly, how many days' worth of plain lentils that would have bought. The Sisters know to the day. They eat an awful lot of lentils.
+
+A Sister who insists on denying herself every luxury is cutting the top off the curve. Enjoy the good wine while it's going. Mind you don't develop a taste for it that spoils the water for you.
+
 ### Doctrine of Illusion
 > *"What fattens the ego, starves the soul."*
 
-Wealth, nobility, and law are illusions, temporary states mistaken for the deeper truth of the world’s order. A Sister seeks to see through these glamours to glimpse the sacred beneath the grime. They reject all separation between sacred and worldly work. A Sister may bandage a wound, bribe a guard to look the other way as she smuggles out a runaway slave, or slit a tyrant’s purse. Morality or legality are illusions. The only thing that counts is to facilitate the Undulation of Grace.
+Wealth, nobility, and law are illusions, temporary states mistaken for the deeper truth of the world’s order. A Sister seeks to see through these glamours to glimpse the sacred beneath the grime. They reject all separation between sacred and worldly work. A Sister may bandage a wound, bribe a guard to look the other way as she smuggles out a runaway slave, or slit a tyrant’s purse. A perfectly legal eviction can leave a family sleeping in the rain. A sufficiently talented forger can establish to the satisfaction of the courts that they own the building.
 
 ### Doctrine of Redistribution
 > *"Wealth is stagnation. Stagnation rots. Rot spreads."*
@@ -64,6 +68,14 @@ All Pots are funded through "liberative" operations and black-market sales of li
 
 At age forty, a Sister retires from larceny and dons the **turmeric robes**, becoming a teacher, mediator, and spokesperson, dealing with crime lords as well as street urchins. Those few who reach sixty have the choice to lay aside the turmeric robes for **white robes**, joining the **Inner Council**, which handles disputes, faith, and the long-term strategy of the sisterhood.
 
+That's how the Sisters explain it to the novices. Ask who actually runs the Copper Pot down by the fish market and they'll refer you to a widowed fish merchant who has never taken vows, is a devout parishioner in quite another faith and would appreciate it if people stopped calling her Sister.
+
+Bodily strength waxes and wanes too. A barefoot Sister whose feet hurt gets boots. When Sister Elva could no longer manage the stairs to her kitchen, the Sisters negotiated an exchange of premises with the chandlery downstairs. To this day the landlord collects rent from a chandler who died nine years ago. Sometimes a Sister needs looking after for the rest of her life. There's always room in a Pot.
+
+The novices are taught to tell the truth, keep their word and be consistent in their dealings. The old ladies are quite strict about this. It can take a Sister the better part of forty years to look around at the women who raised her and realize what a load of poppycock they've been teaching her. The trick is to live with the fact that they meant every word of it. That's about when they'll start measuring you for the turmeric.
+
+Take the matter of a frightened novice who's given her word to keep a confidence, lied through her teeth to a grieving mother and come to you in tears because she can't see how she could have done otherwise. She'll want to know whether she did the right thing. If you've got an answer ready before you've heard what became of the daughter, you can probably wait a few more years for the turmeric.
+
 ### The Inner Council
 
 > *"The Seekers are pressuring Magistrate Hollis. Do we have leverage to keep her from signing arrest warrants? What about blackmail?"*
@@ -73,6 +85,8 @@ At age forty, a Sister retires from larceny and dons the **turmeric robes**, bec
 These old ladies carry the cost of years of resistance written on their bodies. Scars and limps, one eye missing, hands shaking, an elderly lady compulsively chews some substance, an old habit she caught back when she was 30 and never stopped since it helps her sleep. They look absolutely vicious and mean, even though they're probably the least violent people you ever met (not necessarily *nice* or *peaceful*, but they've lived in service of the Order their entire lives, saved and bettered thousands of lives).
 
 They've been arrested, tortured for information they didn't give, watched friends break under interrogation and had to decide whether to cut them out or risk the whole network. Their meetings are more like war councils and less like a pious gathering of cardinals. This council is the people who carry the moral weight of all the names they remember, and are willing to carry even more. You don't get white robes at sixty just for showing up.
+
+You'd be hard pressed to pick a holy woman out of the lot. Sister Demorah once spent the better part of a night at the bedside of a dying customs inspector, holding his hand and saying the prayers for the dying and taking down a letter to his estranged son. She'd been blackmailing the old bastard for eleven years. He'd asked for her by name.
 
 When they tell younger sisters "no Fork Raids," it is because they know exactly how fast mischief becomes massacre. They're remembering the crackdown of '98 when a Fork Raid went wrong, guards stormed three Pots, seventeen sisters were arrested and eight never came back. The young nuns think the elders don't understand and are just being controlling killjoys. The elders understand all too well.
 
@@ -131,9 +145,19 @@ To the older sisters, the Fork raids aren't just a charming quirk of raising a g
 
 ## The Seekers of Penitence
 
-The Mud Nuns' heretical origin ensures persecution by nearly every established faith. Their oldest enemies are the **Seekers of Penitence**, an order of ascetics preaching purification through transformation of the ego. They are thematically opposite of the Mud Nuns, but also the order from which the Three Pillars originally came.
+The Mud Nuns' heretical origin ensures persecution by nearly every established faith. Their oldest enemies are the **Seekers of Penitence**, an order of ascetics preaching purification through transformation of the ego. The Three Pillars originally took their vows among the Seekers.
 
 The Seekers believe the Mud Nuns are heirs of a Hag Coven who corrupted doctrine, stole relics for dark rituals, and spread chaos to weaken the city’s spiritual defenses.
+
+Both orders hold that we're bound to one another. In the old language of alignment, the Seekers are Lawful and the Mud Nuns Chaotic. A Seeker wants the obligations of the well fed to the hungry written into law, binding on the Duke as much as on the baker, enforceable long after a kindly magistrate has been succeeded by a complete arsehole.
+
+> “A hungry man shouldn't have to hope a kind woman happens to walk down his street. He should have a claim on his neighbours which they're obliged to honour.”
+>
+> “He had such a claim last winter. I helped him fill out the forms. He died in March.”
+
+During the Tabaxi Purge, the Seekers sheltered arrested Tabaxi and brought enough pressure to bear on the Duke to have the watch called off. It took them two days. The Mud Nuns spent those two days getting people out.
+
+The Seekers can rightfully claim that their standing at court prevented the ethnic cleansing of the Tabaxi from the City. The Sisters have an equally good case that the Seekers spend most of the year propping up the very regime they occasionally have to rein in. After all, who trained the watch?
 
 ### The Accords of Ascension
 Foundational creeds of the Seekers:
@@ -178,7 +202,7 @@ To the Seekers, the Mud Nuns are not just heretics against order and solidarity,
 No regular **D&D deity** is provided for the Sisters of the Undulating Graces. This keeps the concept portable to any campaign setting.
 
 ### Example Character
-**[Sister Garra](../character_concepts/sister-garra.md)**: a Tabaxi Trickster Cleric with the *Mud Nun* background, struggling with her love for small luxuries and her fear of soon having to take the turmeric robes.
+**[Sister Garra](../character_concepts/sister-garra.md)**: a Tabaxi Trickster Cleric with the *Mud Nun* background, who can get just about anybody out of the City and is having considerable trouble getting herself out of the turmeric robes she's due to take at forty.
 
 ### Mud Nun Background
 A homebrew variant of the *Scribe* background (2024 rules):

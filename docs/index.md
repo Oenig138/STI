@@ -245,7 +245,7 @@
        alt="Sister Garra, Tabaxi Trickster Cleric" loading="lazy">
   <span class="name" id="name-sister-garra">Sister Garra</span>
   <figcaption id="cap-sister-garra">
-    Tiny Tabaxi of the illegal slum order the Mud Nuns. Smuggles refugees, redistributes wealth, leaves receipts of 'karma rebalanced.' Racing middle age while the order pressures her to retire to the scholarly turmeric robe.
+    Tiny Tabaxi of the illegal slum order the Mud Nuns. Smuggles refugees, redistributes wealth, leaves receipts of 'karma rebalanced.' Turns forty in a few months. By her reckoning, that leaves her very little time to find a way out of the turmeric robe.
   </figcaption>
   <a href="character_concepts/sister-garra" aria-labelledby="name-sister-garra cap-sister-garra"></a>
 </figure>

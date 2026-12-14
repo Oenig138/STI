@@ -4,7 +4,7 @@
 
 > *"By my count, this feast they're throwing us could feed twenty-three for a week. Give me your Bag of Holding. Now."*
 
-**Tiny Tabaxi of the illegal slum order the Mud Nuns. Smuggles refugees, redistributes wealth, leaves receipts of 'karma rebalanced.' Racing middle age while the order pressures her to retire to the scholarly turmeric robe.**
+**Tiny Tabaxi of the illegal slum order the Mud Nuns. Smuggles refugees, redistributes wealth, leaves receipts of 'karma rebalanced.' Turns forty in a few months. By her reckoning, that leaves her very little time to find a way out of the turmeric robe.**
 
 ---
 
@@ -20,12 +20,12 @@
     **At the Table**
     
     * The uncompromising Robin Hood conscience of the party, redistributes material goods with holy fervor and bureaucratic precision
-    * Intense and decisive, struggles with short attention span and a flaring, decidedly unclerical temper
+    * Intense and decisive, easily distracted and very generous with other people's time
     * Compulsively counts things of relevance for her mission and records it in her ledger
     
     **Backstory (Short Form)**
     
-    Garra was five when the Tabaxi Purge burned two buildings to ash and deported her commune in the Lower Wards. Orphaned, she fled to Sister Nadya of the mendicant barefoot order the Mud Nuns, who taught her to channel her rage for holy purposes. Now at 39, she runs the Dockyard Corridor of the Copper Pot network, smuggling persecuted Tabaxi out before the inevitable next crackdown. She's racing against the turmeric robe while her mentor has gone silent just as the Seekers of Penitence escalate their attacks.
+    Garra was five when the Tabaxi Purge burned two buildings to ash and deported her commune in the Lower Wards. She was taken in by Sister Nadya of the mendicant barefoot order the Mud Nuns, who taught her to channel her rage for holy purposes. Now at 39, she runs the Dockyard Corridor of the Copper Pot network, smuggling persecuted Tabaxi out before the inevitable next crackdown. She's racing against the turmeric robe while her mentor has gone silent just as the Seekers of Penitence escalate their attacks.
     
     **Playing Sister Garra**
     
@@ -61,7 +61,7 @@
     
     Divinity pervades all things, so the divine is also in filth and struggle. To seek purity is a lie of those who seek to segment the world. Their chants mix prayer with bargaining, their temples are soup lines.
     
-    Older Nuns wear turmeric robes, signifying their redistribution days are behind them. Instead, they teach, negotiate and run the order's various hideouts (called "pots") around the city.
+    At forty, Nuns wear turmeric robes, signifying their burglary days are behind them. Instead, they teach, negotiate and run the order's various hideouts (called "pots") around the city.
     
     The Mud Nuns broke from the older order Seekers of Penitence many years ago. Recently, the conflict has escalated into a religious turf war.
 	
@@ -76,20 +76,22 @@
     Her Cleric spell Spiritual Weapon is "The Humbler," a huge traditional ladle the Mud sisters have summoned for generations to keep order in soup lines and correct bullies. It gives bad people a good solid thwack, but also serves as a spectral billboard the sisters summon high in the air in the slums, signalling that food is ready. 
     
     **Cat traits**
-	Garra struggles with mundane indulgences. On her rare days off, she typically curls up in a warm place like a house cat for hours, preferring to not think too hard about if this counts as "stagnation". When heisting in rich mansions, her big obstacle isn't magic traps but luxurious feather beds she must try a little longer than necessary, rationalizing it as "meditating on the illusion of comfort." She's also not strictly vegetarian like the other nuns, but hides it well. It's her little shameful secret. 
+	Garra struggles with mundane indulgences. On her rare days off, she typically curls up in a warm place like a house cat for hours, preferring to not think too hard about if this counts as "stagnation". When heisting in rich mansions, her big obstacle isn't magic traps but luxurious feather beds she must try a little longer than necessary, rationalizing it as "meditating on the illusion of comfort." She's also not strictly vegetarian like the other nuns, and has a standing arrangement with a fishmonger who can be relied upon to keep his mouth shut.
+
+	Nadya once had to listen to Garra confess to having spent the better part of an hour in a feather bed. Had she taken the bed with her? No. Had she gone back for another nap? No. "Well, for pity's sake, girl, that was three weeks ago. You're still lugging the bloody thing around."
 	
 	Tabaxi raise young communally. Biological parents matter less than the whole community. Every kitten belongs to everyone. This means every Tabaxi in the city is kin to Garra. She's viciously protective, tracks their wellbeing and intervenes when it's threatened.
 	
     **Psychology**
-	Garra carries a ledger and compulsively tracks balances: what was taken, gold values, distributions. She keeps statistics of all kinds. It's how she maintains control in a world that proved she had none. She couldn't stop the Purge, save her parents, prevent deportations. But she can count, record, create order through documentation. 
+	Garra carries a ledger and compulsively tracks balances: what was taken, gold values, distributions. She keeps statistics of all kinds. For twenty years she wrote to people who couldn't or wouldn't account for two passengers on a ship. If anybody ever comes asking Garra what became of someone in her care, she intends to have an answer. Whether she'll give it depends on who's asking.
 	
 	Her tendency to get sidetracked goes deeper than just comfy beds. While deeply committed to her order, she struggles with attention span and focus. This is why she dreads the turmeric robes and cerebral duties.
     
-	Garra's rage erupts when someone calls her "cute," when a merchant says "little one" or "sweetheart," when nobles explain how the poor just need to work harder, when anyone treats her size, species, or gender as reason not to take her seriously. Her tail goes rigid, pupils dilate, and she says something so cutting it takes three seconds for them to realize they've been filleted. She isn't very intimidating but throws excellent hissy fits.
+	Garra has very little patience with people who can afford to wait on somebody else's behalf. Her tail goes rigid, pupils dilate, and she becomes exquisitely courteous.
 	
-	Five minutes later she's apologizing profusely for eating grilled sea bass, claiming tabaxi are obligate carnivores. She is hyperaware of her "shameful" indulgences (luxury beds, eating fish, curling up like a house cat) and feels guilty about them.
+	"Of course, Your Worship. Thursday would be perfectly convenient. Shall I tell the family to remain homeless until Thursday morning, or would you prefer Thursday afternoon?"
 	
-	She doesn't connect these moments. The rage just is. She'd be baffled if someone said she has an anger problem. "I don't have an anger problem. I have a problem with people being smug, condescending, unwiped assholes who need a bump with the Humbler."
+	Mind you, by the time you've finished explaining why you need your wagon on Thursday, she's volunteered it, your spare bedroom and most of your afternoon. She'd give you the shirt off her back. She's genuinely taken aback when you point out that you're still wearing yours.
 		
     ### Character Traits Summary
     
@@ -99,7 +101,7 @@
     
     **Bonds:** Sister Nadya taught me all I know. I will find her.
     
-    **Flaws:** Compulsive counter, struggles with desire for comfort
+    **Flaws:** Compulsive counter, volunteers other people, feels guilty about enjoying herself
 	
 	---
 		
@@ -111,11 +113,11 @@
 	---
 	
 	### The Seekers' Complexity
-	[The Seekers of Penitence](../factions/mud-nuns.md) are a powerful religious order in the city, and ultimately were the ones who stopped the Purge. After two days, they issued declarations about "the sanctity of all souls," pressured the Duke to call off the watch, sheltered arrested Tabaxi until tensions cooled. Grand Master Syphone condemned the "unnecessary brutality." But they arrived after Garra was orphaned and her parents were shipped nowhere. They had power to prevent it but didn't act until violence became politically embarrassing.
+	[The Seekers of Penitence](../factions/mud-nuns.md) are a powerful religious order in the city, and ultimately were the ones who stopped the Purge. After two days, they issued declarations about "the sanctity of all souls," pressured the Duke to call off the watch, sheltered arrested Tabaxi until tensions cooled. Grand Master Syphone condemned the "unnecessary brutality." They had the ear of the Duke, seats on the City Council and a good many former Brothers and Sisters on the bench. They arrived after Garra was orphaned and her parents were shipped nowhere. Garra has never had a satisfactory answer to the question of what took them two days.
 	
-	Still, Garra can't hate them like her younger sisters do. She can't pretend they're pure evil when Tabaxi are alive because they intervened. But she can't forgive them for waiting until after the purge to decide Tabaxi lives mattered. "You rescued many of my kind," she once told a Seeker monk trying to arrest her. "They are alive today thanks to you, so I can't hate you even if you persecute us now. If things were different, I may have been a Seeker. Even so, I am what I am, and would not have it otherwise." Then she escaped through a window.
+	Still, Garra can't hate them like her younger sisters do. She can't pretend they're pure evil when Tabaxi are alive because they intervened. But she can't forgive them for taking two days to decide Tabaxi lives mattered. "You rescued many of my kind," she once told a Seeker monk trying to arrest her. "They are alive today thanks to you, so I can't hate you even if you persecute us now. If things were different, I may have been a Seeker. Even so, I am what I am, and would not have it otherwise." Then she escaped through a window.
 		
-	This nuance is what makes someone worthy of the turmeric robe, but Garra doesn't realize it yet. She thinks turmeric means comfortable, cerebral, removed from the work. She doesn't see her capacity for both complexity and rage *is* the work. 
+	Garra will argue with her younger sisters till she's blue in the face that if Syphone hadn't had the standing to walk into the Duke's chambers and demand an end to the Purge, there might not be a single Tabaxi left in the City. She's also quite willing to supply the Seekers with an itemized account of what they've been paid to train the watch.
 	
 	---
 	
@@ -152,7 +154,7 @@
     
     Does Garra believe something even other Mud Nuns question? Lean more radical or easygoing. Maybe she's fine with extortion, not just theft. If so, discuss switching a skill to Intimidation.
     
-    Perhaps she loves expensive perfume or silk and can't reconcile this with her theology that such delights are "illusory." Shame or pride?
+    Perhaps she loves expensive perfume or silk and can't reconcile this with her theology. What pleasures would she insist another Sister was entitled to?
     
     With low Charisma, she's more alley cat than "sexy cat burglar." This is holy work, so avoid the roguish "isn't this naughty" attitude. Does her tail twitch when lying? Her movements are economical, presence quiet until action. Not smooth, but sincere, perceptive, driven.
 	
@@ -162,17 +164,17 @@
 	The Mud Nun Background is a revised Scribe background, changing proficiency in Calligraphy for either Cooking or Forgery, and the skill proficiencies to Acrobatics and Animal Handling. Read more in the [Mud Nuns faction](../factions/mud-nuns.md).
 	
 	**"Inspiring Leader" feat**
-	Sister Garra is closer to the Turmeric than she realizes. She has the fire *and* the cool necessary to lead. The feat reflects this. Another possible feat you may want to take if this one doesn't suit your table is "Observant", which goes well with her passive tendency to count and observe her surroundings.
+	Garra can get six exhausted people up and moving at three in the morning on the strength of a pot of tea and a very good idea of what each of them is capable of. Another possible feat you may want to take if this one doesn't suit your table is "Observant", which goes well with her passive tendency to count and observe her surroundings.
 	
 ---
 
 ??? info "Key relationships"
 	
-	**Kharrus "Old Barnacle" Dent**: Dockyard foreman, reluctant ally. Grizzled half-orc foreman who's worked the dockyards forty years. He was there during the Purge as a junior stevedore, watching the buildings burn, watching the ships carry people away. He did nothing, and has never quite forgiven himself. When Garra appeared years later running the Dockyard Corridor, he recognized the mottled yellow fur, the medal of Sisterhood she carried. He started looking away when she showed up with "cargo," mentioning which ships had sympathetic captains, "losing" manifests. They don't talk about the Purge, his guilt, or her rage. They work together in careful silence, two people preventing the next atrocity through bureaucratic sabotage. He calls her "kit" sometimes, which should infuriate her but doesn't. Maybe because he's one of few who remembers her family and treats that memory as sacred.
+	**Kharrus "Old Barnacle" Dent**: Dockyard foreman, reluctant ally. Grizzled half-orc foreman who's worked the dockyards forty years. He was there during the Purge as a junior stevedore, watching the buildings burn, watching the ships carry people away. He did nothing, and has never quite forgiven himself. When Garra appeared years later running the Dockyard Corridor, he recognized the mottled yellow fur, the medal of Sisterhood she carried. He started looking away when she showed up with "cargo," mentioning which ships had sympathetic captains, "losing" manifests. They don't talk about the Purge, his guilt, or her rage. They work together in careful silence, two people preventing the next atrocity through bureaucratic sabotage. He calls her "kit" sometimes. He's one of the last people on the docks who knew her when she was one.
 	
 	**Sister Nadya**: Mentor, theological anchor. Nadya and Garra were separated years ago, assigned to different districts by sister Demorah. They corresponded regularly (theological debate, practical advice and gentle teasing about Garra's distraction by comfortable beds). But then, as the Seekers began their crackdown, Nadya stopped writing. No explanation. Garra doesn't know if she is dead, captured, or even defected. That last option haunts Garra. She knows Nadya had her spats with sister Demorah. Nadya knows the Order's safe houses, methods, key members. If she broke or was broken, it would explain how the Seekers became so effective at dismantling the network. Garra doesn't want to believe it. But everyone has a breaking point, and the Seekers have centuries finding it.
 	
-	**Sister Chen**: Living legend, unwanted mirror. Sister Chen has walked barefoot through the City for over sixty years, never donning the turmeric. She still runs street kitchens, sleeps where she can, liberates what's stagnated and passes it on. To the younger sisters she is a holy relic in flesh, proof that a life of perpetual redistribution is possible. Garra idolizes her. Chen, infuriatingly, refuses to return the sentiment. When Garra talks about staying in the streets forever just like her, Chen laughs dryly and tells her she’d rot in the rain inside a decade. “Your fur would fall off your skin, girl. You like warm beds too much.” It's a brutal slap in the face from an authoritative voice, and it hits Garra where it hurts every time. She responds with rage in the moment, but it also drives her to do better, to try and prove herself. Chen however doesn't seem impressed yet.
+	**Sister Chen**: Living legend, unwanted mirror. Sister Chen has walked barefoot through the City for over sixty years, never donning the turmeric. She still runs street kitchens, sleeps where she can, liberates what's stagnated and passes it on. To the younger sisters she is a holy relic in flesh, proof that a life of perpetual redistribution is possible. Garra idolizes her. Chen, infuriatingly, refuses to return the sentiment. When Garra talks about staying in the streets forever just like her, Chen laughs dryly and tells her she’d rot in the rain inside a decade. “Your fur would fall off your skin, girl. You like warm beds too much.” Garra has since been trying to establish on what grounds Chen was granted an exemption. Chen can't for the life of her remember having applied for one.
 	
 ---
 
@@ -180,14 +182,29 @@
 	
 	## Relationship dynamic
 	
-	**Sister Chen**: Garra only hears mockery, but in reality, Chen sees what Garra cannot yet face: that her terror of the turmeric robe has less to do with doctrine than with fear of becoming slow and irrelevant, diplomatic instead of decisive. Chen does not want Garra choosing a lifetime of hardship just to outrun that fear. So she pushes her away, needles her, refuses to sanctify or enable Garra’s self-image as a tireless street saint. If Garra is going to stay barefoot for the rest of her life, Chen wants it to be because she truly belongs there, not because she was too afraid to step into her power.
+	"Sister Garra has submitted a petition to extend her present duties."
+
+	"How long?"
+
+	"Four years."
+
+	"No, the petition."
+
+	"Seventeen pages. There are appendices."
+
+	**Sister Chen** figures prominently in Appendix Three. By the time Demorah gets to the comparative merits of the various exemptions Garra has unearthed, half the Inner Council are laughing their scarred asses off. They've watched her dig herself into any number of holes over the years and she's seldom failed to impress them with the ingenuity she displays getting back out.
+
+	They have no immediate plans to put her in turmeric. It hasn't occurred to Garra, who forges official documents for a living, to wonder how strictly a bunch of old smugglers observe their own regulations. They love her dearly. A good many of the people they've managed to get out through the docks owe their lives to her insistence on getting the paperwork right.
+
+	Garra's just as particular about the Undulation. When graces wane she's prepared to endure just about anything. When they wax she starts looking for somebody to give her share to. She'd be horrified at the suggestion that the poor should have to make do with the bare necessities all their lives. Try getting her to include herself in that reckoning.
 	
 	## Dramatic Questions
 	- What happens when Sister Garra discovers what happened to Nadya? If Nadya defected under torture and gave away Sister Garra's Dockyard Corridor, can Garra forgive her? If Nadya was killed, can Sister Garra find the confidence to fill that theological void herself?
 	
-	- What happens if the Seekers of Penitence order asks her to fill an emissary role? Garra is uniquely positioned, but taking that role means admitting she's already the mediator the turmeric robe demands. 
+	- What happens if the Seekers of Penitence ask her to fill an emissary role? Whose word is she prepared to give them, and who on earth authorized her to give it?
 	
-	- Can she let go of her rage? *Should* she? Garra's anger is a form of stagnation too. It is old, congealed grief that she keeps circulating through theft and rescue and ledgers instead of letting it transform. The Undulation is supposed to be about change, but Garra is still orbiting the same 34 year old wound.
+	- What happens when her fortieth birthday comes and goes, there's grilled sea bass for everybody, and the next morning Demorah asks her to look into a discrepancy in the dockyard manifests? How many days before Garra goes looking for an explanation? How long before she finds herself arguing her entitlement to the turmeric robe?
+	- Garra would take her vows again tomorrow. Suppose the Dockyard Corridor were in capable hands and she had a year to herself. What would she like to do with it? Her own wishes are rather poorly documented.
 	
 	## Plot Hooks
 	
@@ -197,7 +214,7 @@
 	
 	**The Foreman's Price**: Kharrus is being pressured to inform on Garra by a Seeker investigator who knows he's been looking away. If he doesn't cooperate, they'll arrest him for conspiracy. Garra must either extract him (losing her most valuable dockyard contact) or find leverage against the investigator (escalating the conflict).
 	
-	**The sacred census**: What happens when Garra’s books disagree with the city’s records? When her version of who lived, who was deported, who was smuggled becomes more accurate than the Duke’s? She already has the bones of a shadow archive, a clandestine census of the erased. Her constant scribbling may prove extremely valuable, or uncomfortable, as a plot device for any "disappearing" plot you're running.
+	**The sacred census**: What happens when Garra’s books disagree with the city’s records? When her version of who lived, who was deported, who was smuggled becomes more accurate than the Duke’s? She already has the bones of a shadow archive, a clandestine census of the erased. Someone comes looking for a parent they lost as a child. Garra knows exactly which page to turn to. She also remembers promising that woman nobody would ever find her. Her constant scribbling may prove extremely valuable, or uncomfortable, as a plot device for any "disappearing" plot you're running.
 	
 	**The Receipt That Backfired**: Garra left a receipt on someone powerful enough to make an example of the Mud Nuns. Now there's a manhunt, and the Order demands she lay low. But she knows three Tabaxi families needing extraction now. If she stops working the Dockyard Corridor, they'll be caught in the next sweep.
 	
@@ -258,7 +275,7 @@
     
     **Content Notes:** Themes of economic inequality, religious conflict/turf war, forced deportation, violence against minority communities. Generally suitable for most tables with standard fantasy violence.
     
-    **Representation Notes:** Features a character with compulsive counting/record-keeping behaviors, anger management issues and attention difficulties. Player should discuss comfort level with portraying traits often coded as neurodiverse authentically.
+    **Representation Notes:** Features a character with compulsive counting/record-keeping behaviors, and attention difficulties. Player should discuss comfort level with portraying traits often coded as neurodiverse authentically.
 	
 	**Important Boundary:** Don't liberate wealth from party members unless given explicit permission above table. Suggested creed: "I act only to feed the hungry and redistribute blessings; I take nothing bound by love."
     
