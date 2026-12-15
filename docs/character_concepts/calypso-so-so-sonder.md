@@ -45,6 +45,8 @@
     Yet sometimes, in the quiet after the crowd, he wondered if that night was both his greatest triumph and his cage. He peaked so young, and every performance since has been haunted by the echo of the chant that first crowned him.
     
 	## The Opera of the Open Hand
+
+    [The Opera of the Open Hand](../traditions/opera-of-the-open-hand.md) explains how to win a Challenge, why the audience has to stay in character and what went so wonderfully wrong at the Festival of Masks.
     
     This highly aesthetic, dramatized fighting show incorporates semi-improvised bouts between performers to the skilled drone, song and drums of artists trained to heighten the narrative tension of the battle: Timing the crash of a gong to a particularly vicious strike, or improvising dramatic wailing when the combattants circle each other.
 	

@@ -288,6 +288,9 @@
 **Factions:**
 - **[The Mud Nuns](factions/mud-nuns.md)**, a barefoot mendicant order of nuns living for mercy through mischief and larceny in the slums of the City. Tone: Heists, Divine trickstery, Urban Intrigue. Includes Sister Garra, PC/NPC who leaves receipts of "karma rebalanced" with her victims.
 
+**Traditions:**
+- **[The Opera of the Open Hand](traditions/opera-of-the-open-hand.md)**, a masked martial theatre where rival companies argue over the good life and the audience crowns the winner. Includes a tavern performance and a very personal dispute over a field.
+
 * *(More sections coming: one-shots, campaign seeds, bestiaries, etc.)*
 
 ## FAQ
