@@ -21,7 +21,7 @@
 
     * Travels the countryside, performing ceremonies for the populace at modest fees. Her closing line is always some version of *"I've performed the rites, now you must fill them with meaning."*
     * Wary of strings attached. She'll share a meal, accept a favour, carry her weight in a team, but the moment something starts to feel like obligation or comes with expectations, she gets prickly. She gives freely, or not at all.
-    * Challenges others to not take anything for granted, genuinely unimpressed with Clerics, who depend on a God for everything.
+    * Listen for someone saying *"What's the use?"* Anwar will want to know what they've tried, who else is in the same predicament and whether she can help get them all in a room together.
 
     **Backstory (Short Form)**
 
@@ -30,8 +30,8 @@
     **Playing Anwar**
 
     * **Combat:** A flowing, evasive striker whose combat style is heavily influenced by both her monk training and her childhood of dancing. Long silk bands with her own calligraphy prayers are attached to her flowing sleeves, moving with her acrobatics like a gymnast's streamers.
-    * **Roleplay:** Anwar doesn't have a personal stake in how you live your life, but she *will* call you out. Loves the beauty of the world; pauses when the light hits the hills just right, lingers on the softness of fine fabrics or the melody of running water. But she will never forget the pain and death associated with her earliest memories of beauty.
-    * **Party Synergy:** Anwar doesn't squander an opportunity to help others. But if they start relying on her she will withdraw that aid just as quickly. If you come to her for aid, you'd better bring a detailed account for how you plan to make sure not to need her aid again in the future.
+    * **Roleplay:** Anwar doesn't have a personal stake in how you live your life, but she *will* call you out. Loves the beauty of the world; pauses when the light hits the hills just right, lingers on the softness of fine fabrics or the melody of running water. Watch how still her hands become when someone gives her a flower.
+    * **Party Synergy:** Of course she'll patch up the Rogue. People get hurt in a fight. If it's the third time he's gone through a door alone and been beaten senseless on the other side, she'll have opinions. One of them may be that the rest of you could get off your arses and go through the door with him. By supper she'll have the salt cellar playing the Rogue and want to know where everybody was standing.
 
 ---
 
@@ -71,6 +71,20 @@
 
     A debt is a promise, and deep inside her, she feels promises are fundamentally empty. So why does she feel so good performing her rituals for the village folk, marrying young couples, taking vows of atonement and lifting them to the heavens in swirling rhythms? She genuinely does not know, and some days that tension is harrowing.
 
+    ### Getting Things Moving
+
+    Anwar has very little patience with the notion that people ought to fend for themselves. She spent a considerable part of her childhood doing precisely that, and would prefer that no child ever have to develop quite so extensive a repertoire of acrobatic tricks to secure a meal.
+
+    Her greatest foe is the spirit of resignation, the hopelessness that settles over people who've been kept down long enough that they start explaining to one another why there's no use trying. She remembers the first time one of the younger children in her troupe said *"What's the use?"* and she recognised her own inflection.
+
+    When a widow tells Anwar she can no longer maintain her home, Anwar is likely to have considerably more questions for her neighbours than for the widow. *"How many of you attended her husband's funeral? Splendid. Then we know where to find everybody."*
+
+    She once spent the better part of an afternoon encouraging an exhausted labourer to speak to his employer about conditions at the workshop. When she came back six months later, she learned that the man had very nearly got himself dismissed. He'd since organised his fellow workers into a union, complete with elected representatives and a modest fund to feed the families of anyone who lost their livelihood over it. Anwar was so thoroughly delighted that she insisted on meeting every last one of them.
+
+    Few things bring her greater joy than coming back to a place where she once offered some small encouragement and discovering that in her absence people have accomplished something she'd never have thought of herself.
+
+    If raiders keep coming down on the outlying farms, she'll want to hear from the mayor why he's left those families to fend for themselves. She'll also happily spend a week trudging from farm to farm to help the families organise their own defence. Should she then learn that the mayor has had several of them arrested for raising what he calls a *"paramilitary militia"*, the farmers will get to see Anwar the Radiant stand absolutely motionless while the mayor finishes his explanation. They may also notice that the clerk has quietly got up to open the windows. He knows about the voice.
+
     ### How She Moves Through the World
 
     Anwar believes in providing a living example for others, and tries hard to get the message across. At times, when her patience wears thin, she simply casts Thaumaturgy for booming voice (advantage on intimidation checks), then scolds villagers for slacking off or living dishonestly. She doesn't *like* this side of herself, but she also knows she'd stop acting like a shepherd the very moment people stopped acting like sheep. Healing and kindness alone won't work: Change needs to be their own accomplishment, or it is worth nothing.
@@ -81,7 +95,15 @@
 
     Anwar's version of these rites is distinctly her own. A marriage ceremony involves dervish dances, Thaumaturgy and rather stern messages about the lifelong nature of binding vows. More than one bride or groom has felt their feet grow cold and fled before the ceremony concluded. To Anwar, this is not some scandalous failure on her part, rather a case of preemptive vetting of the quality of their vows.
 
-    The fields of her childhood were genuinely beautiful. Crimson and purple as far as she could see, and then the death that came after. Beauty and devastation arrived together. She has learned to cherish the first without flinching too hard at the second. Her funeral rites are spare and honest, but she takes care to always include a flower. She does not believe in softening death, but she believes in the dignity of the dead.
+    ### The Purple of Beitnabin
+
+    Anwar knows the exact shade of purple of Beitnabin. She can pick it out in a tapestry across a crowded hall, even if there's only a little of it in the hem of a huntsman's coat. She'll make her way over for a closer look. She always hopes the light hasn't played a trick on her.
+
+    She can't look at flowers without thinking of death. There's a beautiful stillness about them, and some of it seems to come over her whenever she handles one.
+
+    Give her a chipped saucer, a little water and a few cut flowers and she'll be happily occupied for the better part of an hour. She'll turn a stem between two fingers until she's found the angle at which it wants to lean, trim it, then sit back on her heels and consider the space she's left between it and its neighbour. She's particularly fond of a flower just heavy enough to bow its head under its own weight. If a petal falls while she's working, she'll often move the whole arrangement a little to accommodate it where it fell.
+
+    Her funeral rites are spare and honest, and she always brings a flower. Those who've seen her lay one beside the cheek of the deceased may find it a little unsettling to watch her take exactly the same care over the flowers in a bride's hair.
 
     ### All That Energy Must Go Somewhere
 
@@ -129,9 +151,9 @@
 
     **Ossian Velt**: Don't play him as a villain in waiting. His cynicism is genuine and earned, but if he is ever cruel it is a crime of indifference, not malice. He can be made interesting by being right about something Anwar refuses to see: The baron that hired them truly is an incorrigible swine (Ossian claims he can tell it by the smell), and the party is going to get into trouble trying to make him see reason. His paintings are a window into what he actually feels. If the party ever sees one up close, it should be more vulnerable than his manner suggests. He can be a powerful ally to the party if their interests ever converge.
 
-    **Sorn**: The village works best as a recurring location rather than a one-time set piece. Let it grow between visits. Let the party see what Anwar has built there. People who live by her philosophy of self-improvement and mutual aid. A crisis that threatens Sorn is a direct attack on Anwar's deepest conviction.
+    **Sorn**: The village works best as a recurring location rather than a one-time set piece. Let it grow between visits. Let the party see what the villagers have built since Anwar last came through. People who live by her philosophy of self-improvement and mutual aid. A crisis that threatens Sorn is a direct attack on Anwar's deepest conviction.
 
-    **Priya**: She should never become a plot device or a lesson. She is a person with a full life who happens to be in a bad situation that simply won't resolve cleanly. Sometimes life is like that, and she's just not gifted with the right set of tools to deal with her challenges. The most powerful thing she can do is thank Anwar with complete sincerity.
+    **Priya**: She should never become a plot device or a lesson. She is a person with a full life who happens to be in a bad situation that simply won't resolve cleanly. Sometimes life is like that. Give Priya opinions of her own about what might be done, particularly about the landlord. The most powerful thing she can do is thank Anwar with complete sincerity.
 
     **The debt and Beitnabin**: The war debt backstory is available as a campaign hook. The victorious powers are still active, perhaps plotting a new war against another neighboring state. The extractive economy is still running. Anwar would know better than the other players how bad it can get, and could lend proper emotional weight to the threat of a war arc. Also, let her notice when an aristocrat they come in contact with has clothes dyed in the colors that blighted her childhood.
 
@@ -193,7 +215,7 @@
 
 ??? danger "**Session Zero Considerations**"
 
-    **Content Notes:** Anwar's backstory involves famine, economic collapse, and occupation. None of this is graphically depicted. Her philosophy of self-reliance may create friction with players who find that worldview uncomfortable.
+    **Content Notes:** Anwar's backstory involves famine, economic collapse, and occupation. None of this is graphically depicted. Her impatience with resignation can make her push people harder than they welcome. Agree on how much unsolicited advice the party wants from its healer.
 
     **Representation Notes:** Anwar is designed as a brown-skinned woman from a region with dervish and warrior-mystic traditions. If your table is engaging with real-world cultural parallels in your world-building, it's worth a brief conversation about how her background maps to your setting.
 
