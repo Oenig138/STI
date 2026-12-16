@@ -21,7 +21,7 @@
     
     **At the Table** 
 	
-    - * Roguish Paladin who protects through both divine power and "creative problem-solving"; Flirts, jokes and carouses, but never slacks off her vigilance.
+    - * Roguish Paladin who protects through both divine power and "creative problem-solving". Jokes and carouses, but never slacks off her vigilance.
     - * Fears becoming purposeless again, leans into "protective older sister" who handles problems without asking permission first.
 	- * Thinks highly of herself and her abilities. Not because of faith or virtue, but because she's confident and damn good at what she does.
 	- * Economically minded, but protective instincts: Complains loudly if a merchant rips her off, but will tank an elbow to the face if the same merchant is getting robbed.
@@ -50,7 +50,7 @@
 	A moment of intense conviction and a solemn promise, and the stars aligned. Perhaps something of the holiness of the monastery finally rubbed off on her. She couldn't tell for sure. But finally, she had something that was bigger than herself, whose existence gave her life purpose. Finally she could employ her strength, smarts and charm for a cause. Now they're her sacred Ward, and she will employ a spectacular toolkit of brawn, spells and trickery to keep them breathing.
 		
 	## Personality
-	Sally is a weird paladin, sitting somewhere between *Brienne of Tarth* and *Tyrion Lannister*. She's an opportunist and a trickster, bringing roguish charm and physical bulk in equal measures. Her charisma makes her a natural leader if she so chooses, but she'll just as readily use it for domination. Whatever the situation requires: If charm works, she uses charm. If fear works, she uses fear. She has the restless, tactical mind of a professional, but pursues the pleasures of life deliberately. Flirting, drinking, games, sex, and physical contests are how she reminds herself that the world is more than a list of threats to neutralize. Fun is not escapism for her, but crucial maintenance to stay sane.
+	Sally is a weird paladin, sitting somewhere between *Brienne of Tarth* and *Tyrion Lannister*. She's an opportunist and a trickster, bringing roguish charm and physical bulk in equal measures. Her charisma makes her a natural leader if she so chooses, but she'll just as readily use it for domination. Whatever the situation requires: If charm works, she uses charm. If fear works, she uses fear. She has the restless, tactical mind of a professional, but pursues the pleasures of life deliberately. Drinking, games, dog races and physical contests are how she reminds herself that the world is more than a list of threats to neutralize. Fun is not escapism for her, but crucial maintenance to stay sane. Ask her why she gave up flirting and one-night stands the very day she took her Oath and she'll give you a puzzled look and say, "I've got my Ward."
 	
 	Leaving the monastery would be a harrowing and scary experience. She was sent to "monk jail" for ten years and carved out her own niche in the mountains, but now she needs to truly apply herself, to grow with the challenge.
 	
