@@ -46,7 +46,13 @@
     
     Her grandfather Cad, an eccentric but kind man who loved to wander the land, became the anchor of her childhood after a hunting accident with a blighted boar claimed her father's life. He kept notebooks on the soil and livestock, searching for patterns in the land's decline. To his dying day he swore he had seen the cause: a corrupted Kirin dipping its horn in the mountain stream, poisoning everything below. None believed him, of course, given his many small eccentricities, except for Clover. On his deathbed, claimed by the wasting disease that infected the land and its people, he pressed into her hands a chipped fragment of horn he claimed to have struck loose with an arrow.
     
-    His death to the curse that both claimed the land and ultimately shaped her own body into its tiefling shape, became the moment when Clover decided to heal the land. At any cost. Now she carries his notes and the purported horn fragment from a blighted Kirin, determined to prove him right, heal her land, and clear his name. Whether through science, faith, or obsession, she has convinced herself that if she can find the corrupted Kirin (an impossibility according to the scholars), she can end the blight once and for all.
+    The same curse that had given Clover her horns had taken her grandpa. She decided then and there to heal the land. At any cost. Now she carries his notes and the purported horn fragment from a blighted Kirin, determined to prove him right, heal her land, and clear his name. Whether through science, faith, or obsession, she has convinced herself that if she can find the corrupted Kirin (an impossibility according to the scholars), she can end the blight once and for all.
+
+    Before leaving Willow Grove, Clover "borrowed" one of the precious enchanted necklaces the local clergy make to protect themselves from the Blight. They'd never put much stock in Grandpa Cad's theories, preferring to spend their time tending to the sick. Clover figured she needed it more than they did.
+
+    Word got around. A few of the villagers who'd always had their suspicions about Clover's infernal ancestry have taken to calling her *the Thiefling*, presumably very pleased with themselves.
+
+    Clover doesn't see what all the fuss is about. Frankly, if that's the worst thing she has to do to catch that dragonhorse, she'll count herself lucky.
 	
 	---
 	
@@ -56,17 +62,19 @@
     
     Even though she took inspiration from her grandfather's scientific mindset and tries to emulate it, asking critical questions and searching for counter-evidence, her own ability to stay focused on highly cerebral tasks is limited. His research notes, full of variables on soil acidity and migratory patterns, are still cryptic to her. She ultimately goes off vibes more than facts, and is confidently wrong half the time.
     
-    At times she feels the pull of her chthonic blood, which comes across in a delight to charm and trick others. She isn't malicious, but a prankster. While harmless, it doesn't exactly help her credibility when telling people about "grandpa and the corrupted dragonhorse".
+    Clover takes considerable delight in pulling people's legs. She's an accomplished prankster, which admittedly hasn't done wonders for her credibility when telling people about "Grandpa and the corrupted dragonhorse".
     
-    Clover can be vain in downtime, filing her horns (also for practical purposes, so they don't catch in bedsheets or the toolshed ceiling), and dabbing makeup over chthonian rough spots, even trying on pretty dresses when she has a chance. Maybe it's her one, small attempt at normalcy in a fucked up world? Or just indulgence?
+    Clover likes to look pretty. She files her horns (also for practical purposes, so they don't catch in the bedsheets or on the toolshed ceiling), dabs makeup over the rough patches of her skin and delights in trying on pretty dresses whenever she gets the chance.
     
     She was raised in the spirit of rural hospitality. Even if you're quarreling, she will share her cornbread and infamous mystery meat stews, and help mend your clothes. She will even crack a macabre joke to ease the tension. Community and connection is what keeps her whole village alive, and she's proud that she was raised right.
     
     Clover may not have gone to school, and may speak in simpler terms, but competence takes many forms. She's unflapped by gore, rot and pus, and has many macabre anecdotes and salt-of-the-earth humor, grossing out the cityfolk with merry stories about culling mutated piglets in the creek as they drop blood-curdling curses on her.
     
-    Something about Clover's birth makes her naturally know Abyssal, and she could grunt back at the pigs of her farm from a young age, occasionally translating their short, nonsensical sentences to the rest of the household.
+    Clover's known Abyssal for as long as she can remember. Even as a little girl she could grunt back at the pigs, occasionally translating their short, nonsensical sentences for the rest of the household.
+
+    The worse the Blight gets, the smarter the pigs get. Far as Clover's concerned, the deal's the same. She works hard to give them a good life. Sooner or later they gotta pay it back.
     
-    Clover's family is her bedrock, and the source of her passion and faith. She's not an edgy tiefling outcast. She's a weird, unsettling, kind of gross and yet incredibly warm and wholesome farmgirl on a mission.
+    Clover's family is her bedrock, and the source of her passion and faith. Ask Clover what she is and she'll probably tell you she's a farmer. She's a weird, unsettling, kind of gross and yet incredibly warm and wholesome farmgirl on a mission.
     
     Clover's obsession can make her waste Spell slots casting Detect Magic on every lake they pass and squint endlessly at grandpa Cad's notes by the campfire. She practices obsessively with her crossbow at all times, thinking about when she finds the Kirin.
     
@@ -108,7 +116,7 @@
     
     **Note on Magic Item**
     
-    The clergy of the nearby village of Willow Grove never put much stock into the ideas of grandpa Cad, and instead focused on easing the suffering for people here and now. As Clover decided to go on her quest to fix the land, she "borrowed" one of their precious enchanted necklaces they manufactured to shield themselves from the blight. So she is likely wanted by the clergy, or at the very least going to get into trouble farther down the line.
+    The clergy of Willow Grove would very much like their Necklace of Adaptation back. Clover may well be a wanted woman by now.
     
     The necklace allows Clover to breathe freely in all environments (including water or deep mud) and have advantage on saving throws vs the poisoned condition. It fits well with her resilient, slightly icky vibe.
     
@@ -132,15 +140,18 @@
     
     **Archie Medley (Brother, 5 years younger):** The rascal, full of noise, mischief, and mud. Archie lives to climb things he shouldn't, wrestle pigs and pester Clover until she chases him with a broom. He insists he'll be a warrior one day, though his current battles are mostly fought against his brother over who gets the last dumpling at dinner.
 
+    Both boys are nearly grown men now, doing the lion's share of the work on the Medley farm, though you'd hardly know it from the way Clover talks about them.
+
 ---
 
 ??? danger "Notes for the DM"
 	
-	## Dramatic Qustions
+	## Dramatic Questions
 	
 	- *If someone gave Clover definitive proof that her "Kirin Horn" is fake, would she believe them or hold onto her crusade?*
 	- *Does Clover really know what she's going to do once she finds the Kirin? Is killing the true solution or just her assumption?*
 	- *How would Clover react to seeing other people be consumed by their obsession?*
+	- *Clover barely thinks twice about having stolen from the clergy. How much worse would she be willing to do for a credible lead on the Kirin? At whose expense?*
 	
 	## Plot levers
 	
@@ -149,6 +160,14 @@
 	**Conflict with the Clergy**: Push tension around the stolen necklace (if you allow it in your campaign). Do they hold Clover's family responsible for her actions? What did they really think of grandpa Cad? Do they know something about the blight that others don't?
 	
 	**Truth of the Horn**: Decide if the horn is genuine, cursed, or placebo. Each outcome reframes Clover's obsession. If genuine, decide what kind of aura it will radiate, for instance when targeted with Divination spells. Note, this pregen does not come with a stat block for a Blighted Kirin, but this would be a high level encounter.
+
+	**Three Birds, One Dragonhorse**
+
+	Clover wants to heal Willow Grove, vindicate Grandpa Cad and hunt down the corrupted Kirin. She's working on the assumption that these are all much the same undertaking. Consider what happens when they're not.
+
+	What if Cad's observations were entirely accurate, but his conclusions were wrong? What if his own research contains the evidence to disprove his theory? What if clearing his name comes at the expense of finding a cure?
+
+	And what if Clover finally lays eyes on the corrupted Kirin and recognizes the symptoms of an illness she's spent her whole life tending to in the animals back home?
 	
 	**Family in Peril**: The farm and siblings can be endangered or tempted at key moments to pull Clover back into the story. Cheap but efficient.
 	
@@ -156,7 +175,9 @@
 	
 	**The Blight as Character**: Let the environment act almost like an antagonist if Clover and the party visit her homelands: strange weather, poisoned streams, warped beasts, glowing soil. Go wild! Anchor it with Clover's player first so they can play it off as "just the usual life in Willow Grove" as the PC's get caught in whispering quicksand, choke on whiffs of poisonous bog air, or face a blighted tentacle bear.
 	
-	**Clover's True Nature**: What if the Blighted Children of Willow Grove are actually not a symptom of the Blight but of the land trying to heal itself, creating champions with powers to speak with the Blight and maybe even tame it?
+	**Clover's True Nature**
+
+	What if the land is trying to heal itself through the Blighted Children of Willow Grove, creating champions with powers to speak with the Blight and perhaps even tame it? The land may have given Clover the means to save it. It took Cordan Medley to raise somebody who would.
 	
 ---
 
