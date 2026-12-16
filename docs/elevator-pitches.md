@@ -16,6 +16,10 @@ The index version reduces the stakes to mere "vindication." The character page i
 
 ## **Basil Tenebrian**
 
+**Revised index and character page:** The first person to tell Basil to be proud of his tail was his big brother. The order for his execution bears the same man's seal. Now this young Shifter Bladesinger is looking for the one relative everybody agrees he should never trust.
+
+*The comparison below covers the earlier draft, before the Tenebrian family revision.*
+
 **Index:** Noble Bladesinger Shifter, hunted by his brother, but still a Good Boy. Struggles with body dysmorphia and clings to decency like a drowning man.
 
 **Character Page:** Shifter Bladesinger who spent his isolated youth studying swordplay in secret, certain he'd be ready when danger came. His mentor died proving he wasn't. Now he's hunted, his mother imprisoned, and the wallflower dandy who imagined himself 'a scholar riding the wolf' is learning that real life seldom respects fantasies.

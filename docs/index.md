@@ -55,7 +55,7 @@
        alt="Basil Tenebrian, Noble Bladesinger Shifter" loading="lazy">
   <span class="name" id="name-basil">Basil Tenebrian</span>
   <figcaption id="cap-basil">
-    Shifter Bladesinger certain he'd be ready when danger came. His mentor died proving he wasn't. Now hunted, his mother imprisoned, the wallflower dandy who imagined himself a scholar (and a Good Boy) must come to terms with who he wants to be.
+    The first person to tell Basil to be proud of his tail was his big brother. The order for his execution bears the same man's seal. Now this young Shifter Bladesinger is looking for the one relative everybody agrees he should never trust.
   </figcaption>
   <a href="character_concepts/basil-tenebrian" aria-labelledby="name-basil cap-basil"></a>
 </figure>
