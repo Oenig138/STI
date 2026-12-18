@@ -4,7 +4,7 @@
 
 > *"I think I like grapes. I used to, but I had a different tongue then. Or was that me? You know what, you look hungry. Keep them."*
 
-**A revolutionary changeling warlock who traded his soul—and his face—to fight tyranny, now spreading sedition through traitorous tunes while slowly forgetting who he used to be.**
+**A revolutionary warlock who sold his soul for the ability to impersonate anyone. Lately, a great many people have taken to impersonating Tormin Remus.**
 
 ---
 
@@ -16,208 +16,250 @@
 - **Alignment:** Neutral
 
 ??? info "Quick Intro"
-    
+
     **At the Table**
-    
-	* Effortless party face with Warlock blasting power and versatile toolkit.
-    * His Faustian bargain gave him uncanny musical skills. Now he plays a haunting melody that's become an outlawed anthem of rebellion.
-    * The party's infiltrator and face-changer... but will need emotional anchors in your group. 
-	* Likely best suited for a limited, heavy political intrigue arc.
-    
+
+    * Party face, infiltrator, fiendishly accomplished musician and a perfectly serviceable artillery piece should negotiations break down.
+    * A former human who plays mechanically as a Changeling. Fourteen years of wearing other people's faces have made it very difficult for him to remember his own.
+    * Particularly well suited to political intrigue. Give at least one other PC a longstanding acquaintance with Tormin and the pleasure of being able to tell when he's about to do something very clever and very stupid.
+
     **Backstory (Short Form)**
-    
-    Tormin watched his family hang for unpaid taxes, then walked the forbidden path to strike a devil's bargain at the crossroads: the power to fight back in exchange for his soul. Years of wearing stolen faces as a revolutionary have eroded his memory of who he was. Now he spreads rebellion through an outlawed melody while slowly dissolving into the masks he wears.
-    
+
+    At fifteen, Tormin cut his family down from the gallows and went to the crossroads to make a deal with the Devil. At twenty-nine, he's wanted for considerably more acts of sedition than he's had the time to commit. The little flute melody his mother taught him has become an outlawed anthem of the insurrection. He's delighted with what people have done with it. Mostly.
+
     **Playing Tormin**
-    
-	* **Roleplay:** Gallows humor masking melancholy. Observant and empathetic to others' struggles since he's lost connection to his own identity. The flute melody he learned from his mother is his only remaining anchor to his former self. A Fantasy Paganini with demonic command over his instruments.
-    * **Party Synergy:** Needs explicit ties to other PCs established in session zero: A reason to care beyond the revolution. Works best when sharing secrets early to build trust and balancing solo infiltration with group unity.
-	
+
+    Observant, generous, prone to gallows humor and quite insufferable when he feels the finer points of a performance have gone unappreciated. He can spend an evening coaxing a homesick companion into describing, in minute detail, the road from the mill to her parents' house. He'd dearly love to be able to walk her home someday and know his way.
+
 ---
 
 ??? info "Deep Dive"
-    
-    ## Full Backstory
-    
-    Tormin Remus was a human once, but lost most of his life to a robber baron's brutal tax collectors. 15 years old, he alone cut down his relatives swinging from the gallows tree, and vowed to end the oppression. He took a forbidden path beyond the village boundary, to the dark forest, ending up at a crossroads on a moonless midnight. There, he entered a pact for his soul, in exchange for the power to fight back.
-    
-    Now, Tormin has been traveling the roads as an anonymous wayfarer for years, fighting back wherever he gets the opportunity. He impersonates guard captains, releases insurrectionists, plants dissent and confusion. But the cost is higher than just his soul.
-    
-    For a natural Fey Changeling, transformation is comfortable. But for Tormin, given this power by a pact, every shift is a small violation of his original self. After years of wearing other faces, he can't remember his original appearance clearly. Eye color, hair, height... they've gone beyond fuzzy. He used to think it would be impossible to forget your own face, but the curse of the human psyche is adaptability. A few months in the skin of a stranger rubs off on the soul more than you'd expect.
-    
-    Now, other revolutionaries pretend to be him, creating paranoia by playing his tune in the night. The nobles can't tell which incidents are Tormin and which are theater. That suits him perfectly, but it also hurts his soul a little.
-    
-    ## The Traitor's Tune
-    
-    Tormin plays a song on his flute that is his only remaining connection to who he was, a song he learned from his mother as a child. Nowadays, many know it, but none can play it with Tormin's uncanny precision. It is his calling card, it is how allies recognize him, and how enemies know they're caught in his web.
-    
-    The nobles, desperate and grasping at smoke, outlawed the melody itself, which only made more people learn it. Workers hum it under their breath. Children make games of it. The Traitor's Tune has become sacred to the oppressed, a cultural revolution transmitted through music, something deeply personal to Tormin and yet somehow bigger than himself.
-    
-    ## Mythological Inspirations
-    
-    Tormin is a remix of various myths: He has the inhuman musical skills of Robert Johnson, fabled to have struck a deal with the Devil at the crossroads. Playing his own tune on the flute (resembling the pied piper of Hamelin) or fiddle (think Paganini) is the only way Tormin can still remember who he used to be. The drums he mostly uses when on the march, when people need to be led. He has the folk-hero in disguise vibes of Robin Hood and the flair of the Scarlet Pimpernel. Finally, he has the die-hard revolutionary mindset of Guy Fawkes, willing to do whatever it takes to see his vision come true, even at great personal expense.
-    
-	## Sample quotes
-	
-	"At this point, I feel we'll probably fail. Most revolutions do, that's a fact. But someone has to try, and I've already paid the entry fee."
-	
-	"I once impersonated a village drunk for a full week. Even slept in the gutter. Then I had to shift to a Dragonborn for another week just to get rid of the fleas."
-	
-	"No, as a matter of fact I don't know what will come next. I only know what was, and what mustn't be allowed to repeat itself. Faced with two possible evils I will always choose the ones I haven't yet seen."
-	
-	"Sometimes you need to take a step back and enjoy the craft. The guard captain ordered his men to look for a scarred half-elf woman I performed as yesterday. So I shifted to *another* scarred half-elf woman and let myself get arrested, to waste everybody's time. Tomorrow I think I'll take a shot at being the guard captain."
-	
-	"Sorry, I don't perform as priests. Even I have limits."
-	
-	"You want to hear me play the violin? Very well... But it can be a lot. It's not exactly music that's coming from a happy place. Please don't be afraid."
-	
-	"For some reason I crave pickles every time I perform Orcs. Is it psychosomatic? Could it be the skin color?"
-	
-	"I love hearing people play the Traitor's Tune. It belongs to everyone who hums it now, but everybody has their own little variation of it. I have mine. And that little variation that only I do... It's sacred."
-	
-	---
 
-    ## Gender and Changelingship
-    
-    In this character description, Tormin is referred to as "he" because the tropes he's leaning on (Guy Fawkes, Faust, etc.) are all male coded. But Tormin's form is mutable, and his sense of self is eroding with every new mask he puts on. Using 'they' pronouns can underscore that loss of identity. However, it's important to note: this is fundamentally different from actual nonbinary or genderfluid identity. Trans and nonbinary people are affirming an authentic self. Tormin's story is the opposite: a tragic loss of self through literal, unwilling fragmentation.
-        
-    ## Alignment Considerations
-    
-    Tormin's alignment is set as Neutral. Tormin truly can't know if his struggle will create a better country. All he knows is that this one has to go, and he's willing to take the risk that innocents will die in the process. All things considered, "Good" seems too generous an alignment, and "Evil" too harsh.
-    
-    In a more morally grey campaign, consider carefully where you want the character to be headed. Would he kidnap the family of an oppressive duke? Destroy sites of worship? Silence witnesses? Burn the village granary to force troops out into the open field?
-      
-    ## Mechanical Notes
-    
-    Tormin is listed as a Changeling and is supposed to play as such. If there's any confusion at the table about mechanics, you can treat his human past as flavor text.
+    ## Full Backstory
+
+    Tormin Remus was human once. He was fifteen when the local robber baron's tax collectors hanged his family for arrears. He cut them down himself.
+
+    There was a path leading into the woods beyond the village that the children were expressly forbidden to take. Consequently, Tormin knew exactly where the crossroads were. He went there at midnight on a moonless night and offered up his immortal soul for the power to see to it that what had happened to his family would never happen to anyone else's.
+
+    He got a very good deal. Ask him.
+
+    For fourteen years now he's been traveling the roads, releasing insurrectionists, countermanding orders, collecting taxes on behalf of the baron and issuing perfectly valid receipts for sums the peasants couldn't possibly have paid. On one particularly satisfying occasion he had a detachment of cavalry escort a wagonload of confiscated grain all the way back to the village it had been confiscated from.
+
+    He'll tell you about the cavalry if you let him. It takes a while. He does all the voices.
+
+    For a Fey Changeling, changing shape comes naturally. Tormin had to get used to it. Unfortunately, the human capacity for getting used to things is quite extraordinary.
+
+    He used to go to considerable lengths to look like himself whenever he had a few days to spare. Then one evening, halfway through shaving, he realized he'd given himself the chin of a man he'd spent the better part of the winter performing. He corrected it. A few strokes of the razor later he put the chin back. He was reasonably sure he'd got it right the first time.
+
+    By now he'd be hard pressed to describe the boy who went into the woods. As for what that boy would have looked like at twenty-nine, well, your guess is as good as his.
+
+    He's grown fond of a few of his regulars. There's an elderly seamstress he likes to perform when he has a particularly difficult letter to write. She's very patient with people. He occasionally wonders whether, given enough time, he might have developed that quality himself.
+
+    ## The Traitor's Tune
+
+    His mother taught him a little tune on the flute. For years, whenever he came out of a particularly long performance, he'd find himself a quiet spot and play it through a few times. He remembers very little of her voice these days, but he can still tell you precisely where she'd draw breath.
+
+    It became a convenient way of announcing himself to his comrades. Then someone had the bright idea of playing it outside the governor's bedroom window while Tormin was busy elsewhere. By the time the nobility got around to outlawing the melody, there were enough Tormin Remuses abroad to keep half the kingdom's garrisons up at night.
+
+    Workers hum it under their breath. Children have made a skipping game of it, complete with a rather unflattering account of the baron's wedding night. Tormin knows all eleven verses.
+
+    He makes a point of learning the local variations wherever he goes. There's a little embellishment of his own towards the end of the second phrase that he's very careful to leave out whenever anyone asks him to teach them the tune.
+
+    ## Three Instruments
+
+    **The flute** is the one you'll hear when he thinks he's alone. If he knows you're awake and plays on anyway, the two of you are getting along famously.
+
+    **The fiddle** came into his life courtesy of the pact. He'd never held one before the night he came out of the woods. He can make a roomful of people weep with the damned thing and is vain enough to enjoy the applause. He generally gives his friends fair warning before he takes it out.
+
+    **The drum** is for the march. He learned to play it from an old infantryman who took him aside after his first outing and asked him, very politely, how long he'd been under the impression that the wounded could walk that fast.
+
+    ## Sample Quotes
+
+    "At this point, I feel we'll probably fail. Most revolutions do, that's a fact. But someone has to try, and I've already paid the entry fee."
+
+    "I once impersonated a village drunk for a full week. Even slept in the gutter. Then I had to shift to a Dragonborn for another week just to get rid of the fleas."
+
+    "No, as a matter of fact I don't know what will come next. I only know what was, and what mustn't be allowed to repeat itself. Faced with two possible evils I will always choose the one I haven't yet seen."
+
+    "Sometimes you need to take a step back and enjoy the craft. The guard captain ordered his men to look for a scarred half-elf woman I performed as yesterday. So I shifted to *another* scarred half-elf woman and let myself get arrested, to waste everybody's time. Tomorrow I think I'll take a shot at being the guard captain."
+
+    "Sorry, I don't perform as priests. Even I have limits."
+
+    "You want to hear me play the violin? Very well... But it can be a lot. It's not exactly music that's coming from a happy place. Please don't be afraid."
+
+    "For some reason I crave pickles every time I perform Orcs. Is it psychosomatic? Could it be the skin color?"
+
+    "I love hearing people play the Traitor's Tune. It belongs to everyone who hums it now, but everybody has their own little variation of it. I have mine. And that little variation that only I do... It's sacred."
+
+    ## Inspirations
+
+    Faust and the crossroads legend of Robert Johnson supplied the bargain, Paganini the fiddle and the Pied Piper of Hamelin the rather ominous sight of a man leading people off to the sound of a flute. Throw in Robin Hood, the Scarlet Pimpernel's delight in making absolute asses of the authorities and a little of Guy Fawkes' willingness to go up with the building.
 
 ---
 
 ??? info "Key Relationships"
 
-	**Hedda Rosewig**: Elderly Dwarven widow living a little ways out of town. She is the Devil's intermediary, periodically checking in on the investment. Charming and seemingly benevolent. Helpful, even. Always there when Tormin wavers, offering comfort and validation. Never explicitly evil. Loves to bake, but her oven runs suspiciously hot.
-	
-	**Calippa Mendosa**: A middle-aged master counterfeiter who used to work for one of the great merchant families of the realm. Tormin saved her from the gallows after it became clear she'd been embezzling money for her own private projects, including relief to border villages. Ever since that day, she's been his most valuable ally in the insurrection. She can precisely mimic handwriting, seals, or any bureaucratic style. She has even become the unseen pen and theorist behind Tormin's revolution, putting a lot of time and effort into fliers and posters that Tormin distributes.
-	
-	**Brother Weilin**: An itinerant beggar monk who keeps crossing paths with Tormin's operations. Weilin has very bad eyesight and goes wherever suffering concentrates, treating wounded guards, providing last rites over executed collaborators in exchange for food. He supports the revolution in theory but refuses to pretend the cost is acceptable. He somehow recognizes Tormin regardless of disguise, and often seeks him out to pose one question: "Was it worth it this time?" He's never turned Tormin in, but his presence is an accounting that can't be escaped. Tormin is fascinated by Weilin - the monk, who barely sees him in the first place, is the only person left who experiences him as persistent, as still being someone rather than a series of performances. Their relationship is marked by uneasy tolerance and mutual recognition, if not respect.
+    ## Calippa Mendosa
+
+    A middle-aged master counterfeiter formerly in the employ of one of the great merchant families of the realm. Her employers discovered she'd been embezzling considerable sums to finance a number of private ventures, including famine relief in the border villages. Tormin got her off the gallows. Calippa has since furnished him with letters of introduction, military commissions, a very moving obituary and most of his political education.
+
+    She can reproduce practically any seal, signature or style of bureaucratic prose in the kingdom. Readers of her pamphlets will be relieved to learn that she can also write.
+
+    Calippa wants village assemblies to set their own levies, tenants to have hereditary rights to the land they work and the keys to the granaries in the hands of people the village can dismiss. She's been circulating draft charters among the border villages for two years now. The margins of the copies she gets back are getting awfully crowded. She's delighted.
+
+    Their worst row to date concerned a clerk in the baron's land registry. Tormin had spent three weeks cultivating the man's acquaintance in preparation for a spectacular fire. Calippa had spent six months quietly paying him to make copies of several hundred families' customary grazing rights.
+
+    Neither had thought to mention the clerk to the other.
+
+    ## Brother Weilin
+
+    An itinerant beggar monk with very poor eyesight who goes wherever the suffering is most acute. Tormin keeps running into him after an operation, setting a guardsman's broken leg or administering last rites to a collaborator the villagers have just strung up. Sooner or later, usually when the two of them are alone, Weilin will ask him the same question.
+
+    *"Was it worth it this time?"*
+
+    Weilin supports the insurrection. He's carried fugitives across military checkpoints on his own back. He's also had the unenviable task of explaining to a mother why the rebels had sent her boy to deliver a message in a stolen uniform, and why the sentries had shot him on sight.
+
+    Once, after a particularly bitter exchange, Tormin asked him how many people had gone to the gallows in the years he'd spent petitioning the baron for clemency.
+
+    Weilin gave him a number. Tormin had meant it as a rhetorical question.
+
+    Whatever face Tormin happens to be wearing, the half-blind old bastard invariably recognizes him. Sometimes, when they meet on the road, Weilin will pick up a conversation they left off months ago, halfway through an argument, without so much as a by-your-leave.
+
+    Tormin will go miles out of his way for the pleasure of being so rudely addressed.
+
+    ## Hedda Rosewig
+
+    An elderly Dwarven widow who lives a little ways out of town. The Devil's intermediary, periodically checking in on the investment. Charming, an excellent baker and quite possibly the only person in Tormin's life who is always pleased to see him come through the door empty-handed.
+
+    At Hedda's he can put his feet up, eat himself silly and admit that he'd quite like to pack the whole thing in. She'll readily agree that he's done more than anyone could reasonably ask of him. He ought to stay a few days. A week, even. Calippa can manage.
+
+    By the third morning he's usually itching to get back on the road. Hedda gets up early to pack him a lunch.
+
+    She remembers which grapes he likes.
 
 ---
 
 ??? danger "Notes for the DM"
 
-	## Dramatic Questions
-	
-	- *Can a revolution built on lies (masks and forgeries) ever produce a truthful peace?*
-	- *What would make Tormin develop a sense of 'self' again? Certain new habits? Friends who stayed with him over time? Something new to care for outside his revolution?*
-	- *Is Tormin still grieving his lost family, or is he just doing what he's doing because this is his life now?*
-	
-	## Brother Weilin
-	
-	**Weilin's Mechanics and Role**: Brother Weilin is a high level Wild Hunt Shifter Monk (Warrior of Mercy), changing his features into a bat form when Shifting. This explains his bad eyesight, but also why he can always sense Tormin. His Shifting feature grants advantage on all WIS checks, including Perception and Survival for tracking. He tracks Tormin by scent and the signature sound of his heartbeats, not appearance. Changeling transformations and magical disguises are irrelevant. In combat when Wild Hunt form is active, Tormin cannot gain advantage on attacks against Weilin within 30 ft, even when invisible, and Stunning Strike can shut down Tormin's escape options immediately. Weilin will be a terrifying opponent in a 1v1 scenario.
-	
-	**Philosophical Mirror**: Weilin achieved mind-body integration through discipline. Tormin lost and fragmented that connection with his body through his pact. They represent opposite responses to tyranny - mercy versus revolution, presence versus performance. Weilin may have been a revolutionary once, or lost someone to state violence. He understands why Tormin made his choice, but he won't validate the cost.
-	
-	**Campaign Role**: Weilin is either the final obstacle or the linchpin for Tormin's redemption, depending on the player's choices throughout the campaign. If Tormin crosses certain lines, Weilin stops asking questions and delivers consequences. A confrontation between them should also involve the party's moral judgment - they've seen both perspectives and must choose whether to help Tormin escape or help Weilin stop him. Weilin won't fight Tormin in front of his friends unless absolutely necessary. He prefers to catch him alone. Structure encounters so Weilin develops relationships with all PCs, as a healer, advisor or even helping them out in a tough encounter, making the choice in an eventual confrontation genuinely difficult.
-	
-	## Possible Campaign Arc Endings
-	
-	Endgame possibilities:
-	- **Tragic Completion** - Revolution succeeds, Tormin dies or survives, but fades away into non-personhood
-	- **Redemption** - Tormin finally realizes the cost and tries to find another way
-	- **Horror Reveal** - The devil's true purpose emerges (see below)
-	- **The New Tyranny** - "Meet the new boss, same as the old boss"
-	
-	## What Does the Devil Actually Want In Return?
-	
-	**Theory 1: Times of Upheaval**
-	The revolution itself is the goal. Revolution produces massacres and retribution, purges and counter-purges. The righteous become monsters and thousands are damned on BOTH sides. The devil doesn't care who wins. He wants the bloodbath.
-	
-	**Theory 2: Tormin's Corruption**
-	The devil doesn't care if the Kingdom were to fall. He wants to watch Tormin become unrecognizable. The idealist who cared enough to damn himself is slowly vanishing with every new face he wears, of his own choice. What triumph could be greater?
-	
-	**Theory 3: Breaking Ancient Seals (Classic High Fantasy Style)**
-	The Kingdom's tyranny may maintain ancient wards/seals containing something much worse. The devil can't break them directly, but a revolution could burn old records, kill a bloodline of keepers, or destroy institutions maintaining the seals.
-	
-	## Plot Hooks
-		
-	**The Mirror-Image Purge**: A group of "Remusites" (revolutionaries inspired by him) has started burning down granaries or killing non-combatants while playing the Traitor’s Tune. Tormin has to decide: does he stop the only people fighting his war, or does he let his tune be stained by their blood?
-	
-	**The Devil’s Audit**: Tormin's patron demands he impersonate a high-ranking "Good" NPC, (a beloved Bishop or General, depending on your campaign setting) and commit a public atrocity to ensure the revolution results in a bloodbath, not just a change in leadership.
-	
-	**The Sympathetic Noble**: A member of the ruling class secretly agrees with the revolution and offers to help from within. Are they genuine, or is this a sophisticated trap? More disturbingly: if they're real, does killing them anyway serve the revolution's narrative needs?
-	
+    ## What Remains of Tormin Remus?
+
+    Tormin is a very poor authority on how much of him is left. Let the other players get to know him well enough to form their own opinions. Give them time to discover which bit of the cavalry story he always embellishes, or how often he contrives to give away his share of something nice to eat.
+
+    The boy at the crossroads made a promise. Fourteen years later he's still keeping it. How much weight does that carry against the testimony of a shaving mirror?
+
+    And if the day ever comes when he can say, in good conscience, that he's kept his promise, what on earth is he going to do on the following morning?
+
+    ## Brother Weilin
+
+    Weilin is a high-level Wildhunt Shifter Monk (Warrior of Mercy) with bat-like features when he shifts. In this setting he's learned to recognize Tormin by scent and the peculiar cadence of his heartbeat. Treat this as a knack acquired over years of acquaintance. He couldn't pick an arbitrary Changeling out of a crowd.
+
+    Let the party get to know him independently of Tormin. He might need an escort to get a wounded prisoner home, or help breaking into a military infirmary to retrieve the names of people the authorities insist they never arrested.
+
+    Give Weilin the occasional opportunity to ask his question of someone in power. Give him an answer he has to live with, too. Perhaps the governor he persuaded to commute a dozen death sentences has taken to sentencing whole families to hang in the expectation that the good brother will come around to negotiate.
+
+    If Weilin comes to blows with Tormin, be very specific about what he's trying to prevent. He can be a terrifying opponent at close quarters. He's also perfectly capable of spending the entire fight shielding someone the party came to kill, leaving them to explain themselves to him afterwards.
+
+    ## What Does the Devil Want?
+
+    Pick a motive that suits your campaign.
+
+    * **A good return on the investment.** A massacre followed by reprisals, a purge here, a counter-purge there. Thousands of souls for the price of one very talented musician. A negotiated surrender could make the Devil quite desperate.
+    * **Tormin in particular.** The boy was willing to damn himself for people he would never meet. The Devil would dearly love to see him sacrifice those same people to keep the insurrection going. Hedda may be genuinely fond of him. Decide how much she knows about the details of the arrangement.
+    * **An old obligation.** Somewhere in the baron's archives is a record of what the Devil owes the inhabitants of the valley, signed, witnessed and binding in perpetuity. Tormin has been trying to burn the place down for weeks. Calippa's clerk may already have made a copy.
+
+    ## Plot Hooks
+
+    **The Grace Note.** A child in a village Tormin has never visited plays his private variation of the Traitor's Tune, right down to the last grace note. She learned it from her older brother, who picked it up from a passing musician. Someone, somewhere, overheard Tormin playing when he thought he was alone. That's all there is to it. She'd like him to show her how to get through the long phrase without stopping for breath.
+
+    **The Mirror-Image Purge.** A band of Remusites has been burning granaries to drive out the occupying army. They've just liberated a town and the garrison is indeed gone. The first snow fell yesterday. Calippa knows where the army keeps its winter stores. The Remusites know how to get in. Several families in town would like to see them hanged before nightfall.
+
+    **The Sympathetic Noble.** A landowner offers to recognize Calippa's charter and bring three neighboring estates along with him if he can retain the right to appoint the village magistrates. The tenants have sent two delegates to hear him out. They're furious to discover he's invited Tormin to sign on their behalf.
+
+    **The Devil's Audit.** Hedda has a favor to ask. A beloved bishop has arranged safe passage for a column of surrendering troops. Would Tormin be so kind as to put on the man's vestments and publicly rescind the guarantee once the soldiers have laid down their arms? It's the first time she's ever asked him for anything.
+
+    ## Where It Might End
+
+    **A Victory.** The gallows are gone. The estate has been divided up and the village assembly is three hours into a heated debate over grazing rights. Nobody recognizes Tormin. He sits in the back for a while, listening to people interrupt the magistrate.
+
+    Outside, the children are playing his mother's tune.
+
+    Let the player decide how long he stays.
+
+    **A Change of Management.** The new government would like Tormin to impersonate a popular opposition leader. Just for the duration of the emergency. The instructions are in a distressingly familiar hand.
+
+    **A Life of His Own.** Win or lose, someone asks Tormin to come home with them. By now he knows the way from the mill.
+
 ---
 
 ??? info "Mechanical build (lv 5) and PDF download"
 
-	| STR | DEX | CON | INT | WIS | CHA |
-	|:---:|:---:|:---:|:---:|:---:|:---:|
-	| 8 (-1) | 14 (+2) | 14 (+2) | 12 (+1) | 10 (+0) | 18 (+4) |
-	
-	## Combat Stats
-	
-	| AC | HP | Hit Dice | Speed | Initiative | Prof. Bonus |
-	|:---:|:---:|:---:|:---:|:---:|:---:|
-	| 14 | 38 | 5d8 | 30 ft. | +2 | +3 |
-	
-	**Saving Throws: Wisdom: +3, Charisma: +7**
-	**Resistances:** None
-	
-	## Proficiencies
-	**Skills**: Deception +7, History +4, Insight +3, Intimidation +7, Performance +10, Persuasion +7, Stealth +5
-	
-	**Armor**: Light Armor | **Weapons**: Simple Weapons
-	
-	**Tools**: Drum, Fiddle, Flute, Thieves' Tools | **Languages**: Common, [+2 Languages]
-	
-	## Feats
-	- **Lucky**: PB (3) Luck points/LR, can give advantage or disadvantage to your or opponent's rolls.
-	- **Skill Expert**: +1 skill proficiency, +1 skill expertise, +1 ASI
-	- **Eldritch invocations
-		- **Agonizing Blast**: Add CHA bonus (+4) to Eldritch Blast damage rolls
-		- **Devil's Sight**: Can see normally even in Magical Darkness within 120 feet
-		- **One with Shadows**: Can cast Invisibility without using Spell Slot if in Dim light or Darkness
-		- **Pact of the Tome**: Gain 3 cantrips from any spell list, + 2 Ritual spells
-		- **Musician**: Gain proficiency with three instruments, give Heroic Inspiration to 3 allies on SR/LR.
-		
-	## Equipment
-	Studded Leather Armor, Dagger, Arcane Focus, Flute, Fiddle, Drum, Thieves' Tools
-	
-	**Suggested Magic Items**
-	
-	- Glamored Studded Leather (Magic item: Can take on the shape of any clothes)
-	- Cloak of Many Fashions (Common Wondrous item: Change style, color and apparent quality at will)
-	- Ring of Mind Shielding (Immunity to mind reading, determining if you're lying or sensing aligment or creature type)
-	- Pearl of Power (Recovers one lv 3 spell slot per day)
-	
-	## Spellcasting
-	
-	**Cantrips**: Mage Hand, Eldritch Blast, Minor Illusion, Thaumaturgy, Message, Guidance
+    | STR | DEX | CON | INT | WIS | CHA |
+    |:---:|:---:|:---:|:---:|:---:|:---:|
+    | 8 (-1) | 14 (+2) | 14 (+2) | 12 (+1) | 10 (+0) | 18 (+4) |
+
+    ## Combat Stats
+
+    | AC | HP | Hit Dice | Speed | Initiative | Prof. Bonus |
+    |:---:|:---:|:---:|:---:|:---:|:---:|
+    | 14 | 38 | 5d8 | 30 ft. | +2 | +3 |
+
+    **Saving Throws: Wisdom: +3, Charisma: +7**
+
+    **Resistances:** None
+
+    ## Proficiencies
+    **Skills**: Deception +7, History +4, Insight +3, Intimidation +7, Performance +10, Persuasion +7, Stealth +5
+
+    **Armor**: Light Armor | **Weapons**: Simple Weapons
+
+    **Tools**: Drum, Fiddle, Flute, Thieves' Tools | **Languages**: Common, [+2 Languages]
+
+    ## Feats
+    - **Lucky**: PB (3) Luck points/LR, can give advantage or disadvantage to your or opponent's rolls.
+    - **Skill Expert**: +1 skill proficiency, +1 skill expertise, +1 ASI
+    - **Eldritch Invocations**
+        - **Agonizing Blast**: Add CHA bonus (+4) to Eldritch Blast damage rolls
+        - **Devil's Sight**: Can see normally even in Magical Darkness within 120 feet
+        - **One with Shadows**: Can cast Invisibility without using Spell Slot if in Dim light or Darkness
+        - **Pact of the Tome**: Gain 3 cantrips from any spell list, + 2 Ritual spells
+        - **Lessons of the First Ones (Musician)**: Gain proficiency with three instruments, give Heroic Inspiration to 3 allies on SR/LR.
+
+    ## Equipment
+    Studded Leather Armor, Dagger, Arcane Focus, Flute, Fiddle, Drum, Thieves' Tools
+
+    **Suggested Magic Items**
+
+    - Glamored Studded Leather (Magic item: Can take on the shape of any clothes)
+    - Cloak of Many Fashions (Common Wondrous item: Change style, color and apparent quality at will)
+    - Ring of Mind Shielding (Immunity to mind reading, determining if you're lying or sensing alignment or creature type)
+    - Pearl of Power (Recovers one lv 3 spell slot per day)
+
+    ## Spellcasting
+
+    **Cantrips**: Mage Hand, Eldritch Blast, Minor Illusion, Thaumaturgy, Message, Guidance
+
     **Level 1**: Hex, Burning Hands, Command, Comprehend Languages [R], Unseen Servant [R]
-	**Level 2**: Mirror Image, Scorching Ray, Suggestion, Invisibility
-	**Level 3**: Summon Shadowspawn, Fly, Counterspell, Thunder Step, Fireball, Stinking Cloud
 
-	---
+    **Level 2**: Mirror Image, Scorching Ray, Suggestion, Invisibility
 
-	📄 [Download Level 5 Character Sheet (PDF)](assets/tormin-remus-lv5.pdf)
+    **Level 3**: Summon Shadowspawn, Fly, Counterspell, Thunder Step, Fireball, Stinking Cloud
+
+    ---
+
+    📄 [Download Level 5 Character Sheet (PDF)](assets/tormin-remus-lv5.pdf)
 
 ---
 
-??? danger "**Session Zero Considerations**"
-    
-	### Campaign vibes
-	Tormin thrives in intrigue and subterfuge. In a dungeon-crawl or monster-hunt, his talents may play second fiddle (hah). Check the campaign vibes with the DM.
-    
-    Tormin risks Main Character Syndrome. His modus operandi is deception, infiltration, and working alone. You *need* to make this mesh well with your party.
-    
-    **Solution: Deepening bonds**: During session zero, explicitly tie him to another character. Is he the bodyguard for the party's noble? Does he see a spark of his lost family in the cleric? He needs a reason to care about the group beyond his revolution. Share your secrets with at least one other PC early on to build trust.
-    
-    Avoid falling into the brooding edgelord stereotype by playing into gallows humor and bittersweet melancholy. People who go through hardships but still find meaning often tune in more to the plight of others and empathize with them. Tormin isn't all about himself. On the contrary, he doesn't have much of a self left. It would be natural that he live vicariously through the group, caring more about his friends and their struggles.
-    
-    Tormin has no long- or short-term goals listed, in order to be versatile and work in different campaign settings. You'll have to decide with your DM who it is Tormin is working to topple and what his concrete goals are.
-	
-    **Content Notes:** Violence (execution, revolutionary violence), themes of identity loss and existential horror, morally grey choices regarding revolution and collateral damage. The character's story involves state violence, torture implications, and the psychological cost of sustained deception.
-    
-    **Representation Notes:** The character explores identity dissolution through supernatural means. Discuss comfort levels with body horror, identity themes, and political violence during session zero.
+??? danger "Session Zero Considerations"
+
+    **The party.** Decide together who Tormin is trying to topple and what the other PCs want out of it. Give one companion a history with him that predates the campaign. What did they get up to the last time they had a week to themselves? Which of his regulars do they particularly dislike? Who, if anyone, has heard him play the flute in private?
+
+    **Sharing the stage.** Agree on how much the party knows about the pact. Let at least one other PC in on the secret early. If the plan requires Tormin to spend an evening impersonating the guard captain, work out what everyone else gets to do with a friendly guard captain at their disposal. Then start the scene there.
+
+    **The cost of a face.** Use the Changeling mechanics as written. His human past and the effects of the pact are roleplay material. Leave it to the player to decide what slips away and what sticks. This entry uses he/him for Tormin. Choose whatever pronouns suit your interpretation of him.
+
+    **Alignment.** Neutral is a suggestion. A Tormin who risks his neck to get strangers off the gallows could quite comfortably be played as Good. Pay attention to whose neck he's prepared to risk without asking them first. Decide together how far you want to explore that question.
+
+    **Content notes.** Execution of family members, state repression, revolutionary violence, civilian casualties, bodily alienation and memory loss. Discuss how much of this you want to play out at the table.
 
 ---
