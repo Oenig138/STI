@@ -14,12 +14,12 @@
 - **Class:** Bard 5 (College of Dance)
 - **Background:** Wayfarer
 - **Age:** 25
-- **Alignment:** Chaotic Neutral
+- **Alignment:** Chaotic Good
 - **Party role:** Face, support, crowd control and a generally reliable source of information about other people's marriages
 
 ??? info "Quick Intro"
 
-    * Wherever you go, find out what they dance at weddings. Get somebody to teach you. Ask the musicians for the verses they left out.
+    * Wherever you go, learn a little of the local dances. Get somebody to teach you. Ask the musicians for the verses they left out.
     * Set up your card table at the market. By lunch you'll know who's sleeping with whom. By dinner you'll have a fairly good idea of who ought to be.
     * Be an excellent guest. Feed whoever turns up at your door. Never stay anywhere much longer than a week. You couldn't tell anyone why.
     * In a fight, encourage your friends and slap your enemies. You can do both in the same bonus action. A really good slap will put a grown man on the floor.
@@ -36,7 +36,7 @@
 
     ## A Living on the Road
 
-    Cephala plays the pipes and the viol, calls dances and can usually earn her supper by teaching the local youngsters something their parents will disapprove of. She's learnt three different versions of the same harvest dance in three villages within walking distance of one another. Each village was kind enough to correct her.
+    Cephala plays the pipes and the viol, calls dances and can usually earn her supper by teaching the local youngsters something their parents will disapprove of. She knows a little of a great many dances, picked up a step or a variation at a time wherever she's been.
 
     Ask where she picked up a tune and you'll get the woman who taught it to her, the mine collapse in the last verse and a fairly partisan account of the dispute over compensation.
 
@@ -62,7 +62,7 @@
 
     ## Morben the Diviner
 
-    Morben paid for a reading and stayed for tea. He was courteous, attentive and knew the names of a great many people she'd introduced to one another. He'd also brought a ledger of six years' professional embarrassment: an invasion nobody had foreseen, two merchant fleets consolidated by a marriage she'd arranged, a bishop who had fled the country following an unfortunate remark Cephala made about his perfume. She could clear that last one up. The stuff was counterfeit and she'd offered to get him his money back. How was she to know he owned the distillery?
+    Morben paid for a reading and stayed for tea. He was courteous and attentive, and he knew the names of a great many couples she'd introduced. He'd also brought a ledger: six years of professional embarrassment, including an invasion nobody had foreseen, two merchant fleets consolidated by a marriage she'd arranged, a bishop who had fled the country following an unfortunate remark Cephala made about his perfume. She could clear that last one up. The stuff was counterfeit and she'd offered to get him his money back. How was she to know he owned the distillery?
 
     He'd pay handsomely to know where she was going next. She couldn't tell him. She never knows until the morning she leaves. He didn't believe her.
 
@@ -112,11 +112,11 @@
 
     ## A Walking Crossroads
 
-    In Cephala's vicinity people whose paths might never have crossed are liable to meet. The fence who's agreed to buy the stolen reliquary arrives early, just as the cleric's mother comes downstairs for breakfast. A timber barge comes round the bend. Give them a moment to recognize each other.
+    In Cephala's vicinity people whose paths might never have crossed are liable to meet. The fence who's agreed to buy the stolen reliquary arrives early, just as the cleric's mother comes downstairs for breakfast. Give them a moment to recognize each other. Sometimes it's a timber barge.
 
     ## The Figure
 
-    Cephala's restlessness isn't temperament. For years she has been walking a vast figure across the roads of the world, and every leg has made perfect sense to her: a spring fair, a debt to collect, a woman on the coach who said the pears were in season. Stay off the figure too long and the place starts to feel wrong. The fortnight that ended in a war is the longest she's ever resisted it. Whether the war was the Seraph's doing, or simply what happens when a crossroads stays put, is up to you.
+    Cephala's restlessness isn't temperament. For years she has been walking a vast figure across the roads of the world, and every leg has made perfect sense to her: a spring fair, a debt to collect, a woman on the coach who said the pears were in season. If she stays anywhere too long, the place starts to feel wrong. The fortnight that ended in a war is the longest she's ever resisted it. Whether the war was the Seraph's doing, or simply what happens when a crossroads stays put, is up to you.
 
     Nobody knows this, Morben included. Leave the discovery to another player.
 
@@ -129,9 +129,9 @@
 
     ## The Seraph
 
-    Whatever the Seraph once watched over, its people forgot it, or it forgot them. It doesn't know Cephala and has no interest in her. It is enormous, badly torn and still searching.
+    The Seraph once watched over a people. They forgot it, or it forgot them. It doesn't know Cephala and has no interest in her. It is enormous, badly torn and still searching.
 
-    Cephala spends her life doing what it can't: carrying tunes, names and the verses people left out from one community to the next before they're forgotten. Whether that can mend something so badly torn is a question for the campaign. She doesn't know she's being asked.
+    Cephala spends her life doing what it can't: carrying tunes, names and half-forgotten verses from one place to the next. Whether that can mend something so badly torn is a question for the campaign. She doesn't know she's being asked.
 
     ## Morben's Research
 
@@ -144,7 +144,7 @@
 
     ## What She Leaves Behind
 
-    Practically everything Cephala loves about a town is the life's work of somebody who stayed. Let her come back to a fishing village where the wedding dance now includes a turn she brought down from the mountains years ago. The locals have added something rather clever to the third movement. She'll want them to teach it to her all over again.
+    Practically everything Cephala loves about a town is the life's work of somebody who stayed. Let her come back to a fishing village whose harvest dance now includes a turn she brought down from the mountains years ago. The locals have added something rather clever of their own. She'll want them to teach it to her all over again.
 
 ??? info "Mechanical build (lv 5) and PDF download"
 
