@@ -26,13 +26,14 @@
     * Set up a folding table at the market. By lunch you'll know who's sleeping with whom. By dinner you'll have a fairly good idea of who ought to be.
     * Grew up in the perfume trade. Has an excellent nose, a weakness for beautiful little things and rather strong opinions about what they cost.
     * Ask her to tell your fortune and she'll want to hear all about your life. By the time she leaves town there's usually quite a bit more to tell.
+    * Take the easiest way through life you can find. Feed whoever turns up at your door. If you're a guest yourself, see what you can do about the washing up.
     * In a fight, put some distance between yourself and the opposition. If need be, move the opposition. *Eldritch Blast* is very good for this.
 
     **The Short Version**
 
-    Cephala made a comfortable living on the road for years before Inquisitor Morben sat down for a reading and asked her to account for a number of extraordinary events in the towns she'd visited. Their interview ended with Cephala discovering she had wings. That night she dreamt of a celestial being in terrible disrepair, overjoyed to learn that somebody was still making the journey.
+    Morben, a wizard of some distinction, would dearly love to know why his divinations go to hell whenever Cephala Fortina comes to town. An attempt to secure her cooperation cost him a perfectly good riverboat and gave Cephala her first taste of warlock magic. That night she dreamt of a celestial being in terrible disrepair, overjoyed to learn that somebody was still making the journey.
 
-    She's been trying to find out where she's going ever since.
+    Cephala's been trying to find out where she's going ever since.
 
 ??? info "Deep Dive"
 
@@ -72,7 +73,21 @@
 
     She'll tell you the story herself, usually when someone asks why she's leaving so soon. It's a very good story and she's got the telling of it down to a fine art. She generally substitutes a night at the opera for the visit to the waterworks. She'd been looking forward to seeing him again.
 
-    ## Inquisitor Morben
+    ## A Family Resemblance
+
+    Cephala's met a few other Aasimar on her travels. The first was in a cage on the back of a cart. She was twelve. He was resting his cheek against the bars when she felt somebody looking at her through her own eyes. For a moment she could see herself standing in the road with a pear in each hand.
+
+    He sat up. “Did you get that too?”
+
+    It lasts about as long as a sneeze. In a ditch outside Belmouth she saw herself kneeling over a badly beaten woman, trying to find a pulse. A few years later she got a splendid view of the back of her own head in a crowded gaming house. She turned round and found the most powerful woman in the city's criminal underworld staring at her from the mezzanine.
+
+    They spent an evening comparing notes. Quite a few of their kind seemed to be great travellers. Her hostess had lived above the gaming house for forty years and saw very little reason to go downstairs. Every so often somebody walked in off the street with a business proposition so extraordinarily lucrative she'd have been a fool to go looking for one elsewhere.
+
+    Cephala asked if she'd ever managed to see through the other person's eyes a second time.
+
+    “My dear, I've had a man on the payroll for nineteen years trying to do it from the other side of a card table.”
+
+    ## Morben the Diviner
 
     “I'm told you can tell me what the future holds.”
 
@@ -88,17 +103,39 @@
 
     They had. Morben was kind enough to bring her up to date over a pot of tea before he opened his ledger.
 
-    He'd spent six years investigating the activities of a woman he suspected of being in the employ of a foreign power. There was the war, of course. There was also the marriage of two elderly widowers whose combined merchant fleets now enjoyed an effective monopoly on the western seaboard. A bishop had fled the country following an unfortunate remark Cephala had made about his perfume. She was able to clear that one up. The stuff was counterfeit and she'd offered to get him his money back. How was she to know he owned the distillery?
+    For six years Morben had been looking into the more spectacular failures of his professional career. He'd found Cephala in the middle of three of them. There was the war, of course. There was also the marriage of two elderly widowers whose combined merchant fleets now enjoyed an effective monopoly on the western seaboard. A bishop had fled the country following an unfortunate remark Cephala had made about his perfume. She was able to clear that one up. The stuff was counterfeit and she'd offered to get him his money back. How was she to know he owned the distillery?
 
     Morben turned a page. Would she care to hear what had become of the distillery workers?
 
-    It was a long afternoon. There were things in that ledger she'd have given a great deal to know. There were others she'd have paid handsomely to forget. Somewhere along the way Morben had abandoned the foreign power hypothesis. He now wanted to know who'd taught her to read those particular cards.
+    It was a long afternoon. There were things in that ledger she'd have given a great deal to know. There were others she'd have paid handsomely to forget. He showed her two forecasts of the grain price in a little market town she'd visited last autumn. One made the morning she arrived, the other that same evening. He'd spent the intervening hours at his desk, two hundred miles away, unaware of her existence.
+
+    “What did you do that day?”
+
+    “It rained. I spent most of it in the common room.”
+
+    He took out a fresh sheet of paper. “Who else was there?”
+
+    By the time the lamps were lit he'd offered her a quite indecent sum to spend six months at his country house, receiving visitors of his choosing. She declined. He asked if she'd care to see the house before making up her mind. She declined again.
+
+    “Well,” he said, folding his spectacles. “I did tell her I'd ask.”
 
     She looked down at the spread she'd laid out for him. Three identical illustrations of a winged figure taking flight.
 
     She owned one of those.
 
-    She'd scarcely had time to wonder how long he'd been waiting for this to happen when he produced a warrant for her detention. When Morben reached across the table to bind her wrists with a loop of divine light, she pocketed the deck, overturned the table, took a running jump off the quay and flew clear across the harbour.
+    She slipped the cards into her pocket and got up. Her feet carried her past the steps to the fish market, down the quay and up the gangplank of a small riverboat. She tried to stop. She tried to scream. Morben walked alongside her, explaining what would happen if she attempted to leave the grounds.
+
+    He'd thought of practically everything. There was even a little brass plate with her name on the cabin door.
+
+    She wanted very badly to put some distance between herself and that door.
+
+    A great rent opened in the air in front of her hand. Sunlight poured through it with a noise like a mainsail tearing loose in a gale. The cabin door went through the far side of the cabin, taking a good part of the hull with it. Morben went overboard. By the time she had the use of her feet again the boat was settling stern first into the river.
+
+    She took a running jump off the bow and flew clear across the harbour.
+
+    It took her three attempts to get down off the roof of the customs house. By then she'd seen Morben hauled out of the water and established to her considerable satisfaction that she could do the thing with her hand again.
+
+    ## The Tattered Seraph
 
     ## The Tattered Seraph
 
@@ -116,6 +153,28 @@
 
     They travelled together for six weeks.
 
+    The first time Cephala asked about the business on the boat, an arm emerged from the folds of a cloak and offered her a hand. She took it. For the rest of the night they practised aiming at things.
+
+    She's got quite good at it since.
+
+    ## A Philosophy of Short Stays
+
+    Cephala is a fatalist. Tomorrow is a lifetime away and the number of things that can happen between now and then would stagger you. Given the choice between a small, certain good this afternoon and the prospect of something magnificent in five years' time, she'll take the afternoon. You can make fairly accurate predictions about Cephala once you understand this, a fact which would probably irritate Morben.
+
+    She'll sit perfectly still for three hours with a saucer of milk waiting for somebody's frightened kitten to come out from under a shed. Ask her to serve a term on the town council and she'll want to know what she's done to offend you. She likes the path of least resistance and will go to considerable lengths to find it.
+
+    She's particularly fond of bridges, public baths, well-kept roads and municipal waterworks. Practically everything she loves about a town is the life's work of somebody who stayed.
+
+    ## A Place at the Table
+
+    Once, coming down out of the mountains in sleet, she was taken in by a family who spoke very little Common. It took her until morning to work out where the children had slept so she could have a bed. She could fill a book with the names of people to whom she owes a night like that.
+
+    Hospitality is about as close as Cephala comes to an absolute moral conviction. Before you can trade with a stranger, marry one, learn anything from one or get so much as a letter across the mountains, somebody somewhere has to be willing to open the door.
+
+    She's an excellent guest. She can keep a table of twelve in stitches or sit up quietly with an elderly relative so the rest of the household can get some sleep. If supper was a little thin she'll ask whether her hosts would be doing her an enormous favour by taking some provisions off her hands. She's been a fool at the market again and the cheese won't keep.
+
+    As a host she'll feed you before she asks your name. Under her roof you're entitled to a safe night's sleep, even if you're Morben. She'd be quite prepared to take the first watch herself.
+
     ## Playing Cephala
 
     **Gossip.** Ask follow-up questions. Take an interest in the domestic affairs of minor NPCs. When the party returns to a village after a six-month absence, Cephala has been waiting six months to find out whether the innkeeper's daughter got into the academy. She'll happily spend good money on a round of drinks to hear the particulars. Her own affairs are, in her considered opinion, intensely private.
@@ -125,6 +184,8 @@
     **The cards.** Let your customer do most of the talking. The pictures are wonderfully suggestive and Cephala has several mutually incompatible interpretations of each, all acquired at some expense from reputable practitioners. Since meeting Morben she's taken to counting the deck before bed. The number varies.
 
     **The nose.** She can recognize a fellow passenger from a coach journey three years ago by the hair oil he uses. Give her a moment with a letter and she might tell you it spent some time in a spice warehouse. She'll also cheerfully spend the party's last hour in a town trying to identify the extraordinary scent coming from somebody's kitchen.
+
+    **Promises.** She's very particular about what she agrees to. She'll walk you to the next town. She'll see you safely aboard. She'll never say she'll be back in the spring just because you're crying on the quay and it would be such an easy thing to say.
 
     **Wanderlust.** She's always loved the first morning on a new road. Lately she's also begun to feel a considerable relief at getting out of town. She'd like to think a few days is hardly enough time to do any real damage. Morben could probably give her an exact figure.
 
@@ -156,6 +217,14 @@
 
     Give her a few happy accidents as well. A great many people are very glad indeed that Cephala Fortina came to town. Morben's wife is one of them.
 
+    ## The Others
+
+    Give each of the Aasimar one good story about an unlikely turn of events. Let them disagree about whether it means anything. The woman above the gaming house puts her good fortune down to excellent business sense. The man in the cage might have quite a bit to say about the word *fortune*.
+
+    The momentary exchange of sight is mutual. Everything else is worth asking about. Some have put thousands of miles behind them. Some have deep roots. Cephala learnt her guest manners in other people's houses, and she's perfectly capable of being appalled by those of a fellow Aasimar.
+
+    Of all the ones Morben has tracked down, Cephala alone can call on anything like the power that sank his boat. He'd very much like to know whether the others are capable of it. Consider what he knows about the precise circumstances under which she first did it.
+
     ## A Map for Another Player
 
     Leave the discovery to one of Cephala's travelling companions. Morben's ledger is arranged by incident, with whole years missing where nothing of interest came to his attention. He has no idea what her travels look like on a map. Neither does Cephala.
@@ -171,21 +240,24 @@
 
     Perhaps the scholars have spent centuries looking for a capital. Try looking at the distance between old wells. At the custom, observed in half a dozen otherwise unrelated countries, of laying one extra place at a wedding supper. At the little shelters built into the lee of mountain passes, each just within a day's walk of the next.
 
-    The Seraph may once have been the guardian of roads, hospitality and chance encounters. Its people might have walked the figure as an act of worship. If so, Cephala has been keeping something alive.
+    The Seraph may once have been the guardian of roads and chance encounters. Its people might have walked the figure as an act of worship. If so, Cephala has been keeping something alive. Are any of the others walking another part of it?
 
     There's a less comforting possibility. The figure is a letter. Someone who can see the whole world at once is being told, very slowly, where to find her.
 
-    ## Inquisitor Morben
+    ## Morben's Research
 
-    Morben can document the consequences of a hundred introductions. He has no idea how many introductions Cephala has made. His wife has pointed this out.
+    Morben once advised a valley full of people to stay put. In every future he could see, the advancing army turned south at the ford. He's been back to the valley several times since. There's still a great deal of disagreement about who told the colonel you could get a baggage train over the northern pass.
 
-    He'd like to establish whether a prolonged stay in one place increases the effect. His proposed experiment involves six months at a secluded abbey under his personal supervision. He's prepared to offer very comfortable terms and has the authority to dispense with her consent.
+    He wants to know how to recognize the moment his sight becomes unreliable. By now he's spent his savings, given up a lucrative practice and travelled halfway round the world in pursuit of a woman he met over tea. His wife has suggested he include himself in the ledger.
 
-    Before the party gets there, decide who else the Inquisition has seen fit to house at the abbey. Think about what Morben is proposing to put in their midst.
+    Play him as a man Cephala would thoroughly enjoy having dinner with if she could be sure of being allowed to go home afterwards. He remembers everybody she's ever asked after. He's also capable of arranging for the party to miss the last ferry so he can see what happens when they spend the night at an inn he's been watching for a month.
+
+    * **A proposal.** Morben has foreseen the execution of an innocent man. He's tried bribing the magistrate, hiring counsel and arranging an escape. Every morning he sees the same scaffold. Would Cephala be willing to spend an afternoon in the common room opposite the courthouse?
+    * **An unwelcome guest.** A very wet Morben knocks on the party's door in the middle of the night. One of the others has taken exception to his methods. He wants sanctuary. A little later there's a second knock.
 
     ## The Pact
 
-    Use Great Old One mechanics. Her *Book of Shadows* opens between two cards when she fans the deck just so. *Eldritch Blast* looks like sunlight coming through rents in a heavy curtain. *Arms of Hadar* fills the air with thrashing strips of cloth, each sewn with dozens of startled, blinking eyes.
+    Use Great Old One mechanics. At level 5, give *Eldritch Blast* both *Agonizing Blast* and *Repelling Blast*. She can put two bolts into a single target for 2d10 + 8 force damage and push it up to 20 feet away if both hit. She's had plenty of practice keeping people at a distance since the harbour. Her *Book of Shadows* opens between two cards when she fans the deck just so. *Eldritch Blast* looks like sunlight coming through rents in a heavy curtain. *Arms of Hadar* fills the air with thrashing strips of cloth, each sewn with dozens of startled, blinking eyes.
 
     Cephala recognizes the Seraph by scent even in dreams. Old parchment, wet wool and rancid rose oil. On a particularly good night the wool smells of sunshine and the roses are fresh.
 
@@ -227,4 +299,4 @@
 
 ??? danger "Session Zero Considerations"
 
-    Check whether the other players want Cephala meddling in their characters' love lives. There's a whole world of eligible NPCs if they don't. Agree with the DM on how much trouble her reputation should bring to the party. The jinx works best when it gives people interesting choices, and her wanderlust can be played just as well poring over a timetable as dragging everyone out of town.
+    Check whether the other players want Cephala meddling in their characters' love lives. There's a whole world of eligible NPCs if they don't. Morben uses magic to abduct Cephala. Discuss how much of that loss of control you want to revisit in play and how much trouble her reputation should bring to the party. The jinx works best when it gives people interesting choices, and her wanderlust can be played just as well poring over a timetable as dragging everyone out of town.
