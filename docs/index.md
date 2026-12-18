@@ -91,6 +91,16 @@
 </figure>
 
 <figure class="character-card">
+  <img src="assets/characters/cephala-fortina.webp"
+       alt="Cephala Fortina, Aasimar bard (College of Dance)" loading="lazy">
+  <span class="name" id="name-cephala-fortina">Cephala Fortina</span>
+  <figcaption id="cap-cephala-fortina">
+    Travelling fortune-teller, folk musician and incorrigible gossip who learns the wedding dance in every town and never stays much longer than a week. She couldn't tell you why. The last time she lingered for a fortnight, she went on three dates and started a war.
+  </figcaption>
+  <a href="character_concepts/cephala-fortina" aria-labelledby="name-cephala-fortina cap-cephala-fortina"></a>
+</figure>
+
+<figure class="character-card">
   <img src="assets/characters/cog-stool.webp"
        alt="Cog-Stool, Warforged Spore Druid" loading="lazy">
   <span class="name" id="name-cog-stool">Cog-Stool</span>

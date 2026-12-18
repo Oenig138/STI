@@ -21,16 +21,16 @@
 
     * Wherever you go, find out what they dance at weddings. Get somebody to teach you. Ask the musicians for the verses they left out.
     * Set up your card table at the market. By lunch you'll know who's sleeping with whom. By dinner you'll have a fairly good idea of who ought to be.
-    * Take the path of least resistance. Be an excellent guest. Feed whoever turns up at your door.
-    * In a fight, encourage your friends and slap the living daylights out of somebody. You can do both in the same bonus action.
+    * Be an excellent guest. Feed whoever turns up at your door. Never stay anywhere much longer than a week. You couldn't tell anyone why.
+    * In a fight, encourage your friends and slap your enemies. You can do both in the same bonus action. A really good slap will put a grown man on the floor.
 
-    A diviner named Morben has been following Cephala around trying to establish why his forecasts go spectacularly wrong whenever she comes to town. An attempt to secure her cooperation cost him a riverboat. That's how she found out she could fly.
+    A diviner named Morben would very much like to know why his forecasts go to pieces whenever Cephala comes to town. His attempt to find out cost him a riverboat. That's how she found out she could fly.
 
 ??? info "Deep Dive"
 
     ## The Family Business
 
-    The Fortinas, a large and affectionate family of perfumers, took Cephala in as a toddler along with a battered deck of illustrated cards. She grew up travelling the ingredient routes with her eldest brother Davian. At thirteen she could pick out the six ingredients in a rival's best-selling fragrance and had to be physically removed from a saffron stall after Davian, the merchant and two interested bystanders had all agreed she was getting a very good price indeed.
+    The Fortinas, a large and affectionate family of perfumers, found Cephala on their doorstep as a toddler, clutching a battered deck of cards. She grew up travelling the ingredient routes with her eldest brother Davian. At thirteen she could pick out the six ingredients in a rival's best-selling fragrance and had to be physically removed from a saffron stall after Davian, the merchant and two interested bystanders had all agreed she was getting a very good price indeed.
 
     She still sends home promising samples. In return she gets long letters full of family gossip, liberally annotated by the other members of the family.
 
@@ -38,79 +38,73 @@
 
     Cephala plays the pipes and the viol, calls dances and can usually earn her supper by teaching the local youngsters something their parents will disapprove of. She's learnt three different versions of the same harvest dance in three villages within walking distance of one another. Each village was kind enough to correct her.
 
-    Ask where she picked up a tune and you'll get the name of the woman who taught it to her, the history of the mine collapse commemorated in the last verse and a fairly partisan account of the subsequent dispute over compensation. Ask for the tune by name and you may have to hum a few bars.
+    Ask where she picked up a tune and you'll get the woman who taught it to her, the mine collapse in the last verse and a fairly partisan account of the dispute over compensation.
 
-    She makes better money telling fortunes. A young woman sits down to ask whether she'll ever marry. Half an hour later Cephala knows all about the cost of an apprenticeship in the capital, has offered to write to a saddler of her acquaintance and is trying to remember whether his youngest is still single. People come back years later to tell her how it all turned out. She can generally remember everybody concerned, down to the fellow who lent them the horse.
+    She makes better money telling fortunes. A young woman sits down to ask whether she'll ever marry. Half an hour later Cephala knows all about the cost of an apprenticeship in the capital and is trying to remember whether a saddler of her acquaintance has a son still single. People come back years later to tell her how it all turned out. She remembers everybody, down to the fellow who lent them the horse.
+
+    ## The Cards
+
+    Nobody has ever identified the deck. The illustrations are hand-painted and rather peculiar: a woman with a lantern where her head should be, a bridge over dry ground, a wedding table laid with one chair too many, a heap of rags with a great many eyes. Customers find them wonderfully suggestive. Cephala has several mutually incompatible interpretations of each, acquired at some expense from reputable practitioners, and pays them very little attention.
+
+    She counts the deck before bed. The number varies. She's stopped mentioning this to people.
 
     ## A Fortnight in Good Company
 
     The first gentleman took her dancing. The second took her to the races. The third, a very promising young man indeed, took her to see the municipal waterworks, having remembered something she'd said in passing about the distillation of rose oil.
 
-    All three knew about one another. All three had found the situation rather amusing. On the morning of the fourteenth day they met in a meadow to fight a duel in defence of her honour, an undertaking for which nobody had thought to seek her approval. How one arranges a three-way duel is lost on Cephala. Apparently there was some confusion about it in the meadow as well.
+    All three knew about one another. All three found the situation rather amusing. By the tenth day the town had begun to give Cephala the creeps, though she couldn't have said why. She stayed for the third gentleman.
 
-    All three were dead by sundown. The two principal border fortresses and the cavalry supposed to relieve them had all lost their commanding officers. The king across the river had waited twenty years for a favourable occasion to press a territorial claim. He got one.
+    On the morning of the fourteenth day the three of them met in a meadow to fight a duel in defence of her honour, an undertaking for which nobody had thought to seek her approval. How one arranges a three-way duel is lost on Cephala. Apparently there was some confusion about it in the meadow as well.
+
+    All three were dead by sundown. Between them they had commanded both border fortresses and the cavalry meant to relieve them. The king across the river had waited twenty years for a favourable occasion to press a territorial claim. He got one.
 
     Cephala learnt of the invasion from a family fleeing the border on foot. She gave them her mule.
 
-    ## A Family Resemblance
-
-    On first meeting certain other Aasimar, Cephala briefly sees herself through their eyes. The first time it happened she was twelve. Through the bars of a cage on a cart she saw a little girl standing in the road with a pear in each hand. Herself.
-
-    “Did you get that too?” asked the prisoner.
-
-    In a ditch outside Belmouth she saw herself kneeling over a badly beaten woman, feeling for a pulse. In a crowded gaming house she got a splendid view of the back of her head from the private balcony of the city's most powerful criminal.
-
-    They spent an evening comparing notes. Quite a few of their kind seemed to be great travellers. Her hostess had lived above the gaming house for forty years and saw very little reason to go downstairs.
-
-    “Have you ever managed to see through somebody's eyes a second time?”
-
-    “My dear, I've had a man on the payroll for nineteen years trying to do it from the other side of a card table.”
-
     ## Morben the Diviner
 
-    Morben paid for a reading and stayed for tea. He'd brought a ledger detailing six years of professional embarrassments, including a completely unforeseen invasion, the sudden consolidation of two merchant fleets through a marriage she'd arranged and the flight of a bishop following an unfortunate remark Cephala had made about his perfume.
+    Morben paid for a reading and stayed for tea. He was courteous, attentive and knew the names of a great many people she'd introduced to one another. He'd also brought a ledger of six years' professional embarrassment: an invasion nobody had foreseen, two merchant fleets consolidated by a marriage she'd arranged, a bishop who had fled the country following an unfortunate remark Cephala made about his perfume. She could clear that last one up. The stuff was counterfeit and she'd offered to get him his money back. How was she to know he owned the distillery?
 
-    She could clear that last one up. The stuff was counterfeit and she'd offered to get him his money back. How was she to know he owned the distillery?
+    He'd pay handsomely to know where she was going next. She couldn't tell him. She never knows until the morning she leaves. He didn't believe her.
 
-    Morben offered her an indecent sum to spend six months at his country house receiving visitors of his choosing. She declined. A little later she found herself walking down the quay towards his boat. She tried to stop. Her feet kept going. Morben walked alongside her explaining what would happen if she attempted to leave the grounds.
+    He offered her passage downriver, since she was leaving anyway. Cephala has never refused hospitality in her life. There was a little brass plate with her name on the cabin door. Over an excellent supper he explained, very kindly, that the boat wouldn't be putting in at her town. He'd planned her route for the coming year and was curious to see what became of his forecasts.
 
-    He was an exceptionally poor lead.
+    She offered him a reading, for old times' sake, and laid out three cards. Three identical winged figures, all taking flight. Cephala has counted that deck more times than she can remember. It has never had three of those. It has never had two.
 
-    She found a little play in her left ankle, shifted her weight onto the wrong foot and turned her hips. Morben recognized the opening steps of a southern wedding dance. His wife had insisted they learn it for their anniversary.
+    Then a timber barge that had no business on the river at that hour came round the bend. A deckhand caught her arm on the way to the rail. She slapped him into the river and apologised.
 
-    He'd never seen it end quite like that.
+    Cephala had been casting spells for years. What frightened her was jumping clear of the wreck and finding herself forty feet above the water on a pair of luminous wings.
 
-    “Jump, darling. You'll make it,” she called to the cabin boy hesitating at the rail, and in the same movement slapped Morben clean off the gangplank.
-
-    A deckhand went for her, she cast *Thunderwave*, and in the ensuing confusion she did something with *Shatter* that Davian had expressly warned her against doing aboard a wooden vessel.
-
-    Cephala had been casting spells for years. What frightened her was jumping clear of the wreck and finding herself forty feet above the harbour on a pair of luminous wings.
+    Morben was fished out downstream. A very gracious letter of apology was waiting for her at the next inn. She hadn't told anybody where she was going.
 
     ## The Tattered Seraph
 
-    Very occasionally, Cephala dreams of something buried under layers of rotting sailcloth, bridal silk and old travelling cloaks. Hundreds of eyes are sewn into the fabric. A few have been sewn shut. It smells of mildew, parchment and rancid rose oil.
+    Very occasionally, Cephala dreams of something heaped under layers of rotting sailcloth, bridal silk and old travelling cloaks. Hundreds of eyes are sewn into the fabric. A few have been stitched shut. It smells of mildew, parchment and rancid rose oil.
 
-    It seems to remember her. Once it tried to describe the day she was born. Several voices disagreed about the year, the shape of the coastline and which of them had drowned.
+    It never looks at her. It seems to be searching for something, slowly and without much hope, the way people go through the ashes of a house. She wakes with the feeling of having been in a crowded room where nobody could remember their own name.
 
-    *The Tattered Seraph* is her own name for it. She's no idea what it is or what it wants. On waking she sometimes has to wait a few minutes for her own memories to sort themselves out.
+    *The Tattered Seraph* is her own name for it. She's no idea what it is and has yet to meet anybody who's heard of it.
+
+    ## Others of Her Kind
+
+    Every so often Cephala's attention snags on a stranger for no reason she can put her finger on. A prisoner in a cage on a cart when she was twelve. A woman kneeling in a ditch outside Belmouth. A lady on the private balcony of a gaming house. They tend to look back. Then the moment passes and she forgets the feeling entirely, until the next time.
 
 ??? info "Playing Cephala"
 
-    **A philosophy of short stays.** Tomorrow is a lifetime away. Offer her a modest good this afternoon or something magnificent in five years' time and she'll take the afternoon. She'll sit perfectly still for three hours with a saucer of milk waiting for a frightened kitten to come out from under a shed. Ask her to serve a term on the town council and she'll want to know what she's done to offend you.
+    **Restlessness.** She loves the first morning on a new road. After a week or so a town starts to give her the creeps. She has no explanation and has stopped looking for one. Ask her to serve a term on the town council and she'll want to know what she's done to offend you.
 
-    **Hospitality.** She could fill a book with the names of strangers who've given her a bed. Before you can trade with somebody, marry them or get so much as a letter across the mountains, somebody somewhere has to be willing to open the door. Under her roof you're entitled to a meal and a safe night's sleep, even if you're Morben. She'll take first watch.
+    **Patience.** None of which stops her sitting perfectly still for three hours with a saucer of milk, waiting for a frightened kitten to come out from under a shed. The kitten has been riding in her pack ever since.
 
-    **Guest manners.** Keep a table of twelve in stitches or sit up quietly with an elderly relative so the family can get some sleep. If supper was a little thin, ask your hosts to do you an enormous favour and take some provisions off your hands. You've been a fool at the market again and the cheese won't keep.
+    **Hospitality.** Before you can trade with somebody, marry them or get so much as a letter across the mountains, somebody somewhere has to be willing to open the door. Under her roof you're entitled to a meal and a safe night's sleep, even if you're Morben. She'll take first watch. If supper was a little thin, she'll ask her hosts to do her an enormous favour and take some provisions off her hands. She's been a fool at the market again and the cheese won't keep.
 
     **Matchmaking.** Get two people talking about something they're both a little embarrassed to be so interested in. Find an excuse to leave. Spend the next hour behind a partition.
 
     **The nose.** She can recognize a fellow passenger from a coach journey three years ago by his hair oil. She'll cheerfully spend her last hour in town tracking down an extraordinary smell coming from somebody's kitchen.
 
-    **The slap.** A very pleasant fellow wanderer from somewhere far to the east taught her one afternoon with a sack of barley suspended from an oak. He claimed a good slap could unhorse a cavalryman. She's yet to have occasion to try.
+    **The slap.** Her mother taught her. Perfumers meet a great many gentlemen who believe they're entitled to sample the merchandise. Delivered properly it's a gracious little gesture, and it will put a grown man on the floor.
 
     *“It's all in the hips, really. And I have excellent hips.”*
 
-    **Travelling companions.** The party offers a delightful loophole. She gets to leave every few days and take her friends with her. Of course, the people who heard the story of the duel in one town will be there when she tells it in the next. Somebody may notice she's been to three different operas with the third gentleman, all on the same evening.
+    **Travelling companions.** The party is a delightful loophole: she can leave every few days and take her friends with her. But the people who heard the story of the duel in one town will be there when she tells it in the next. Somebody may notice she's been to three different operas with the third gentleman, all on the same evening.
 
     She generally leaves out the waterworks. She'd been looking forward to seeing him again.
 
@@ -118,24 +112,32 @@
 
     ## A Walking Crossroads
 
-    In Cephala's vicinity people whose paths might never have crossed are liable to meet. The fence who's agreed to buy the stolen reliquary arrives early, just as the cleric's mother comes downstairs for breakfast. Give them a moment to recognize each other.
+    In Cephala's vicinity people whose paths might never have crossed are liable to meet. The fence who's agreed to buy the stolen reliquary arrives early, just as the cleric's mother comes downstairs for breakfast. A timber barge comes round the bend. Give them a moment to recognize each other.
 
-    Give her some happy accidents too. The other Aasimar have their own stories about extraordinary coincidences, their own manners and widely differing opinions on the merits of travel. The woman above the gaming house attributes her good fortune to excellent business sense.
+    ## The Figure
 
-    ## A Map for Another Player
+    Cephala's restlessness isn't temperament. For years she has been walking a vast figure across the roads of the world, and every leg has made perfect sense to her: a spring fair, a debt to collect, a woman on the coach who said the pears were in season. Stay off the figure too long and the place starts to feel wrong. The fortnight that ended in a war is the longest she's ever resisted it. Whether the war was the Seraph's doing, or simply what happens when a crossroads stays put, is up to you.
 
-    **Cephala has been dancing the Tattered Seraph's patterns across the roads of the world for years.** She doesn't know it. Neither does Morben. His ledger records incidents, with whole years missing where nothing of interest came to his attention.
+    Nobody knows this, Morben included. Leave the discovery to another player.
 
-    * Pick a distinctive figure you can trace between settlements on your campaign map. Repeat it on a different scale elsewhere. Include an odd little detour or a stretch she doubles back on.
-    * Give a companion with an interest in maps Cephala's book of purchases. She needs help working out where she met somebody. The dates and places are all there, along with several perfectly good reasons to go miles out of her way for pears.
-    * A few sessions later, give that player a drawing of the same figure embroidered on a scrap of old sailcloth. Let them get the map out. Cephala recognizes the stitching from her dreams **after** her companion shows her the pattern.
-    * If the party has travelled part of the figure together, they may be able to predict the next turn. Let them take either fork. Leave open whether anybody, even the Seraph, remembers what the completed figure means.
+    * Trace a distinctive figure between settlements on your campaign map, with an odd detour or a stretch she doubles back on. Repeat it at a different scale elsewhere.
+    * Ask a companion with an interest in maps to help Cephala work out where she met somebody. Her book of purchases has all the dates and places.
+    * A few sessions later, give that player the same figure embroidered on a scrap of old sailcloth. Let them get the map out. Cephala recognizes the stitching from her dreams only **after** her companion shows her the pattern.
+    * Once they can predict the next turn, let them take either fork.
+
+    Whoever first walked it left traces: old wells a day's walk apart, and a custom in half a dozen unrelated countries of laying one place too many at a wedding supper.
+
+    ## The Seraph
+
+    Whatever the Seraph once watched over, its people forgot it, or it forgot them. It doesn't know Cephala and has no interest in her. It is enormous, badly torn and still searching.
+
+    Cephala spends her life doing what it can't: carrying tunes, names and the verses people left out from one community to the next before they're forgotten. Whether that can mend something so badly torn is a question for the campaign. She doesn't know she's being asked.
 
     ## Morben's Research
 
     Morben once advised a valley full of people to stay put. In every future he could see, the advancing army turned south at the ford. There's still considerable disagreement about who told the colonel you could get a baggage train over the northern pass.
 
-    He needs to know when his sight becomes unreliable. He's abandoned a lucrative practice, spent his savings and travelled halfway round the world in pursuit of a woman he met over tea. His wife has suggested he include himself in the ledger.
+    He needs to know when his sight becomes unreliable. He's abandoned a lucrative practice and spent his savings pursuing a statistical anomaly he met over tea. His wife has suggested he include himself in the ledger.
 
     * **A proposal.** Every morning Morben foresees the execution of an innocent man. He's tried bribing the magistrate, hiring counsel and arranging an escape. Still the same scaffold. Would Cephala spend an afternoon in the common room opposite the courthouse?
     * **An unwelcome guest.** A very wet Morben knocks in the middle of the night. One of the others has taken exception to his methods. He wants sanctuary. A little later there's a second knock.
@@ -180,4 +182,4 @@
 
 ??? danger "Session Zero Considerations"
 
-    Check whether the other players want Cephala meddling in their characters' love lives. There's a whole world of eligible NPCs if they don't. Discuss how much of Morben's magical coercion the table wants to revisit. Her wanderlust can be played just as well poring over a timetable as dragging everyone out of town.
+    Check whether the other players want Cephala meddling in their characters' love lives. There's a whole world of eligible NPCs if they don't. Agree how often Morben should turn up. Her wanderlust can be played just as well poring over a timetable as dragging everyone out of town.
