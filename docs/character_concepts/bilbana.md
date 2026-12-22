@@ -12,6 +12,8 @@
 - **Class:** Rogue 4 (Arcane Trickster) / Artificer 1
 - **Background:** Sage
 - **Former occupation:** Custodian of the Lower Collections
+- **Important contact:** [Orfan](orfan.md), archaeologist and dear friend
+- **Familiar:** Footnote, a gecko (use the Lizard stat block)
 
 ??? info "Quick Intro"
 
@@ -87,6 +89,26 @@
 
     She misses home most acutely at about four in the afternoon. Sometimes she'll move her chair a few inches into a patch of sunlight and sit there for a bit with her eyes closed.
 
+    It took her a few days to work out what she missed about the drainage gallery. Then a coach came rattling past her on the high road and she ran after it.
+
+    Bilbana likes going *fast*.
+
+    She'd reached late middle age without ever having ridden a horse. On her first outing she spent the better part of an hour at a walk, asking the woman teaching her to ride all sorts of sensible questions about the animal's feet. The first time they broke into a canter she laughed so hard they had to pull up.
+
+    These days, if somebody has to ride back to the last village for something, Bilbana is already halfway to the stable. Once she came back with the missing tent pegs, put them carefully into the hand of the man who'd forgotten them and asked, with considerable hope, whether he'd had a good look through the rest of his things.
+
+    ## What moves her
+
+    Honour, motherland, duty, tradition. Bilbana knows what the words mean. She can tell when somebody's coming to the stirring part of a speech because their voice changes and the people around her sit up a little straighter. She's occasionally wondered what it feels like.
+
+    A young officer once spent most of an evening trying to impress upon her the honour of keeping the last watch at the tomb of the city's founder. It was an ancient tradition. His family had supplied a volunteer every year for eleven generations. Bilbana listened with interest and asked whether he'd ever managed to trace the family back any further.
+
+    Eventually he admitted that his father was dying and he was afraid the old man wouldn't last the night.
+
+    *“Oh, love. Give me the lamp.”*
+
+    She stayed till sunrise. She'd have done it for him any night of the year. It never occurred to her that it might matter who held the lamp.
+
     ## Sample Quotes
 
     - *“I've done your boots. Try them on. Now, there are two schools of thought about the heel.”*
@@ -117,6 +139,14 @@
     Asked for a professional opinion of his work, Bilbana will take a moment to find a kind way of putting it.
 
     *“You see, he's very fond of that forest. And I'm afraid once he's decided what would be a lovely thing to be true about it, the poor forest has very little say in the matter.”*
+
+    Orfan is the first person she'd go to if she found something peculiar growing in a ruin. She'd ask him to bring his oldest field journals and, if he wouldn't mind, leave the harp at home. If she were feeling particularly low she'd ask him to bring the harp.
+
+    ## Footnote
+
+    Bilbana's familiar is a gecko who spends most of a dungeon expedition wandering along the walls at about eye level, stopping every few feet to lick one eye, then the other. He's very good at finding the narrow gaps around concealed doors. He's equally interested in the narrow gaps around perfectly ordinary doors.
+
+    Bilbana has a habit of looking through his eyes while she's talking to you. You can usually tell when she's doing it because she'll lean sideways to get a better look at something on your collar from across the room.
 
     ## Ramesses
 
