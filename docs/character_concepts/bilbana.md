@@ -13,6 +13,7 @@
 - **Background:** Sage
 - **Former occupation:** Custodian of the Lower Collections
 - **Important contact:** [Orfan](orfan.md), archaeologist and dear friend
+- **Old friend:** Sael, Shadar-kai, still at it
 - **Familiar:** Footnote, a gecko (use the Lizard stat block)
 
 ??? info "Quick Intro"
@@ -23,7 +24,7 @@
 
     **Backstory (Short Form)**
 
-    The faculty found a little room in the basement for a remarkably gifted student who kept making shit up. Six years later the dean went down to see how the inventory was coming along. Bilbana escaped arrest by greasing a sloping corridor, withdrawing into her shell and hurtling into an underground stream. She's looking for work and would dearly love news of a few old friends still in the basement.
+    In her youth Bilbana broke into dog tracks and let everybody out. Later she broke into bakeries and fixed the oven. The faculty found a little room in the basement for a remarkably gifted student who kept making shit up. Six years later the dean went down to see how the inventory was coming along. Bilbana escaped arrest by greasing a sloping corridor, withdrawing into her shell and hurtling into an underground stream. She's looking for work and would dearly love news of a few old friends still in the basement.
 
     **Playing Bilbana**
 
@@ -32,6 +33,20 @@
     - **Companionship.** Pick up an interest from another party member. Follow up on it three sessions later. Bring them something you made.
 
 ??? info "Deep Dive"
+
+    ## Before the birds
+
+    There were five of them to begin with. They did dog tracks, puppy mills and fighting pits, generally the night before a big purse. One did the talking, one held the lamp and Bilbana did the locks.
+
+    They weren't especially nice about it. A kennel master who'd been drowning the slow ones was found at dawn in his own cage, wearing the muzzle. Bilbana had oiled the hinges first. They squeaked, and it upset the dogs.
+
+    People lost fortunes. Then the people who'd lost fortunes hired other people. There's a long groove across the back of Bilbana's shell that she'll tell you came from a door.
+
+    The trouble with opening forty cages is that you then have forty dogs. The others would be planning the next one while Bilbana sat up with the splints.
+
+    When the company broke up, she kept the hours. A baker came down one morning to find his oven door hanging straight and a note on the shutter.
+
+    *“Your back window's a disgrace. I've done the latch. Lovely rolls.”*
 
     ## The appointment
 
@@ -54,6 +69,8 @@
     The faculty received regular progress reports. In six years Bilbana had measured nearly everything.
 
     She ate her sandwiches out of old unsorted manuscripts and did most of her tinkering on a massive, almost certainly cursed runestone whose upper face was true to within a hair's breadth across four feet. She'd drilled a couple of holes in it to accommodate the vice.
+
+    She opened her post with the claw of a lich. Of the four whispering astrolabes in the collection, one timed the eggs, one had been fitted to the boot cleaner and the other two were kept in separate rooms because of something one of them had said.
 
     One winter she found a remedy for chilblains in a book of rites entrusted to the university on the express understanding that its contents would remain a secret of the order. By February every laundress in the place had a pot of it. When the sisters wrote to ask how many people had seen the recipe, Bilbana sent them a sheaf of grateful letters from the women, some of whom had described their ailments in considerable detail.
 
@@ -134,6 +151,8 @@
 
     *“Oh, he likes both.”*
 
+    Late in the evening he told her about the students, the animals and the knives. Bilbana put down her tea. She asked what they'd looked like, who had paid for the cages and which way the doors opened. She didn't offer a single theory.
+
     They parted on excellent terms. Bilbana still writes to Orfan whenever she comes across an interesting fern. She encloses it between two sheets of whatever happens to be handy.
 
     Asked for a professional opinion of his work, Bilbana will take a moment to find a kind way of putting it.
@@ -141,6 +160,16 @@
     *“You see, he's very fond of that forest. And I'm afraid once he's decided what would be a lovely thing to be true about it, the poor forest has very little say in the matter.”*
 
     Orfan is the first person she'd go to if she found something peculiar growing in a ruin. She'd ask him to bring his oldest field journals and, if he wouldn't mind, leave the harp at home. If she were feeling particularly low she'd ask him to bring the harp.
+
+    ## Sael
+
+    Sael is Shadar-kai. He held the lamp. After the kennels he went on to moneylenders, then landlords, then a magistrate. The last time Bilbana saw him, he had a list.
+
+    He hasn't changed a bit. He remembers the name of every dog. He was standing next to Bilbana when she got the groove in her shell, and there was no door.
+
+    They wrote to each other for years. Sael's letters were short and accurate. Bilbana's were neither, and he kept them all.
+
+    He's never asked her for anything.
 
     ## Footnote
 
@@ -166,6 +195,10 @@
 
     ## Adventure Hooks
 
+    - **An old favour.** Sael is going to hang for forgery and needs a smuggler. He ruined a moneylender, thoroughly, and he's proud of it. Everything he knew about the man came out of a letter from Bilbana. She'd met him once, found him rather dull and livened him up. Sael believed every word. The moneylender is alive and has a fair idea of what was said about him. Bilbana will recognise her own prose. Let her be the first to work it out, and leave it to her whether she tells Sael.
+
+        How they get him out is up to the table. If anybody's stuck, he's grey, he can lie very still and Bilbana spent six years doing the paperwork for funerary antiquities. She'd put a cushion in the sarcophagus.
+    - **Something to sharpen.** The coven that used Orfan never left the university. After he told her, Bilbana went through the cellars for a week and found nothing. But people brought her blades to sharpen for six years, and they weren't all laundresses.
     - **A request from the faculty.** The new custodian has been told to restore the galleries to their original condition. Could Bilbana please explain, in confidence, which of the doors are load-bearing?
     - **An overdue letter.** Orfan sends back a fern. He's interested in the sheet it came in. Somebody drew a very familiar stretch of the Ancient Paths on the reverse, several centuries before the oldest survey he knows of. Does Bilbana still have the rest of the map?
     - **A forwarding address.** A porter catches up with the party carrying a parcel of small personal effects from the basement. Among them is a note in a very old hand asking when Bilbana expects to be back.
@@ -180,7 +213,7 @@
     - **True Strike with shortsword** +7 to hit, 2d6 + 4 damage plus 2d6 when Sneak Attack applies
     - **Spell save DC** 15 · **Spell attack** +7 · **Level 1 slots** 3
     - **Cantrips** Blade Ward, Create Bonfire, Guidance, Mage Hand, Mending, Message, Minor Illusion, True Strike
-    - **Arcane Trickster** Cause Fear, Disguise Self, Find Familiar, Ray of Sickness
+    - **Arcane Trickster** Cause Fear, Disguise Self, Find Familiar, Ray of Sickness. All but the gecko date from the kennel years.
     - **Magic Initiate** Shield, including one free casting per Long Rest
     - **Artificer** Prepare two each day. Cure Wounds and Grease are good travelling companions. Keep tools handy for Artificer casting.
 
