@@ -1,369 +1,227 @@
 # Rikiki Twilk
 
-![Rikiki Twilk](assets/rikiki-twilk.png){ width="300" }
+![Rikiki Twilk](../assets/characters/rikiki-twilk.webp){ width="300" }
 
 > *"I grew up with bullies like you. I know the way you look for weakness. Go ahead. Look close. I have all day."*
 
-**A small Aarakocra with a large maul and a written moral code, Rikiki Twilk is the rarest of adventurers: genuinely good, genuinely limited, and completely unwilling to stop. The world keeps generating new exceptions to his List. He keeps updating it anyway.**
+**A small Aarakocra with a large maul and a written moral code. Once contractually obliged to cheat in front of several hundred children a night, Rikiki now makes a living trying to be good. The world keeps generating new exceptions to his List. He keeps updating it.**
 
 ---
 
 ## Basic Information
 **Species:** Aarakocra  
 **Class:** Barbarian 5 (Path of the Zealot)  
-**Age:** 20
+**Age:** 20  
 **Background:** Travelling Mercenary (Custom)  
 **Alignment:** Lawful Good
 
 ??? info "Quick Intro"
 
     **At the Table**
+    **At the Table**
 
-    * Carries a battered, constantly revised sheet of parchment — the List — which he consults before, during, and occasionally 
-    mid-combat
-    * Speaks plainly, without irony; his sincerity is total and slightly unnerving
-    * Wants to make the world more just, one proportionate bonk at a time; fears making the wrong call more than any physical 
-    threat
-    * Generates scenes organically: the List is a prop, a pressure point, and a philosophical argument all at once
+    Rikiki consults a battered sheet of parchment before a fight, after a fight and occasionally between swings. He wants to make the world more just, one proportionate bonk at a time. If you have information which might affect the size of the bonk, speak up.
 
     **Backstory (Short Form)**
 
-    Rikiki has been defending people who couldn't defend themselves since he was a fledgling. He's been a conscript, a mercenary — briefly — and a freelance agent of rough justice ever since. He left the mercenary life the moment he understood what "tribute" and "loot" meant, and he hasn't looked back. He has enemies. He doesn't consider this a problem.
+    Former professional wrestling villain, conscript, mercenary (briefly) and freelance agent of rough justice ever since. He left the mercenary life the moment he understood what "tribute" and "loot" meant. He has enemies. He doesn't consider this a problem.
 
     **Playing Rikiki**
 
-    * **Combat:** Rikiki goes straight at the most dangerous target, raging without hesitation and without retreat. He hits hard, gets back up, and hits again. Aerial dive attacks are his signature opener — the fruit stand is a calculated risk.
-    * **Roleplay:** Direct, earnest, and impossible to embarrass. He will pause mid-conversation to make a note on the List. He doesn't do this to be theatrical; he genuinely needs to write it down before he forgets.
-    * **Party Synergy:** He's a protector by instinct and will throw himself in front of danger for anyone he's decided is 
-    worth protecting, which is usually everyone. The challenge is that he may commit the party to a conflict they weren't ready 
-    for, with total conviction that this was the right call.
+    * **Combat:** Goes straight for the most dangerous opponent in a spectacular dive. The fruit stand was a calculated risk. The awning, the cart of squashes and the tax collector's prize goose came as a surprise to everyone. He will often propose the same manoeuvre again within the same fight.
+    * **Roleplay:** Direct, earnest and impossible to embarrass. Takes sarcasm at face value and thanks the speaker for the feedback. When he interrupts you to write something down, wait for him. He genuinely needs to do it before he forgets.
+    * **In a party:** Knows how to make a partner look good. If the shyest member of the party gets talked over at the duke's table, Rikiki will ask them to finish. If need be, he will ask the duke to finish listening. He'll also remember, three towns later, exactly whose idea saved their lives.
 
 ---
 
 ??? info "Deep Dive"
 
+    **The most hated bird on the circuit**
+
+    Rikiki Twilk hatched in a wagon. Circus recruiters had stolen the egg on the understanding that an Aarakocra fledgling would be a spectacular draw. They were right about the spectacle and catastrophically wrong about how much it would eat.
+
+    His closest friend was Dominic, a Dwarven strongman of considerable size and gentleness, who took one look at the undersized fledgling watching him train and handed him a smaller weight without being asked. Rikiki has been lifting ever since.
+
+    Dominic was the reigning champion of the travelling wrestling ring. It was his job to defend the honour of whichever town they'd arrived in that afternoon. Rikiki had a tiny black cape, his own entrance music and a contractual obligation to cheat.
+
+    He was magnificent. He could get his feet up on the ropes for extra leverage while pinning a man to the canvas, look the referee straight in the eye and slowly, very slowly, put a third limb on the ropes. Children who'd been warned about the language they used at home were allowed considerable latitude on these occasions.
+
+    Dominic taught him to fall, to work a crowd and to make a man who'd spent the afternoon being sick out of the back of a wagon look capable of lifting a horse. When Rikiki was ten, Dominic was also the one who sat him down and told him where the circus had got the egg.
+
+    **The Opera of the Open Hand**
+
+    For a time the circus employed [Calypso "So-So" Sonder](calypso-so-so-sonder.md). Rikiki loved the [Opera of the Open Hand](../traditions/opera-of-the-open-hand.md). He'd seen Dominic bring an entire tent to its feet a hundred times. He'd never seen anyone get that many people to go quiet.
+
+    Calypso believed that people came to the Opera to see what they might aspire to be. This was a considerable revelation to a bird who'd understood that what people wanted, on the whole, was to see him get his comeuppance.
+
+    When management let Calypso go on the entirely accurate grounds that he was losing them money, Rikiki volunteered to keep the Opera going. He knew both parts of every Challenge he'd seen. He could reproduce the most difficult sequence of falls, turns and changes of mask without a single error.
+
+    He was tone-deaf. He took his cues from the drummer's elbows. And if his opponent, moved by something a woman in the front row had shouted, decided to spare his life, Rikiki would go ahead and die anyway.
+
+    He tried very hard. For a while the musicians tried very hard too. Eventually they needed paying work. The circus lasted about another year.
+
+    **Path of the Zealot**
+
+    Ask Rikiki what he aspires to be and he'll give you a fairly detailed account of Dominic handing him a weight. He has strong views on the importance of getting the size of the weight right. Too heavy and the little fellow will hurt himself. Too light and he'll know you're humouring him.
+
+    During his time as a conscript he went back for a wounded soldier under fire. On the way out he took a spear through the side. He remembers being very angry about the difficulty of carrying someone with a spear through your side. The soldier remembers the light.
+
+    Rikiki has no idea which god, if any, took an interest in him that day. He'd be happy to meet them. He has a few questions about the war.
+
     **The List**
 
-    The List began after a smuggler talked Rikiki out of a rightful bonk with a genuinely compelling argument about grain taxes — and then turned out to be reselling stolen war reserves at a markup while also arguably shortening a war and also technically returning stolen goods to the people they were stolen from. By the time the full picture emerged, Rikiki had decided that winging it was insufficient. He needed a code.
+    The List began after a smuggler talked Rikiki out of a rightful bonk with a genuinely compelling argument about grain taxes, and then turned out to be reselling stolen war reserves at a markup while also arguably shortening a war and also technically returning stolen goods to the people they were stolen from. Rikiki decided that winging it was insufficient. He needed a code.
 
-    The List is not a simple thing. It has categories, sub-categories, marginal notes, and at least three entries that reference other entries. It is the ongoing philosophical project of a person who is aware he is not a philosopher, doing the work anyway. The more complex a moral situation becomes, the harder Rikiki works on the relevant section. He has never once concluded that there is no answer. He has concluded, many times, that he had the wrong answer and needed a better one.
+    The original entries are numbered in a large, careful hand. The amendments get smaller as they approach the edge of the parchment. A few have had to come round the corner.
+
+    > **1. Don't hurt people who haven't done anything wrong.**  
+    > *Find out first.*
+    >
+    > **2. If somebody smaller than you is being picked on, help them.**  
+    > *They can also be bigger than you.*
+    >
+    > **4. If a man surrenders you have to stop hitting him.**  
+    > *Even if he has surrendered before.*  
+    > *Ask him to put the knife down.*  
+    > *You can do this first.*
+    >
+    > **7. If people are hungry let them have the food.**  
+    > *Find out whose grain it was before the tax.*  
+    > *Find out who will be hungry in winter.*  
+    > *The army has to eat too.*  
+    > *Find out where the army is going.*  
+    > *Ask Bonnet what "technically" means. Get examples.*
+    >
+    > **11. Pay for anything you break in the course of helping somebody.**  
+    > *Also if you didn't manage to help them.*  
+    > *Also if you helped somebody else and they were just selling fruit.*
+    >
+    > **14. Respect the customs of the people whose country you are in.**  
+    > *Ask more than one person what the custom is.*  
+    > *Ask the person they are doing it to.*
+
+    There are at least three entries that refer you to other entries. One takes you back to the one you started with. Rikiki knows about that one. He's working on it.
 
     **Who He Is**
 
-    Rikiki is not a character in recovery. He has no central fracture, no buried shame, no idealized former self he's trying to return to. He was always like this: defending smaller kids on the schoolyard, pulling wounded soldiers out of danger as a conscript, walking away from mercenary coin the moment the coin turned bad. Some people are simply wired this way. He knows it costs him. He would not change it.
+    Rikiki is proud of himself. He's proud of the work. He appreciates people who are smarter than he is the way he appreciates people who are taller, happily and without rank. A twelve-year-old artificer, an ancient archdruid and the dockhand who helped him unload a wagon last Thursday get the same courteous attention. If you tell him you're a duke, he'll want to know what you did last week.
 
-    What makes him genuinely unusual — and genuinely difficult to play opposite — is that he is completely at peace with who he is. His self-knowledge is total and undefended. He knows he is not smart. He knows he overcommits. He knows parties leave. None of this reads to him as an argument to become someone else. It reads as information about the job.
+    He knows he overcommits. He knows parties leave. He knows he fails, often, in ways the locals talk about for weeks. He regards his recurring difficulty in keeping an adventuring party together as a personnel problem he hasn't solved yet.
 
-**Where He Came From**
-
-    Rikiki Twilk did not hatch in a nest. He hatched in a 
-    wagon, somewhere on a trade road, stolen before he was 
-    born by circus recruiters who had heard that an Aarakocra 
-    fledgling would be a spectacular draw and had not thought 
-    through the logistics of raising one. They were correct 
-    about the spectacle and catastrophically wrong about 
-    everything else. He was an immediate and sustained 
-    problem. He stayed anyway, because nobody knew what else 
-    to do with him, and grew up in the particular social 
-    world of people who live on the road because nowhere 
-    else will have them — loud, loyal, and largely unbothered 
-    by convention.
-
-    His closest friend was Dominic, a Dwarven strongman of 
-    considerable size and considerable gentleness, who took 
-    one look at the undersized fledgling watching him train 
-    and handed him a smaller weight without being asked. 
-    Rikiki has been lifting ever since. It explains the 
-    physique, which is not what anyone expects from an 
-    Aarakocra. It also explains the acrobatics — circus 
-    training produces a particular kind of physical fluency 
-    that pure martial discipline never quite replicates. 
-    When he dives from altitude and rolls clear of the 
-    landing, that's Dominic's influence, applied to 
-    situations Dominic never intended.
-
-    He was ten years old when two things happened in the 
-    space of a single night that he has never fully 
-    separated in his memory. The first was Dominic sitting 
-    him down and telling him the truth: that he had been 
-    stolen. That the egg thieves had taken him from 
-    somewhere before he was born, and nobody in the circus 
-    had told him because nobody had known how. Rikiki had 
-    only just begun to wonder where he came from. The 
-    answer arrived all at once, with no softening and 
-    nowhere to put it.
-
-    The second thing was the accident. The details are 
-    his to keep, but the shape of it is this: someone 
-    died because of a lie, or a corner cut, or a debt 
-    unpaid — the specific mechanism of circus dishonesty 
-    that management had always known about and quietly 
-    decided was acceptable. When it stopped being 
-    acceptable, management looked away. Rikiki watched 
-    them look away.
-
-    He ran that night. He has never gone back. The List 
-    began shortly afterward — not as a philosophical 
-    exercise, but as a practical response to a world that 
-    had just demonstrated, in one concentrated evening, 
-    exactly what it was capable of. He needed a code. 
-    He started writing one. He has not stopped.
-
-    **The Flaw That Matters**
-
-    Rikiki will pursue a righteous outcome past the point where the pursuit causes more harm than the original wrong. Not from cruelty, not from blindness — but because stopping feels, to him, like conceding that there was no answer. And that he cannot do. This is the flaw that gets people hurt. It is also the flaw that, in his best moments, gets the job done when everyone else has decided the job was impossible.
-
-    His arc is not about becoming good. He's already good. It's about learning that some problems outlast a single bird. That putting the List down for the night is not the same as burning it. That grace in defeat is its own kind of fighting.
-
-    **Why He's Alone**
-
-    Morally zealous people do not typically thrive in groups. They make enemies of people who were almost allies, commit parties to fights that weren't on the itinerary, and generally treat "we could let this one go" as a failure of imagination. Rikiki knows this is why he keeps finding himself without a party. He doesn't experience it as injustice. He experiences it as an ongoing personnel problem he hasn't solved yet.
+    The trouble comes when he's right. He'll pursue a righteous outcome well past the point where the pursuit is doing more harm than the original wrong. It's particularly difficult to persuade him to let a matter drop if the last six people who told him to let it drop were being paid to say so.
 
 ---
 
 ??? info "Key Relationships"
 
-    **Geldok Iron Tusk — The Mirror**
+    **[Geldok Iron Tusk](geldok-iron-tusk.md)**
 
-    Geldok is the closest thing Rikiki has to a peer, which 
-    is to say they disagree about almost everything except 
-    what matters. Two self-appointed agents of rough justice 
-    with no institutional backing, no paperwork, and no 
-    patience for the argument that someone else should handle 
-    it. Geldok operates on theology. Rikiki operates on the 
-    List. Neither has read the other's sourcework and neither 
-    intends to. Their conversations are long, loud, and 
-    occasionally productive. Rikiki trusts him completely, 
-    which is a short list.
+    Two self-appointed agents of rough justice with no institutional backing and no patience for the argument that someone else should handle it. Geldok operates on theology. Rikiki operates on the List. Neither has read the other's source material. Their conversations are long, loud and occasionally productive. Rikiki trusts him completely.
 
-    **Korak — The Challenge**
+    **[Korak the Gilded](korak-the-gilded.md)**
 
-    Korak is a hobgoblin revolutionary and founder of the 
-    Rural Workers' and Peasants' Solidarity Committee for 
-    Sustained Revolutionary Change, which he established in 
-    a village of four hundred people and now runs, with 
-    unchanged administrative intensity, in a city of forty 
-    thousand. Membership has never exceeded eleven. The 
-    pamphlets are on their fourth edition. He hired Rikiki 
-    once, when the position papers weren't enough and 
-    something specific needed hitting, and has maintained 
-    contact ever since with the particular ambivalence of 
-    a man who got results he can't endorse methodologically.
+    Korak is a hobgoblin revolutionary and founder of the Rural Workers' and Peasants' Solidarity Committee for Sustained Revolutionary Change, established in a village of four hundred people and now run, with unchanged administrative intensity, in a city of forty thousand. Membership has never exceeded eleven. The pamphlets are on their fourth edition.
 
-    Korak regards Rikiki's vigilantism as a hero myth — 
-    the fantasy of individual virtue substituting for 
-    structural change, which flatters the vigilante and 
-    leaves the system intact. Rikiki regards Korak's 
-    committees as justice indefinitely postponed, dressed 
-    in the language of rigor. Both of them are partially 
-    right. Neither will say so. They share a meal when 
-    they're in the same city, argue for three hours, and 
-    leave more convinced of their own position and more 
-    glad the other exists.
+    Korak hired Rikiki once, when the position papers weren't enough and something specific needed hitting. He's maintained contact with the particular ambivalence of a man who got results he can't endorse methodologically.
 
-    The thing Rikiki won't examine too closely: Korak is 
-    doing the kind of work that requires exactly the 
-    cognitive tools Rikiki doesn't have. The List is, 
-    among other things, a workaround for that ceiling. 
-    Korak has never said this aloud. He is not cruel. 
-    But Rikiki feels it in the room sometimes.
+    Korak thinks the hero myth flatters the vigilante and leaves the system intact. Rikiki regards Korak's committees as justice indefinitely postponed. They share a meal when they're in the same city, argue for three hours and leave more convinced of their own position and more glad the other exists.
 
-    **Bonnet — The Temptation**
+    **Bonnet**
 
-    Bonnet is a Dwarf girl, daughter of two parents who 
-    love her completely and are present infrequently, 
-    an Artificer in training of considerable natural 
-    talent, and the person most likely to get Rikiki 
-    killed through no fault of her own. She has a bad 
-    limp that keeps her home most of the time. She first 
-    heard about Rikiki from someone who'd seen him work, 
-    and filed the information carefully. When he turned 
-    up in person she reverse-engineered his maul's 
-    balance in twenty minutes and has been improving his 
-    equipment ever since.
+    Bonnet is a twelve-year-old Dwarven artificer in training. She has a bad limp that keeps her home most days. When Rikiki first turned up at her workbench she reverse-engineered the balance of his maul in twenty minutes. He's been bringing her problems ever since.
 
-    What Rikiki understands: Bonnet is sharp, useful, 
-    and good company. She fixes things. He brings her 
-    problems. It works.
+    The maul pulls to the left. The dockmaster takes a cut of the stevedores' wages and Rikiki can't work out whether this is a legitimate administrative fee or the kind of thing the List is for. The priest at Three Swans keeps saying something about the harvest goddess that Rikiki suspects is a swindle but can't follow. Bonnet likes the dockmaster problem best. She's asked for a payslip.
 
-    What Rikiki doesn't understand: he is the window. 
-    Every dent in the maul, every new List entry, every 
-    tale of a dive from altitude is the most important 
-    thing that happened in that room in weeks. She watches 
-    him move through the world with total physical freedom 
-    and files it alongside her schematics — proof that 
-    someone gets to live like that. He is her vicarious 
-    sky, and he has no idea.
+    She's bailed him out of serious trouble on several occasions. He tells these stories cheerfully to anyone who'll listen. For her part, she wants to know about every dent in the maul, every new entry on the List and exactly what it feels like to drop out of the sky on somebody. She would never dive off a roof onto a sausage cart herself. She's been paying attention.
 
-    Her parents don't know about him. She manages this 
-    with an intelligence and care Rikiki doesn't know 
-    to be grateful for, because from his perspective 
-    there is nothing to hide. He is doing good work. 
-    She is a friend. He asked her once why he had to 
-    be a secret. He accepted the answer without 
-    understanding it.
-
-    The danger is specific: Bonnet's admiration 
-    removes the friction that might otherwise slow 
-    him down. When she looks at him like that, the 
-    List feels more right than it ever does alone. 
-    He commits harder. He checks less carefully. She 
-    is not doing this on purpose. Neither is he. 
-    That's what makes it dangerous.
+    Her parents don't know about him. He asked once why he had to be a secret, accepted the answer without understanding it and filed the matter as a preference of Bonnet's, the way he would any preference of a friend he trusts.
 
 ---
 
 ??? danger "Notes for the DM"
 
-    Rikiki's dramatic engine is the collision between his moral clarity and the world's genuine complexity. The best scenarios for him are not "obviously evil villain" but "situation where everyone has a point and someone still needs to be stopped." 
+    **Put the List on the table**
 
-    His flaw — pursuing righteous outcomes past the point of harm — is the engine of both his best and worst moments. A satisfying arc gives him a situation where the only winning move is to acceptdefeat gracefully, and let him fail at this first before succeeding. The growth is not a revelation. It's a habit he has to build one loss at a time.
+    Give the player a sheet of paper with a generous margin. When a ruling goes badly, ask what Rikiki adds. Let the other players see the amendment. Six sessions later somebody will remember the exact wording of the fruit clause at a moment when you'd quite forgotten there was one.
 
-    The mercenary captain is a ready-made antagonist with legitimate grievance and the moral complexity Rikiki thrives against. Consider giving the captain a sympathetic position in a future conflict.
-
-    He is not suitable for tables that want their comedy and their tragedy kept in separate rooms. He is excellent for tables that can hold both at once.
-
-    **The Dramatic Engine**
-
-    Rikiki's dramatic engine is the collision between his 
-    moral clarity and the world's genuine complexity. The 
-    best scenarios for him are not "obviously evil villain" 
-    but "situation where everyone has a point and someone 
-    still needs to be stopped." The List should come up. 
-    Let the players see him write in it. Let the entries 
-    contradict each other occasionally. He won't notice 
-    unless someone points it out, and then he'll sit with 
-    it for days.
-
-    His flaw — pursuing righteous outcomes past the point 
-    of harm — is the engine of both his best and worst 
-    moments. A satisfying arc gives him a situation where 
-    the only winning move is to accept defeat gracefully, 
-    and lets him fail at this before he succeeds. The 
-    growth is not a revelation. It's a habit he has to 
-    build one loss at a time.
+    Give him occasions to be spectacularly, uncomplicatedly right. If every act of kindness conceals a nasty surprise, he'll learn to stop helping people, which would be a bloody shame.
 
     **Dominic**
 
-    Dominic is alive. He is somewhere in the world running 
-    a small bandit operation — protection money, merchant 
-    extortion, nothing that makes songs — with the weary 
-    pragmatism of a man who tried other things and found 
-    them wanting. He is not cruel. He is not ambitious. 
-    He is tired, and tired people make different 
-    calculations than hopeful ones.
+    Dominic is alive. He runs a small bandit operation collecting protection money from merchants. He's tired, and tired people make different calculations than hopeful ones.
 
-    He thinks about Rikiki occasionally. He does not know 
-    what became of him, and has probably decided it's 
-    better not to find out.
+    Have a carter describe the man who took her money. One of the horses had gone lame. He spent an hour helping her get the load properly distributed between the others before he let her drive on. She'd quite like her money back.
 
-    When Rikiki finds out — through a bounty board, a 
-    witness description, a name that surfaces in the wrong 
-    context — it will be the single most difficult entry 
-    he has ever attempted to write in the List. Dominic 
-    is not a monster. Dominic is the man who told him the 
-    truth when nobody else would, who handed him a weight 
-    and changed the shape of his body and his life. Dominic 
-    is also, by any reasonable definition, on the wrong 
-    side of several List entries. The List was not designed 
-    for this. No code is.
+    Dominic is the man who told Rikiki the truth when nobody else would. He's also on the wrong side of several entries on the List. Let Rikiki have the reunion before you ask him what he intends to do about the money.
 
-    This confrontation is the natural climax of Rikiki's 
-    arc around graceful defeat. There is no clean bonk 
-    available here. Whatever resolution exists will cost 
-    something, and Rikiki will have to decide what he's 
-    willing to pay. Consider giving Dominic a genuinely 
-    sympathetic position — people depending on him, a 
-    wrong done to him that preceded his choices, a version 
-    of the same circus dishonesty that made Rikiki run, 
-    now reproduced from the other side. Let the players 
-    sit in it.
+    If you want to make things particularly difficult, have Dominic agree to give it back. The carter is delighted. So is Dominic. There are another thirty carts due through the pass tomorrow.
 
-    **Bonnet's Parents**
+    **Bonnet's parents**
 
-    They don't know about Rikiki. When they find out — 
-    and they will — the question is not whether they're 
-    angry. It's whether Rikiki grasps, possibly for the 
-    first time, that someone was quietly carrying weight 
-    on his behalf. That he was being looked after. By a 
-    child. Who couldn't leave the house. Handle this 
-    moment carefully. It's one of the few situations 
-    capable of making Rikiki genuinely still.
+    When they find out, let Bonnet explain how she's managed to keep the visits secret. Give her time to get through the whole arrangement. Somewhere in the telling it may dawn on Rikiki how much work a twelve-year-old has been doing to look after him. It's one of the few things capable of making him genuinely still.
 
-    **Korak**
+    **Korak's committee**
 
-    The Rural Workers' and Peasants' Solidarity Committee 
-    for Sustained Revolutionary Change is eleven people 
-    and a lot of pamphlets, but Korak is not wrong, and 
-    a smart DM will let his arguments land. If the players 
-    find themselves agreeing with him over Rikiki, that's 
-    not a problem. That's the scenario working. Korak 
-    should never be played for pure comedy — the tragedy 
-    of a genuine revolutionary operating at the scale of 
-    a book club is only funny if the sincerity is real.
+    Let the committee win something. A signed agreement that gets the dockmaster's hand out of every pay packet on the quay will give Rikiki considerably more to think about than another three hours over dinner. Then have the dockmaster sack the first man who asks for his money. Korak knows where to find Rikiki.
+
+    **Barba, the mercenary captain**
+
+    Barba is a Bugbear Fighter. When Rikiki walked off the job his company lost its bond, the crew went unpaid and word got round that a fledgling could break a contract with Barba and walk away. In the mercenary business that story is a debt.
+
+    Barba barely thinks about Rikiki. He does need the story to end with consequences. He'll turn up at the worst possible moment with a reasonable number of men and a calm explanation of what is owed.
+
+    **When to stop**
+
+    Some problems outlast a single bird. The hard thing for Rikiki to learn is that putting the List down for the night is different from burning it. Give him somebody he trusts enough to leave the job with until morning.
 
 ---
 
-??? info "Mechanics, lv5 build and PDF download"
+??? info "Mechanics and level 5 build"
+
+    *Provisional build for the 2024 Barbarian, using the Aarakocra from Monsters of the Multiverse. Character sheet pending.*
 
     | STR | DEX | CON | INT | WIS | CHA |
     |:---:|:---:|:---:|:---:|:---:|:---:|
-    | 18 (+4) | 16 (+3) | 14 (+2) | 8 (-1) | 8 (-1) | 10 (+0) |
+    | 18 (+4) | 16 (+3) | 14 (+2) | 8 (−1) | 8 (−1) | 10 (+0) |
 
-    ## Combat Stats
-
-    | AC | HP | Hit Dice | Speed | Initiative | Prof. Bonus |
+    | AC | HP | Hit Dice | Speed | Initiative | Proficiency |
     |:---:|:---:|:---:|:---:|:---:|:---:|
     | 15 | 60 | 5d12 | 40 ft. walk / 40 ft. fly | +3 | +3 |
 
-    **Saving Throws: STR +7, CON +5**
-    **Resistances:** Bludgeoning, Piercing, and Slashing 
-    (while Raging)
+    **Saving throws:** STR +7, CON +5  
+    **Skills:** Acrobatics +6, Athletics +7, Intimidation +3, Perception +2, Persuasion +3  
+    **Tools:** Carpenter's tools  
+    **Equipment:** Studded leather, maul, three handaxes, the List and something to write with.
 
-    ## Proficiencies
+    **In a fight**
 
-    **Skills**: Acrobatics +6, Athletics +7, Intimidation +3, 
-    Perception +2, Persuasion +3
+    * **Extra Attack:** Two attacks with the Attack action. The dive is pure circus training. It adds no extra damage.
+    * **Rage:** Three uses. Spend a Bonus Action to enter Rage. While raging, add 2 damage to Strength attacks with weapons or Unarmed Strikes and resist Bludgeoning, Piercing and Slashing damage. Recover one use on a Short Rest and all on a Long Rest.
+    * **Reckless Attack:** When making the first attack roll of his turn, Rikiki can take Advantage on Strength attack rolls until his next turn. Attack rolls against him have Advantage for the same period.
+    * **Danger Sense:** Advantage on Dexterity saves unless Incapacitated.
+    * **Flight:** Keep to light armour or no armour. Fast Movement is included above.
 
-    **Armor**: Light Armor, Medium Armor, Shields (note: flight requires Light or no armor) | **Weapons**: Simple Weapons, Martial Weapons
+    **Weapons and feats**
 
-    **Tools**: Carpenter's Tools | **Languages**: Common, [+1 language chosen with DM]
+    * **Maul (Topple):** +7 to hit, 2d6 + 4 Bludgeoning. On a hit, Rikiki can force a DC 15 Constitution save to knock the target Prone.
+    * **Great Weapon Master:** Add 3 damage to maul hits made as part of the Attack action on his turn. That brings a raging hit to 2d6 + 9 before Divine Fury. A critical hit or reducing a creature to 0 HP with a melee weapon can earn him another attack with that weapon as a Bonus Action.
+    * **Handaxe (Vex):** +7 to hit, 1d6 + 4 Slashing, thrown range 20/60 ft. Damaging a creature gives Advantage on his next attack roll against it before the end of his next turn.
+    * **Greataxe (Cleave):** His third mastery, should he acquire one.
+    * **Tough:** The extra 10 HP are included above.
 
-    ## Feats
-    - **Great Weapon Master**: STR +1; +3 damage on Heavy weapon hits; Hew (bonus attack on crit or kill)
-    - **Tough**: +2 HP per level
+    **Path of the Zealot**
 
-    ## Equipment
-    Studded Leather Armor, Maul, Handaxe ×3, The List
+    * **Divine Fury:** On each of his turns while raging, the first creature he hits with a weapon or Unarmed Strike takes an extra 1d6 + 2 Radiant or Necrotic damage.
+    * **Warrior of the Gods:** A pool of four d12s per Long Rest. Spend one or more as a Bonus Action to heal the total rolled.
 
-    **Suggested Magic Items**
-    - *Sentinel Shield* (uncommon, no attunement; advantage on Initiative and Perception; helps the bird who dives before he looks)
-    - *Javelin of Lightning* (uncommon; a ranged divine delivery option that fits his "judgment from the sky" aesthetic without replacing the maul)
+    **Wind Caller**
 
-    ## Weapon Mastery
-    Rikiki has proficiency in three weapon masteries, swappable per long rest: 
-    **Maul (Topple)** — his primary; forces Constitution saves or knocks prone.
-    **Handaxe (Vex)** — ranged STR-based option using flight for positioning. 
-    **Greataxe (Cleave)** — available if he picks one up; hits a second target within reach for free.
-
-    ## Zealot Features
-    - **Divine Fury**: First hit each turn while raging deals +1d6+2 Radiant (or Necrotic) damage
-    - **Warrior of the Gods**: Pool of 4d12 healing dice per long rest, spent as a Bonus Action; he does not 
-    stay down
-
-    ## Spellcasting
-    **Wind Caller (1/Long Rest):** *Gust of Wind* — concentration, up to 1 minute. A 60-foot line of powerful wind. Each creature that starts its turn in the line must succeed on a Strength saving throw or be pushed 15 feet away.
-
-    ---
-
-    📄 [Download Level 5 Character Sheet (PDF)](assets/rikiki-twilk-lv5.pdf)
+    Rikiki can cast *Gust of Wind* once per Long Rest. It requires Concentration, so he can't maintain it during Rage. He learned very early what a strong crosswind does to a tent full of people trying to eat soup.
 
 ---
 
 ??? danger "Session Zero Considerations"
 
-    **Content Notes:** Rikiki engages with themes of systemic injustice, moral complexity, and the personal cost of principled action. He will sometimes be wrong and cause harm with good intentions — this is intentional and central to his arc. Tables should be comfortable with morally ambiguous outcomes where the "good" choice has a cost.
+    Agree on how the party will call a halt to a dive. If another player says their character needs a minute to talk someone down, give them the minute. Rikiki can spend it moving the fruit stand.
 
-**Table Fit Note:** Rikiki is explicitly not for every table. He will create conflict, commit the party to fights, and consult a written document mid-scene. He rewards tables that enjoy tonal complexity — comedy and tragedy occupying the same moment. He is a poor fit for groups that prefer clean heroics or high optimization.
-    
-**Representation note:** Themes of learning disabilities, restricted mobility, mild neglect
+    His learning difficulties, Bonnet's restricted mobility and the secrecy around her friendship with an adult may warrant a conversation. Decide together how much of that last story you want at the table. The friendship works just as well if her parents know him and insist he use the door.
