@@ -2,9 +2,9 @@
 
 ![Rikiki Twilk](../assets/characters/rikiki-twilk.webp){ width="300" }
 
-> *"I grew up with bullies like you. I know the way you look for weakness. Go ahead. Look close. I have all day."*
+> *"I practised that face for six years. You're doing it for real, aren't you?"*
 
-**A small Aarakocra with a large maul and a written moral code. Once contractually obliged to cheat in front of several hundred children a night, Rikiki now makes a living trying to be good. The world keeps generating new exceptions to his List. He keeps updating it.**
+**A flying tank with a large maul and a written moral code. Once contractually obliged to cheat in front of several hundred children a night, Rikiki now makes a living trying to be good. The world keeps generating new exceptions to his List. He keeps updating it.**
 
 ---
 
@@ -18,13 +18,12 @@
 ??? info "Quick Intro"
 
     **At the Table**
-    **At the Table**
 
     Rikiki consults a battered sheet of parchment before a fight, after a fight and occasionally between swings. He wants to make the world more just, one proportionate bonk at a time. If you have information which might affect the size of the bonk, speak up.
 
     **Backstory (Short Form)**
 
-    Former professional wrestling villain, conscript, mercenary (briefly) and freelance agent of rough justice ever since. He left the mercenary life the moment he understood what "tribute" and "loot" meant. He has enemies. He doesn't consider this a problem.
+    Former professional wrestling villain, briefly a mercenary, and freelance agent of rough justice ever since. He left the mercenary life the moment he understood what "tribute" and "loot" meant. He has enemies. He doesn't consider this a problem.
 
     **Playing Rikiki**
 
@@ -38,7 +37,7 @@
 
     **The most hated bird on the circuit**
 
-    Rikiki Twilk hatched in a wagon. Circus recruiters had stolen the egg on the understanding that an Aarakocra fledgling would be a spectacular draw. They were right about the spectacle and catastrophically wrong about how much it would eat.
+    Rikiki Twilk hatched in a wagon. The circus had acquired the egg on the understanding that an Aarakocra fledgling would be a spectacular draw. They were right about the spectacle and catastrophically wrong about how much it would eat.
 
     His closest friend was Dominic, a Dwarven strongman of considerable size and gentleness, who took one look at the undersized fledgling watching him train and handed him a smaller weight without being asked. Rikiki has been lifting ever since.
 
@@ -46,7 +45,9 @@
 
     He was magnificent. He could get his feet up on the ropes for extra leverage while pinning a man to the canvas, look the referee straight in the eye and slowly, very slowly, put a third limb on the ropes. Children who'd been warned about the language they used at home were allowed considerable latitude on these occasions.
 
-    Dominic taught him to fall, to work a crowd and to make a man who'd spent the afternoon being sick out of the back of a wagon look capable of lifting a horse. When Rikiki was ten, Dominic was also the one who sat him down and told him where the circus had got the egg.
+    Dominic taught him to fall, to work a crowd and to make a man who'd spent the afternoon being sick out of the back of a wagon look capable of lifting a horse.
+
+    When Rikiki was ten, management explained that his parents had sold him and he therefore belonged to the circus. Dominic sat him down afterwards and told him he'd never seen a receipt. Rikiki thought it over and concluded that somebody had certainly done something wrong, and that it wasn't him.
 
     **The Opera of the Open Hand**
 
@@ -82,6 +83,9 @@
     > **2. If somebody smaller than you is being picked on, help them.**  
     > *They can also be bigger than you.*
     >
+    > **3. You can't sell people.**  
+    > *Even if there is a receipt.*
+    >
     > **4. If a man surrenders you have to stop hitting him.**  
     > *Even if he has surrendered before.*  
     > *Ask him to put the knife down.*  
@@ -93,6 +97,10 @@
     > *The army has to eat too.*  
     > *Find out where the army is going.*  
     > *Ask Bonnet what "technically" means. Get examples.*
+    >
+    > **9. Don't bonk a bad guy in front of his children.**  
+    > *That's bad guy behaviour, Riki!*  
+    > *Check for children first.*
     >
     > **11. Pay for anything you break in the course of helping somebody.**  
     > *Also if you didn't manage to help them.*  
@@ -115,10 +123,6 @@
 ---
 
 ??? info "Key Relationships"
-
-    **[Geldok Iron Tusk](geldok-iron-tusk.md)**
-
-    Two self-appointed agents of rough justice with no institutional backing and no patience for the argument that someone else should handle it. Geldok operates on theology. Rikiki operates on the List. Neither has read the other's source material. Their conversations are long, loud and occasionally productive. Rikiki trusts him completely.
 
     **[Korak the Gilded](korak-the-gilded.md)**
 
@@ -154,7 +158,7 @@
 
     Have a carter describe the man who took her money. One of the horses had gone lame. He spent an hour helping her get the load properly distributed between the others before he let her drive on. She'd quite like her money back.
 
-    Dominic is the man who told Rikiki the truth when nobody else would. He's also on the wrong side of several entries on the List. Let Rikiki have the reunion before you ask him what he intends to do about the money.
+    Dominic is the man who told Rikiki he'd never seen a receipt, when management was quite sure about the sale. He's also on the wrong side of several entries on the List. Let Rikiki have the reunion before you ask him what he intends to do about the money.
 
     If you want to make things particularly difficult, have Dominic agree to give it back. The carter is delighted. So is Dominic. There are another thirty carts due through the pass tomorrow.
 
@@ -203,6 +207,7 @@
     * **Extra Attack:** Two attacks with the Attack action. The dive is pure circus training. It adds no extra damage.
     * **Rage:** Three uses. Spend a Bonus Action to enter Rage. While raging, add 2 damage to Strength attacks with weapons or Unarmed Strikes and resist Bludgeoning, Piercing and Slashing damage. Recover one use on a Short Rest and all on a Long Rest.
     * **Reckless Attack:** When making the first attack roll of his turn, Rikiki can take Advantage on Strength attack rolls until his next turn. Attack rolls against him have Advantage for the same period.
+    * **Primal Knowledge:** While raging, Rikiki can use Strength for Acrobatics, Intimidation, Perception, Stealth and Survival checks. Intimidation and Perception both become +7.
     * **Danger Sense:** Advantage on Dexterity saves unless Incapacitated.
     * **Unarmored Defense and Flight:** AC 15 comes from Dexterity and Constitution. Medium or heavy armour prevents flight. Fast Movement is included above.
 
