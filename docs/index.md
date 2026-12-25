@@ -221,6 +221,16 @@
 </figure>
 
 <figure class="character-card">
+  <img src="assets/characters/rikiki-twilk.webp"
+       alt="Rikiki Twilk, Aarakocra Berserker diving with his maul raised" loading="lazy">
+  <span class="name" id="name-rikiki-twilk">Rikiki Twilk</span>
+  <figcaption id="cap-rikiki-twilk">
+    Aarakocra Barbarian who spent six years practising a bully's sneer in a little mirror. These days he carries a very large maul and a handwritten list of circumstances under which he may use it.
+  </figcaption>
+  <a href="character_concepts/rikiki-twilk/" aria-labelledby="name-rikiki-twilk cap-rikiki-twilk"></a>
+</figure>
+
+<figure class="character-card">
   <img src="assets/characters/salynna-sally-tarrant.webp"
        alt="Sally Tarrant, Human Oath of Redemption Paladin" loading="lazy">
   <span class="name" id="name-salynna-sally-tarrant">Salynna "Sally" Tarrant</span>
