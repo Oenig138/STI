@@ -81,6 +81,16 @@
 </figure>
 
 <figure class="character-card">
+  <img src="assets/characters/bilbana.webp"
+       alt="Bilbana, a Tortle Arcane Trickster and Artificer, rides a giant hare while a terrified gecko clings to her shoulder." loading="lazy">
+  <span class="name" id="name-bilbana">Bilbana</span>
+  <figcaption id="cap-bilbana">
+    For six happy years the university left a Tortle tinkerer in sole charge of the Lower Collections. When the dean finally came down to see how she was getting on, Bilbana offered everybody tea. During the ensuing pursuit she discovered a love of speed.
+  </figcaption>
+  <a href="character_concepts/bilbana" aria-labelledby="name-bilbana cap-bilbana"></a>
+</figure>
+
+<figure class="character-card">
   <img src="assets/characters/calypso-so-so-sonder.webp"
        alt="Calypso 'So-So' Sonder, human monk (Open Hand)" loading="lazy">
   <span class="name" id="name-calypso-so-so-sonder">Calypso “So-So” Sonder</span>
@@ -218,6 +228,16 @@
     Goliath monster hunter chasing culinary redemption for her exiled family, armed with a greataxe, a legendary cookbook, and the emotional regulation of a kicked hornet's nest. Conservative workhorse who sees a Gelatinous cube as aspic with extra steps.
   </figcaption>
   <a href="character_concepts/inakha-nulakiano" aria-labelledby="name-inakha-nulakiano cap-inakha-nulakiano"></a>
+</figure>
+
+<figure class="character-card">
+  <img src="assets/characters/rikiki-twilk.webp"
+       alt="Rikiki Twilk, Aarakocra Berserker diving with his maul raised" loading="lazy">
+  <span class="name" id="name-rikiki-twilk">Rikiki Twilk</span>
+  <figcaption id="cap-rikiki-twilk">
+    Aarakocra Barbarian who spent six years practising a bully's sneer in a little mirror. These days he carries a very large maul and a handwritten list of circumstances under which he may use it.
+  </figcaption>
+  <a href="character_concepts/rikiki-twilk/" aria-labelledby="name-rikiki-twilk cap-rikiki-twilk"></a>
 </figure>
 
 <figure class="character-card">
