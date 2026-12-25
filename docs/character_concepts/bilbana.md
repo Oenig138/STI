@@ -1,35 +1,36 @@
 # Bilbana
 
+![Bilbana laughs astride a galloping giant hare as Footnote clings to her shoulder and stares straight at you.](../assets/characters/bilbana.webp){ width="300" }
+
 > *“Oh, I do wish you'd woken me. I like being up when somebody else is up.”*
 
 **A cheerful Tortle tinkerer who spent six happy years in charge of a university collection nobody thought to inspect. Last seen picking up considerable speed in the direction of the river.**
 
-## Character Overview
+---
 
-- **Species:** Tortle (Small)
-- **Age:** Late middle age
-- **Gender:** Woman (she/her)
-- **Class:** Rogue 4 (Arcane Trickster) / Artificer 1
-- **Background:** Sage
-- **Former occupation:** Custodian of the Lower Collections
-- **Important contact:** [Orfan](orfan.md), archaeologist and dear friend
-- **Old friend:** Sael, Shadar-kai, still at it
-- **Familiar:** Footnote, a gecko (use the Lizard stat block)
+## Basic Information
+**Species:** Tortle (Small)  
+**Class:** Rogue 4 (Arcane Trickster) / Artificer 1  
+**Age:** Late middle age  
+**Pronouns:** She/her  
+**Background:** Sage  
+**Former occupation:** Custodian of the Lower Collections  
+**Familiar:** Footnote, a gecko (use the Lizard stat block)
 
 ??? info "Quick Intro"
 
     **At the Table**
 
-    Bilbana likes company. Give her a corner of the table, a little light and something to take apart and she'll happily sit up with you all night. She's particularly fond of people who know how to do things she's never seen done before. A good cooper can have her undivided attention for days.
+    Bilbana likes company. Give her a corner of the table, a little light and something to take apart and she'll happily sit up with you all night. A good cooper can have her undivided attention for days.
 
     **Backstory (Short Form)**
 
-    In her youth Bilbana broke into dog tracks and let everybody out. Later she broke into bakeries and fixed the oven. The faculty found a little room in the basement for a remarkably gifted student who kept making shit up. Six years later the dean went down to see how the inventory was coming along. Bilbana escaped arrest by greasing a sloping corridor, withdrawing into her shell and hurtling into an underground stream. She's saving up to open a school and would dearly love news of a few old friends still in the basement.
+    Bilbana used to break into dog tracks to let everybody out. Later she broke into bakeries to fix the ovens. The university gave her a basement collection to catalogue. Six happy years later the dean checked on her progress. Bilbana greased a sloping corridor, withdrew into her shell and escaped arrest by way of an underground stream. She's saving up to open a school.
 
     **Playing Bilbana**
 
-    - **Combat.** Use True Strike with a shortsword or dart. Both have Vex. If the opposition bunches up, check who's in the way before you get the colours out.
-    - **Exploration.** Volunteer to go first. Tell the party exactly what you've recognised and let them decide how much they trust your account of what it's for.
+    - **Combat.** Use True Strike with a shortsword or dart. Check who's in the way before you get the colours out.
+    - **Exploration.** Go first. Identify the artefact. Let the party decide whether to believe you about its purpose.
     - **Companionship.** Pick up an interest from another party member. Follow up on it three sessions later. Bring them something you made.
 
     **A few habits to try (pick one or two)**
@@ -39,6 +40,8 @@
     - Say *“Well, we used to think…”* about something you believed until breakfast.
     - Resume a conversation from three days ago exactly where you left off.
     - Pack a little extra lunch for somebody who might forget. Some of the wrapping predates their kingdom.
+
+---
 
 ??? info "Deep Dive"
 
@@ -177,6 +180,8 @@
     - *“No, no, I know exactly what it says. I was wondering if it meant it.”*
     - *“I don't suppose anybody's remembered to turn him over.”*
 
+---
+
 ??? info "Key Relationships"
 
     ## [Orfan](orfan.md)
@@ -225,6 +230,8 @@
 
     Bilbana knows which shoulder troubles him, which passages of the old epics he likes read aloud and how he takes his tea. Establish with the DM how much of this information Ramesses has personally supplied.
 
+---
+
 ??? danger "Notes for the DM"
 
     ## What Bilbana gets right
@@ -232,10 +239,6 @@
     Give the player the benefit of that +10 in Arcana. If Bilbana identifies a ward, let the identification stand. The player can supply the entirely original account of the unhappy marriage that prompted its invention.
 
     Bilbana is good company and a useful friend. Save the worst of the conservation work for her own belongings and the occasional mutually agreed catastrophe.
-
-    ## Representation
-
-    Bilbana is a little person. Play her as a grown woman with authority over her own body. She measured that slope, cast the spell and had the ride of her life. Let her keep the initiative. Don't have companions pick her up, kick her down corridors or throw her at enemies for a laugh. Treating little people as sporting equipment has a real history in the degrading practice of dwarf tossing. Ask before physically assisting her, and take her answer seriously.
 
     ## Adventure Hooks
 
@@ -247,7 +250,9 @@
     - **An overdue letter.** Orfan sends back a fern. He's interested in the sheet it came in. Somebody drew a very familiar stretch of the Ancient Paths on the reverse, several centuries before the oldest survey he knows of. Does Bilbana still have the rest of the map?
     - **A forwarding address.** A porter catches up with the party carrying a parcel of small personal effects from the basement. Among them is a note in a very old hand asking when Bilbana expects to be back.
 
-??? info "Level 5 build and PDF download"
+---
+
+??? info "Mechanics and level 5 build"
 
     [Download Bilbana's level 5 character sheet (PDF)](assets/bilbana-lv5.pdf)
 
@@ -264,17 +269,17 @@
 
     - **Arcane Trickster** Mage Hand, Message, Minor Illusion · Color Spray, Sleep · Find Familiar and Comprehend Languages (both rituals)
     - **Magic Initiate (Wizard)** True Strike, Mind Sliver · Shield (one free casting per Long Rest, then spell slots)
-    - **Artificer** Guidance, Prestidigitation · Cure Wounds, Grease. Keep tools in hand for Artificer spells. After a Long Rest you can change both prepared spells and swap one of these two cantrips. Dancing Lights is a favourite.
-    - **Tinker's Magic** Mending, plus four uses per Long Rest to make gear. With Tinker's Tools in hand, take a Magic action to produce an item from the feature's list within 5 feet. It vanishes when you finish your next Long Rest.
+    - **Artificer** Guidance, Prestidigitation · Cure Wounds, Grease. Keep tools in hand. After a Long Rest you can swap both spells and one cantrip. Dancing Lights is a favourite.
+    - **Tinker's Magic** Mending, plus four uses per Long Rest. With Tinker's Tools, take a Magic action to produce a listed item within 5 feet. It lasts until your next Long Rest ends.
 
     Bilbana once produced a grappling hook, a length of rope, a crowbar and a blanket from inside her shell. The blanket was for the watchman.
 
     ## A few tricks
 
-    - **True Strike** +7 to hit with either weapon. Shortsword 2d6 + 4, dart 1d4 + 1d6 + 4 (range 20/60 ft.). Add 2d6 when Sneak Attack applies. You can make the whole hit Radiant. Both weapons have Vex. Hit and deal damage to get Advantage on your next attack roll against the same creature before the end of your next turn.
-    - **Crowds.** Sleep lets you pick who to affect in a 5-foot-radius sphere. It takes Concentration and damage wakes the target. Color Spray can blind everyone in a 15-foot cone, including the fellow with the lamp. Grease makes a 10-foot square difficult terrain and can knock creatures Prone. Neither of the latter two needs Concentration.
-    - **Footnote.** He can Help to give the next allied attack against a nearby enemy Advantage. Within 5 feet of the enemy he can also enable Sneak Attack just by being there, provided he isn't Incapacitated and you don't have Disadvantage. He has 2 HP. When you cast Cure Wounds (2d8 + 4), he can use his Reaction to deliver it if he's touching the patient and within 100 feet of you.
-    - **Reactions.** Shield brings AC to 24 until the start of your next turn. When someone provokes by leaving your reach, War Caster lets you use Mind Sliver instead of an Opportunity Attack. On a failed Intelligence save, deal 2d6 Psychic damage and subtract 1d4 from their next save before the end of your next turn. An ordinary shortsword Opportunity Attack (+5 to hit, 1d6 + 2) can earn another Sneak Attack on someone else's turn if it qualifies. Ask your DM whether they'll allow True Strike with War Caster.
+    - **True Strike.** +7 to hit. Shortsword 2d6 + 4, dart 1d4 + 1d6 + 4 (20/60 ft.). Add 2d6 for Sneak Attack when eligible. The whole hit can be Radiant. Both weapons have Vex. Deal damage for Advantage on your next attack against that target before your next turn ends.
+    - **Crowds.** Sleep (Concentration) lets you choose targets in a 5-foot-radius sphere. Damage wakes them. Color Spray can blind everyone in a 15-foot cone, including the fellow with the lamp. Grease makes a 10-foot square difficult terrain and can knock creatures Prone.
+    - **Footnote.** He can Help or simply stand within 5 feet of an enemy to enable Sneak Attack if he isn't Incapacitated and you lack Disadvantage. He has 2 HP. Within 100 feet of you, he can use his Reaction to deliver Cure Wounds (2d8 + 4) by touch.
+    - **Reactions.** Shield raises AC to 24 until your next turn starts. When someone provokes by leaving your reach, choose between a shortsword Opportunity Attack (+5, 1d6 + 2, potentially another Sneak Attack on their turn) and War Caster's Mind Sliver (Intelligence save or 2d6 Psychic damage and −1d4 on their next save before your next turn ends).
 
     The drainage gallery escape was a singular achievement in applied mechanics. Agree with your DM before attempting to reproduce it on level ground.
 
@@ -282,25 +287,33 @@
 
     *“Oh, the little dots are quite accurate. I put the village in because I thought it was a pity there wasn't one.”*
 
-    From **Arcane Trickster 4 / Artificer 1**, take three Artificer levels, six Rogue levels and one last level of Artificer. The numbers below are character levels.
+    All levels below are character levels.
 
     ## Levels 6–8 · Artificer 2–4
 
-    - **6 · Replicate Magic Item.** A Shield +1 brings Bilbana to AC 20. A Bag of Holding goes a long way towards explaining the contents of her shell. Both are particularly useful while the party is still short of magic items.
-    - **7 · Cartographer.** Give everybody a map. Holders add 1d4 to Initiative and can find one another anywhere on the same plane. Portal Jump costs movement, leaving your Bonus Action free for Cunning Action. Healing Word is handy when Footnote's at the wrong end of the dungeon.
+    - **6 · Replicate Magic Item.** A Shield +1 brings Bilbana to AC 20. A Bag of Holding goes a long way towards explaining the contents of her shell.
+    - **7 · Cartographer.** Map holders add 1d4 to Initiative and can find each other on the same plane. Portal Jump uses movement, leaving Cunning Action free. Save Healing Word for Footnote.
     - **8 · Raise Intelligence to 20.** That improves True Strike and your spell save DC, brings the atlas up to six maps and gives you five free castings of Faerie Fire per Long Rest.
 
-    Taking Cartographer early puts the maps to work for the whole party. The price is a longer wait for Uncanny Dodge, Evasion and level 2 Wizard spells. Until level 11, those level 2 slots are for upcasting. Cure Wounds is a good candidate.
+    Taking Cartographer early delays Uncanny Dodge, Evasion and level 2 Wizard spells. Until level 11, use level 2 slots to upcast Cure Wounds.
 
     ## Levels 9–14 · Rogue 5–10
 
     - **9 · Uncanny Dodge and Cunning Strike.** Sneak Attack reaches 3d6. Trade a die for Trip, Withdraw or Poison. Trip and Poison start at DC 14 with Dexterity 14. Bring a Poisoner's Kit.
     - **10 · Expertise.** Try Investigation and Nature. Bilbana can now tell you a great deal about both the fern and the paper Orfan sent it in.
     - **11 · Evasion and Reliable Talent.** You also get level 2 Wizard spells and 4d6 Sneak Attack. With the Expertise choices above, your lowest total on an ordinary Arcana, Investigation or Nature check is 23.
-    - **12 · Feat or ability increase.** Dexterity helps Stealth, Initiative and the save DC for Cunning Strike.
+    - **12 · Sentinel (DEX 15).** When a creature within 5 feet Disengages or hits another target with an attack, you can make an Opportunity Attack. A hit stops it for the turn. If you qualify for Sneak Attack, try Trip. Getting up takes movement.
     - **13 · Magical Ambush.** Sneak Attack reaches 5d6. When you can Hide successfully before casting, try opening with Faerie Fire. Magical Ambush gives the targets Disadvantage on their saves that turn, and everybody gets a shot at the ones you've outlined in ink.
-    - **14 · Another feat or ability increase.** Take stock of what the party needs. If Trip has become a favourite, another two points of Dexterity will serve you well.
+    - **14 · Mage Slayer (DEX 16).** Damage a caster to give them Disadvantage on the resulting Concentration save. Once per Short or Long Rest, turn a failed Intelligence, Wisdom or Charisma save into a success.
 
     ## Level 15 · Artificer 5
 
     Finish at **Arcane Trickster 10 / Cartographer 5**. You can now prepare level 2 Artificer spells. Guided Precision lets you add your Intelligence modifier to one damage roll per turn when you hit a creature affected by your Faerie Fire or cast a Cartographer spell. Taking damage can no longer break your Concentration on Faerie Fire.
+
+---
+
+??? danger "Session Zero Considerations"
+
+    Bilbana is a little person. Play her as a grown woman with authority over her own body. She measured that slope, cast the spell and had the ride of her life. Let her keep the initiative. Don't have companions pick her up, kick her down corridors or throw her at enemies for a laugh. Treating little people as sporting equipment has a real history in the degrading practice of dwarf tossing. Ask before physically assisting her, and take her answer seriously.
+
+    Check how much detail the group wants about cruelty to animals. You can start with the kennel master already in the cage.
