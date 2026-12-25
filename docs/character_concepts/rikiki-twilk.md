@@ -10,7 +10,7 @@
 
 ## Basic Information
 **Species:** Aarakocra  
-**Class:** Barbarian 5 (Path of the Zealot)  
+**Class:** Barbarian 5 (Path of the Berserker)  
 **Age:** 20  
 **Background:** Travelling Mercenary (Custom)  
 **Alignment:** Lawful Good
@@ -60,13 +60,15 @@
 
     He tried very hard. For a while the musicians tried very hard too. Eventually they needed paying work. The circus lasted about another year.
 
-    **Path of the Zealot**
+    **A word about his temper**
 
-    Ask Rikiki what he aspires to be and he'll give you a fairly detailed account of Dominic handing him a weight. He has strong views on the importance of getting the size of the weight right. Too heavy and the little fellow will hurt himself. Too light and he'll know you're humouring him.
+    Rikiki has an exceptionally good temper. Dominic once saw a man spend the better part of an hour explaining to him, in considerable detail, what was wrong with his appearance, his intelligence and the circumstances of his birth. Rikiki helped him with a word he was looking for.
 
-    During his time as a conscript he went back for a wounded soldier under fire. On the way out he took a spear through the side. He remembers being very angry about the difficulty of carrying someone with a spear through your side. The soldier remembers the light.
+    There is, however, a particular look people get just before they do something horrible to somebody who can't stop them. Rikiki grew up around people who made a living reproducing that look for the benefit of an audience. He spent six years practising it in a little mirror nailed to the inside of a wagon door.
 
-    Rikiki has no idea which god, if any, took an interest in him that day. He'd be happy to meet them. He has a few questions about the war.
+    He is exceptionally good at recognising the genuine article.
+
+    The List exists, in part, because of what happens next.
 
     **The List**
 
@@ -178,7 +180,9 @@
 
 ??? info "Mechanics and level 5 build"
 
-    *Provisional build for the 2024 Barbarian, using the Aarakocra from Monsters of the Multiverse. Character sheet pending.*
+    [Download Rikiki's level 5 character sheet (PDF)](assets/rikiki-twilk-lv5.pdf)
+
+    *2024 Barbarian with the Aarakocra from Monsters of the Multiverse.*
 
     | STR | DEX | CON | INT | WIS | CHA |
     |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -189,9 +193,10 @@
     | 15 | 60 | 5d12 | 40 ft. walk / 40 ft. fly | +3 | +3 |
 
     **Saving throws:** STR +7, CON +5  
-    **Skills:** Acrobatics +6, Athletics +7, Intimidation +3, Perception +2, Persuasion +3  
-    **Tools:** Carpenter's tools  
-    **Equipment:** Studded leather, maul, three handaxes, the List and something to write with.
+    **Skills:** Athletics +7, Intimidation +3, Perception +2, Performance +3, Stealth +6  
+    **Tools:** Carpenter's Tools  
+    **Languages:** Common, Dwarvish, Gnomish  
+    **Equipment:** Maul, three handaxes, the List and something to write with.
 
     **In a fight**
 
@@ -199,24 +204,24 @@
     * **Rage:** Three uses. Spend a Bonus Action to enter Rage. While raging, add 2 damage to Strength attacks with weapons or Unarmed Strikes and resist Bludgeoning, Piercing and Slashing damage. Recover one use on a Short Rest and all on a Long Rest.
     * **Reckless Attack:** When making the first attack roll of his turn, Rikiki can take Advantage on Strength attack rolls until his next turn. Attack rolls against him have Advantage for the same period.
     * **Danger Sense:** Advantage on Dexterity saves unless Incapacitated.
-    * **Flight:** Keep to light armour or no armour. Fast Movement is included above.
+    * **Unarmored Defense and Flight:** AC 15 comes from Dexterity and Constitution. Medium or heavy armour prevents flight. Fast Movement is included above.
 
     **Weapons and feats**
 
     * **Maul (Topple):** +7 to hit, 2d6 + 4 Bludgeoning. On a hit, Rikiki can force a DC 15 Constitution save to knock the target Prone.
-    * **Great Weapon Master:** Add 3 damage to maul hits made as part of the Attack action on his turn. That brings a raging hit to 2d6 + 9 before Divine Fury. A critical hit or reducing a creature to 0 HP with a melee weapon can earn him another attack with that weapon as a Bonus Action.
+    * **Great Weapon Master:** Add 3 damage to maul hits made as part of the Attack action on his turn. That brings a raging hit to 2d6 + 9 before Frenzy. A critical hit or reducing a creature to 0 HP with a melee weapon can earn him another attack with that weapon as a Bonus Action.
     * **Handaxe (Vex):** +7 to hit, 1d6 + 4 Slashing, thrown range 20/60 ft. Damaging a creature gives Advantage on his next attack roll against it before the end of his next turn.
     * **Greataxe (Cleave):** His third mastery, should he acquire one.
-    * **Tough:** The extra 10 HP are included above.
+    * **Tough (Origin Feat):** The extra 10 HP are included above.
 
-    **Path of the Zealot**
+    **Path of the Berserker**
 
-    * **Divine Fury:** On each of his turns while raging, the first creature he hits with a weapon or Unarmed Strike takes an extra 1d6 + 2 Radiant or Necrotic damage.
-    * **Warrior of the Gods:** A pool of four d12s per Long Rest. Spend one or more as a Bonus Action to heal the total rolled.
+    * **Frenzy:** When Rikiki uses Reckless Attack while raging, the first target he hits on his turn with a Strength-based attack takes an extra 2d6 damage of the same type. With the maul, that's 4d6 + 9 Bludgeoning on the first hit and 2d6 + 9 on the second if he opens with the Attack action and both attacks land.
+    * **Hew:** The Bonus Action attack from Great Weapon Master doesn't get the +3 from Heavy Weapon Mastery. A raging maul hit with Hew deals 2d6 + 6.
 
     **Wind Caller**
 
-    Rikiki can cast *Gust of Wind* once per Long Rest. It requires Concentration, so he can't maintain it during Rage. He learned very early what a strong crosswind does to a tent full of people trying to eat soup.
+    Rikiki can cast *Gust of Wind* once per Long Rest (Strength save DC 11). It requires Concentration, so he can't maintain it during Rage. He learned very early what a strong crosswind does to a tent full of people trying to eat soup.
 
 ---
 
