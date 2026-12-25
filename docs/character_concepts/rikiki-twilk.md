@@ -19,7 +19,7 @@
 
     **At the Table**
 
-    Rikiki consults a battered sheet of parchment before a fight, after a fight and occasionally between swings. He wants to make the world more just, one proportionate bonk at a time. If you have information which might affect the size of the bonk, speak up.
+    Rikiki consults a battered sheet of parchment before a fight, after a fight and occasionally between swings. He doesn't agonise. He decides, he acts and afterwards he works out what he should have done. He wants to make the world more just, one proportionate bonk at a time. If you have information which might affect the size of the bonk, speak up.
 
     **Backstory (Short Form)**
 
