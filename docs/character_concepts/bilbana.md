@@ -276,6 +276,31 @@
     - **Footnote.** He can Help to give the next allied attack against a nearby enemy Advantage. Within 5 feet of the enemy he can also enable Sneak Attack just by being there, provided he isn't Incapacitated and you don't have Disadvantage. He has 2 HP. When you cast Cure Wounds (2d8 + 4), he can use his Reaction to deliver it if he's touching the patient and within 100 feet of you.
     - **Reactions.** Shield brings AC to 24 until the start of your next turn. When someone provokes by leaving your reach, War Caster lets you use Mind Sliver instead of an Opportunity Attack. On a failed Intelligence save, deal 2d6 Psychic damage and subtract 1d4 from their next save before the end of your next turn. An ordinary shortsword Opportunity Attack (+5 to hit, 1d6 + 2) can earn another Sneak Attack on someone else's turn if it qualifies. Ask your DM whether they'll allow True Strike with War Caster.
 
-    **Next Rogue level.** Sneak Attack rises to 3d6. Uncanny Dodge joins the competition for your Reaction. Cunning Strike lets you trade a die for Trip, Withdraw or Poison (bring a Poisoner's Kit). The save DC for Trip and Poison is 13.
-
     The drainage gallery escape was a singular achievement in applied mechanics. Agree with your DM before attempting to reproduce it on level ground.
+
+??? info "Suggested progression · levels 6–15"
+
+    *“Oh, the little dots are quite accurate. I put the village in because I thought it was a pity there wasn't one.”*
+
+    From **Arcane Trickster 4 / Artificer 1**, take three Artificer levels, six Rogue levels and one last level of Artificer. The numbers below are character levels.
+
+    ## Levels 6–8 · Artificer 2–4
+
+    - **6 · Replicate Magic Item.** A Shield +1 brings Bilbana to AC 20. A Bag of Holding goes a long way towards explaining the contents of her shell. Both are particularly useful while the party is still short of magic items.
+    - **7 · Cartographer.** Give everybody a map. Holders add 1d4 to Initiative and can find one another anywhere on the same plane. Portal Jump costs movement, leaving your Bonus Action free for Cunning Action. Healing Word is handy when Footnote's at the wrong end of the dungeon.
+    - **8 · Raise Intelligence to 20.** That improves True Strike and your spell save DC, brings the atlas up to six maps and gives you five free castings of Faerie Fire per Long Rest.
+
+    Taking Cartographer early puts the maps to work for the whole party. The price is a longer wait for Uncanny Dodge, Evasion and level 2 Wizard spells. Until level 11, those level 2 slots are for upcasting. Cure Wounds is a good candidate.
+
+    ## Levels 9–14 · Rogue 5–10
+
+    - **9 · Uncanny Dodge and Cunning Strike.** Sneak Attack reaches 3d6. Trade a die for Trip, Withdraw or Poison. Trip and Poison start at DC 14 with Dexterity 14. Bring a Poisoner's Kit.
+    - **10 · Expertise.** Try Investigation and Nature. Bilbana can now tell you a great deal about both the fern and the paper Orfan sent it in.
+    - **11 · Evasion and Reliable Talent.** You also get level 2 Wizard spells and 4d6 Sneak Attack. With the Expertise choices above, your lowest total on an ordinary Arcana, Investigation or Nature check is 23.
+    - **12 · Feat or ability increase.** Dexterity helps Stealth, Initiative and the save DC for Cunning Strike.
+    - **13 · Magical Ambush.** Sneak Attack reaches 5d6. When you can Hide successfully before casting, try opening with Faerie Fire. Magical Ambush gives the targets Disadvantage on their saves that turn, and everybody gets a shot at the ones you've outlined in ink.
+    - **14 · Another feat or ability increase.** Take stock of what the party needs. If Trip has become a favourite, another two points of Dexterity will serve you well.
+
+    ## Level 15 · Artificer 5
+
+    Finish at **Arcane Trickster 10 / Cartographer 5**. You can now prepare level 2 Artificer spells. Guided Precision lets you add your Intelligence modifier to one damage roll per turn when you hit a creature affected by your Faerie Fire or cast a Cartographer spell. Taking damage can no longer break your Concentration on Faerie Fire.
