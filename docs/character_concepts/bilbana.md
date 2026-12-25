@@ -28,7 +28,7 @@
 
     **Playing Bilbana**
 
-    - **Combat.** Use True Strike with the shortsword, Vex to set up the next hit and Cunning Action to get somewhere inconvenient. Keep a slot for Shield if you're expecting trouble.
+    - **Combat.** Use True Strike with a shortsword or dart. Both have Vex. If the opposition bunches up, check who's in the way before you get the colours out.
     - **Exploration.** Volunteer to go first. Tell the party exactly what you've recognised and let them decide how much they trust your account of what it's for.
     - **Companionship.** Pick up an interest from another party member. Follow up on it three sessions later. Bring them something you made.
 
@@ -45,6 +45,8 @@
     ## Before the birds
 
     There were five of them to begin with. They did dog tracks, puppy mills and fighting pits, generally the night before a big purse. One did the talking, one held the lamp and Bilbana did the locks.
+
+    She learnt Sleep for the night watchmen and Color Spray for the ones who'd brought a friend to keep them awake. After the first outing with the colours they agreed on a signal for the fellow with the lamp.
 
     They weren't especially nice about it. A kennel master who'd been drowning the slow ones was found at dawn in his own cage, wearing the muzzle. Bilbana had oiled the hinges first. They squeaked, and it upset the dogs.
 
@@ -245,18 +247,35 @@
     - **An overdue letter.** Orfan sends back a fern. He's interested in the sheet it came in. Somebody drew a very familiar stretch of the Ancient Paths on the reverse, several centuries before the oldest survey he knows of. Does Bilbana still have the rest of the map?
     - **A forwarding address.** A porter catches up with the party carrying a parcel of small personal effects from the basement. Among them is a note in a very old hand asking when Bilbana expects to be back.
 
-??? info "Level 5 Build"
+??? info "Level 5 build and PDF download"
+
+    [Download Bilbana's level 5 character sheet (PDF)](assets/bilbana-lv5.pdf)
 
     **STR 8 · DEX 14 · CON 16 · INT 18 · WIS 10 · CHA 8**
 
-    - **AC** 19 with shield · **HP** 43 · **Speed** 30 ft.
+    - **AC** 19 with shield · **HP** 43 · **Speed** 30 ft. · **Initiative** +2
     - **Expertise** Arcana +10, Stealth +8
-    - **Feats** Magic Initiate (Wizard), War Caster
-    - **True Strike with shortsword** +7 to hit, 2d6 + 4 damage plus 2d6 when Sneak Attack applies
+    - **Other trained skills** History, Investigation and Nature +7 each, Acrobatics and Sleight of Hand +5 each, Perception +3
+    - **Tools** Calligrapher's Supplies, Thieves' Tools, Tinker's Tools
+    - **Feats** Magic Initiate (Wizard) from Sage, War Caster
     - **Spell save DC** 15 · **Spell attack** +7 · **Level 1 slots** 3
-    - **Cantrips** Blade Ward, Create Bonfire, Guidance, Mage Hand, Mending, Message, Minor Illusion, True Strike
-    - **Arcane Trickster** Cause Fear, Disguise Self, Find Familiar, Ray of Sickness. All but the gecko date from the kennel years.
-    - **Magic Initiate** Shield, including one free casting per Long Rest
-    - **Artificer** Prepare two each day. Cure Wounds and Grease are good travelling companions. Keep tools handy for Artificer casting.
+
+    ## Spells by source
+
+    - **Arcane Trickster** Mage Hand, Message, Minor Illusion · Color Spray, Sleep · Find Familiar and Comprehend Languages (both rituals)
+    - **Magic Initiate (Wizard)** True Strike, Mind Sliver · Shield (one free casting per Long Rest, then spell slots)
+    - **Artificer** Guidance, Prestidigitation · Cure Wounds, Grease. Keep tools in hand for Artificer spells. After a Long Rest you can change both prepared spells and swap one of these two cantrips. Dancing Lights is a favourite.
+    - **Tinker's Magic** Mending, plus four uses per Long Rest to make gear. With Tinker's Tools in hand, take a Magic action to produce an item from the feature's list within 5 feet. It vanishes when you finish your next Long Rest.
+
+    Bilbana once produced a grappling hook, a length of rope, a crowbar and a blanket from inside her shell. The blanket was for the watchman.
+
+    ## A few tricks
+
+    - **True Strike** +7 to hit with either weapon. Shortsword 2d6 + 4, dart 1d4 + 1d6 + 4 (range 20/60 ft.). Add 2d6 when Sneak Attack applies. You can make the whole hit Radiant. Both weapons have Vex. Hit and deal damage to get Advantage on your next attack roll against the same creature before the end of your next turn.
+    - **Crowds.** Sleep lets you pick who to affect in a 5-foot-radius sphere. It takes Concentration and damage wakes the target. Color Spray can blind everyone in a 15-foot cone, including the fellow with the lamp. Grease makes a 10-foot square difficult terrain and can knock creatures Prone. Neither of the latter two needs Concentration.
+    - **Footnote.** He can Help to give the next allied attack against a nearby enemy Advantage. Within 5 feet of the enemy he can also enable Sneak Attack just by being there, provided he isn't Incapacitated and you don't have Disadvantage. He has 2 HP. When you cast Cure Wounds (2d8 + 4), he can use his Reaction to deliver it if he's touching the patient and within 100 feet of you.
+    - **Reactions.** Shield brings AC to 24 until the start of your next turn. When someone provokes by leaving your reach, War Caster lets you use Mind Sliver instead of an Opportunity Attack. On a failed Intelligence save, deal 2d6 Psychic damage and subtract 1d4 from their next save before the end of your next turn. An ordinary shortsword Opportunity Attack (+5 to hit, 1d6 + 2) can earn another Sneak Attack on someone else's turn if it qualifies. Ask your DM whether they'll allow True Strike with War Caster.
+
+    **Next Rogue level.** Sneak Attack rises to 3d6. Uncanny Dodge joins the competition for your Reaction. Cunning Strike lets you trade a die for Trip, Withdraw or Poison (bring a Poisoner's Kit). The save DC for Trip and Poison is 13.
 
     The drainage gallery escape was a singular achievement in applied mechanics. Agree with your DM before attempting to reproduce it on level ground.
