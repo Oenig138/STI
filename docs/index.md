@@ -81,6 +81,16 @@
 </figure>
 
 <figure class="character-card">
+  <img src="assets/characters/bilbana.webp"
+       alt="Bilbana, a Tortle Arcane Trickster and Artificer, rides a giant hare while a terrified gecko clings to her shoulder." loading="lazy">
+  <span class="name" id="name-bilbana">Bilbana</span>
+  <figcaption id="cap-bilbana">
+    For six happy years the university left a Tortle tinkerer in sole charge of the Lower Collections. When the dean finally came down to see how she was getting on, Bilbana offered everybody tea. During the ensuing pursuit she discovered a love of speed.
+  </figcaption>
+  <a href="character_concepts/bilbana" aria-labelledby="name-bilbana cap-bilbana"></a>
+</figure>
+
+<figure class="character-card">
   <img src="assets/characters/calypso-so-so-sonder.webp"
        alt="Calypso 'So-So' Sonder, human monk (Open Hand)" loading="lazy">
   <span class="name" id="name-calypso-so-so-sonder">Calypso “So-So” Sonder</span>
