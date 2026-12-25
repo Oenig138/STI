@@ -24,13 +24,21 @@
 
     **Backstory (Short Form)**
 
-    In her youth Bilbana broke into dog tracks and let everybody out. Later she broke into bakeries and fixed the oven. The faculty found a little room in the basement for a remarkably gifted student who kept making shit up. Six years later the dean went down to see how the inventory was coming along. Bilbana escaped arrest by greasing a sloping corridor, withdrawing into her shell and hurtling into an underground stream. She's looking for work and would dearly love news of a few old friends still in the basement.
+    In her youth Bilbana broke into dog tracks and let everybody out. Later she broke into bakeries and fixed the oven. The faculty found a little room in the basement for a remarkably gifted student who kept making shit up. Six years later the dean went down to see how the inventory was coming along. Bilbana escaped arrest by greasing a sloping corridor, withdrawing into her shell and hurtling into an underground stream. She's saving up to open a school and would dearly love news of a few old friends still in the basement.
 
     **Playing Bilbana**
 
     - **Combat.** Use True Strike with the shortsword, Vex to set up the next hit and Cunning Action to get somewhere inconvenient. Keep a slot for Shield if you're expecting trouble.
     - **Exploration.** Volunteer to go first. Tell the party exactly what you've recognised and let them decide how much they trust your account of what it's for.
     - **Companionship.** Pick up an interest from another party member. Follow up on it three sessions later. Bring them something you made.
+
+    **A few habits to try (pick one or two)**
+
+    - Call almost everybody *love*, including people you're fighting.
+    - Reach for your spectacles the moment somebody starts doing something you don't know how to do.
+    - Say *“Well, we used to think…”* about something you believed until breakfast.
+    - Resume a conversation from three days ago exactly where you left off.
+    - Pack a little extra lunch for somebody who might forget. Some of the wrapping predates their kingdom.
 
 ??? info "Deep Dive"
 
@@ -77,6 +85,22 @@
     The funerary collection occupied a good deal of her time. Bilbana suspected that much of the ill temper exhibited by the ancient dead upon waking could be attributed to an extended period of profound muscular discomfort. She began with warmed oils and a gentle circular motion of the thumbs.
 
     Ramesses, in particular, came on in leaps and bounds.
+
+    ## The curtain
+
+    In her fifth year downstairs, an elderly woman came to collect a ceremonial cloth her grandmother had woven. Soldiers had taken it from their village. It had taken the family eleven years to get the university to agree to give it back.
+
+    Bilbana was able to put her hand on it straight away. It hung across the window of her little room.
+
+    She fetched a stool, took the curtain down and laid it across the woman's arms. The woman ran her thumb along the hem until she came to the first of the little holes Bilbana had made for the rings. She found the second one with her thumb as well. By the third she was crying.
+
+    *“Oh, love, I can mend those. If you'll just let me have that end a moment.”*
+
+    The woman drew the cloth in against her chest.
+
+    *“Please don't touch it again.”*
+
+    Bilbana stood there with her hands out. She could have done the whole job in under a minute.
 
     ## The inspection
 
@@ -125,6 +149,24 @@
     *“Oh, love. Give me the lamp.”*
 
     She stayed till sunrise. She'd have done it for him any night of the year. It never occurred to her that it might matter who held the lamp.
+
+    ## The school
+
+    Bilbana has begun putting aside a share of her earnings to start a folk high school, a *folkhögskola*. She wants a place where grown people can come and live for a term and study something they've always wanted to understand. No entrance examinations, no fees. Everybody takes a turn in the kitchen.
+
+    She's drawn up plans for a library, a workshop, a laboratory and a stable of quite extraordinary dimensions. On the back is a list of people she'd like to have come and teach. Orfan's on it, with certain reservations, as are a laundress, a fourteen-year-old apprentice locksmith and a man she met on the road who can identify several hundred varieties of potato.
+
+    She'd like the laundress to have the room over the workshop. The woman spent thirty years taking stains out of other people's linen and has always wanted to know how to put the colours in.
+
+    There's one thing that'll get you thrown out of Bilbana's school. She knows that little glance a lecturer gives the front row when somebody at the back asks a question and the lecturer thinks they're all going to have a good laugh together.
+
+    She once stopped a visiting professor in full flight.
+
+    *“He asked you because he didn't know.”*
+
+    *“Well, anybody with even a rudimentary understanding of—”*
+
+    *“Yes, love. That's why he asked you.”*
 
     ## Sample Quotes
 
