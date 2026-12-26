@@ -231,6 +231,16 @@
 </figure>
 
 <figure class="character-card">
+  <img src="assets/characters/peggy-kestrel.webp"
+       alt="Norman kisses Peggy’s hand as she looks over her gold spectacles, ledger in hand." loading="lazy">
+  <span class="name" id="name-peggy-kestrel">Peggy Kestrel</span>
+  <figcaption id="cap-peggy-kestrel">
+    The duke paid his diviner to tell him what would happen to his wagons. Her husband Norman paid her to tell him which road they’d take. A very happy marriage, by all accounts.
+  </figcaption>
+  <a href="character_concepts/peggy-kestrel/" aria-labelledby="name-peggy-kestrel cap-peggy-kestrel"></a>
+</figure>
+
+<figure class="character-card">
   <img src="assets/characters/rikiki-twilk.webp"
        alt="Rikiki Twilk, Aarakocra Berserker diving with his maul raised" loading="lazy">
   <span class="name" id="name-rikiki-twilk">Rikiki Twilk</span>

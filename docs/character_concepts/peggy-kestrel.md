@@ -1,5 +1,7 @@
 # Peregrina "Peggy" Kestrel
 
+![Norman kisses Peggy’s hand as she looks over her gold spectacles, ledger in hand.](../assets/characters/peggy-kestrel.webp){ width="300" }
+
 > *"Grain's tripled and the captain of the guard is a cooper's son. We shouldn't linger in this province. Or perhaps we should. There might be opportunities."*
 
 **For six years Peggy Kestrel read the omens for a duke and sold his wagon routes to her husband. Then the duke ordered something she wouldn't put her name to, so she resigned. He'd very much like her back. He still thinks she was the only honest person at court.**
@@ -130,7 +132,11 @@
 
     ## Keeping Up Appearances
 
-    On a morning when Peggy's taken some trouble she can be quite startlingly beautiful. On other mornings the duke's men have asked her if she's seen herself. The cloth is always good and the cut is excellent. She's had the starry robe altered.
+    On a morning when Peggy's taken some trouble she can be quite startlingly beautiful. On other mornings the duke's men have asked her if she's seen herself. The cloth is always good and the cut is excellent. The duke's robe went to her dressmaker with a little drawing on the back of a tax demand.
+
+    The gown that came back fits her beautifully. Peacock silk, a neat V edged in gold, sleeves cut close to the elbow and gloriously wide below it. A shower of gold shooting stars sweeps from one shoulder to the opposite hip. She wears it with an apricot scarf pinned with a pearl and a broad-brimmed hat heaped with roses.
+
+    Compliment her on the embroidery and she'll thank you very prettily. Ask about the pockets.
 
     *"Twelve, if you count the little one for the key. And you can put a book in either of these."*
 
@@ -320,7 +326,7 @@
     - **War Caster**: +1 INT, Advantage on CON saves to maintain Concentration, cast a spell as an opportunity attack, perform somatic components with full hands.
 
     ## Equipment
-    Quarterstaff, 2 Daggers, Robe, Spellbook, Calligrapher's Supplies, Backpack, Book, Ink and Ink Pen, Parchment (10), Lamp, Oil (10), Tinderbox, 5 GP
+    Quarterstaff, 2 Daggers, Tailored silk gown, Spellbook, Calligrapher's Supplies, Backpack, Book, Ink and Ink Pen, Parchment (10), Lamp, Oil (10), Tinderbox, 5 GP
 
     **Signature Magic Item**
 
