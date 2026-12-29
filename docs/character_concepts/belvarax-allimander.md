@@ -1,6 +1,6 @@
 # Belvarax "Gobsmack" Allimander
 
-![Belvarax "Gobsmack" Allimander](assets/belvarax-gobsmack-allimander.png){ width="300" }
+![Belvarax meets the eyes of a boy hesitating with a tomato in his hand](assets/belvarax-village.webp){ width="400" }
 
 > *"Yes, some goblin tribes do torture their victims. That's not what I'm condoning. I'm asking, what did the mayor do with the last goblin they captured?"*
 
@@ -63,6 +63,8 @@
     ## Personality
     As a Golden Dragonborn with Fire Resistance, heat is home. Belvarax gravitates closest to the campfire, the hearth, the sunny patch on the floor. Then he catches himself hogging the warmth and shuffles sideways with a quiet "ah, apologies." He stays polite even when he's being ripped off, played for a fool, or bullied—but not even a saint can stay patient forever. He never raises his voice, but he doesn't have full conscious control of his fire breath. His friends have learned to tell by the glow in his nostrils when his patience is being tested.
 	
+	![Belvarax checks a wooden practice sword for splinters beside a crate of swords for the cadets](assets/belvarax-workshop.webp)
+
 	He knows his way around a hammer. Every autumn, a crate of well-balanced wooden training swords arrives at the Chapter house. No note. Satine probably knows it's him, and hates that she can't bring herself to refuse them. Belvarax remembers how many practice swords he broke as a cadet, how the quartermasters complained, how the splinters got into everything. His beef is with the leadership, not the cadets. He has a terrible singing voice but a magnificent drill-sergeant bellow, which he uses maybe once per adventure. And then it's gone, and he's back to his quiet murmur. He could command. He has the voice, the presence, the tactical mind. But he doesn't trust himself with that kind of power anymore. 
 	
 	Belvarax never told Mariel how he felt. He walked away from the banquet but didn't stay to fight the mining companies. He advocates for the goblins, protects them when attacks arise, but hasn't committed to their cause. Somewhere along the way, not acting became the safe harbor. People respect him, listen to him, feel safe around him—but none of that translates to a real *spark*. He's the person everyone wants at their table and no one thinks to invite to the dance. He made peace with this decades ago, or convinced himself he did.
