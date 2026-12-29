@@ -2,7 +2,7 @@
 
 ⚠️ *Content Warning: Body horror, survivor's guilt, sacrifice of innocents. Session Zero this character.*
 
-![Donner](assets/donner.png){ width="300" }
+![Donner looks up at a sound in the bushes, ladle poised over the campfire stew](assets/donner-campfire.webp){ width="300" }
 
 > *"You're still not too old for me to tell you to finish your kale like a good boy. I made plum tea for dessert. Clean your mug first, you filthy ape."*
 
