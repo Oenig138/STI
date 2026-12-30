@@ -96,6 +96,8 @@
 
     His voice is low, a little hoarse and quite gentle. He'll address a small child with the same grave courtesy he'd extend to a visiting dignitary, with rather better prospects of a long and interesting conversation. He once spent a wet afternoon with a six-year-old establishing how far up a house a snail could get in an hour. They have an appointment to repeat the experiment in fine weather.
 
+    ![Orkan and a six-year-old lie in the rain with chalk and an hourglass, measuring a snail’s progress up a farmhouse wall.](assets/orkan-basri-experiment.png){ width="800" loading="lazy" }
+
     If he takes off his little round spectacles in the middle of a conversation, folds them and puts them carefully away, give some thought to what you've just said. He's putting away something fragile.
 
     **Monday**

@@ -112,6 +112,8 @@
 	
 	**Toghra Stolke**: An Orc woman in her late forties who runs the dockside tavern *The Sow's Ear*. Widowed young after her first man drank himself to death, she rebuilt the place from a debt-ridden wreck into something that technically turns a profit, where the furniture doesn't give out, the lights are on and the beer, well... it won't poison you. She has no patience left for self-pity and even less for excuses. When Donner's in town, he helps in the kitchen unbidden, doing what he always does: peeling, chopping, scrubbing pots. She tolerates him "because he knows his shit", which is the closest thing to intimacy either of them has in their lives. They don't talk about the future. Donner doesn't think he has one. But some nights, drying mugs behind her bar, he lets himself imagine a life where things were different. He hasn't told her about his haunting. He probably won't. But when he sets aside coin for the bounty, there's a second, smaller pouch he doesn't mention—enough to keep The Sow's Ear running for a while, if she ever needs it. He tells himself it's practical. Someone ought to look after the place.
 
+    ![Donner pauses mid-polish to exchange a guarded glance with Toghra as Barclay sings from a tavern table.](assets/donner-sows-ear.png){ width="800" loading="lazy" }
+
 ---
 
 ??? danger "Notes for the DM"

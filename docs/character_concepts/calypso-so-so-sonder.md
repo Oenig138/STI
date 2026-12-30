@@ -61,6 +61,8 @@
     ## Beyond the Stage
     
     So-So mustn't become a one-note character of noble suffering. Give the man hobbies! He comes with proficiency in Painter's supplies. Use them! Maybe he tags the places where he has been, like a street artist? Maybe he keeps searching for that one motif that brings him peace? Is he struggling with drawing hands or dogs, occasionally losing his calm and littering the floor with crumpled papers like an angry child? Or is he actually a real, skilled artist, capturing the drama and the strain of combat in breathtaking images of majestic dragons, wrestlers or menacing demons in dynamic, thick black ink lines?
+
+    ![Calypso pinches the bridge of his nose as a puppy tracks ink across his sketches on a rainy veranda.](assets/calypso-so-so-sonder-painter.png){ width="800" loading="lazy" }
 	
     So-So can play the horn. Consider having him go full Boromir, sounding the horn to intimidate opponents or inspire his friends in some small way (with a performance check if DM allows). Be mindful to not step on the toes of any bards in the party. A good performer shares the spotlight!
     
