@@ -41,6 +41,8 @@
 
     His closest friend was Dominic, a Dwarven strongman of considerable size and gentleness, who took one look at the undersized fledgling watching him train and handed him a smaller weight without being asked. Rikiki has been lifting ever since.
 
+    ![Dominic offers a tiny dumbbell to fledgling Rikiki while Calypso practises in a mirror beside a circus wagon.](assets/rikiki-twilk-smaller-weight.png){ width="800" loading="lazy" }
+
     Dominic was the reigning champion of the travelling wrestling ring. It was his job to defend the honour of whichever town they'd arrived in that afternoon. Rikiki had a tiny black cape, his own entrance music and a contractual obligation to cheat.
 
     He was magnificent. He could get his feet up on the ropes for extra leverage while pinning a man to the canvas, look the referee straight in the eye and slowly, very slowly, put a third limb on the ropes. Children who'd been warned about the language they used at home were allowed considerable latitude on these occasions.

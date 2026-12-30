@@ -53,6 +53,8 @@
 
     Apparently, it took about thirty seconds.
 
+    ![By candlelight, a magistrate tears up a debt contract before two astonished farmers. A wooden flute rests on the table behind them.](assets/tormin-remus-thirty-seconds.png){ width="800" loading="lazy" }
+
     For fourteen years now he's been traveling the roads, releasing insurrectionists, countermanding orders, collecting taxes on behalf of the baron and issuing perfectly valid receipts for sums the peasants couldn't possibly have paid. On one particularly satisfying occasion he had a detachment of cavalry escort a wagonload of confiscated grain all the way back to the village it had been confiscated from.
 
     He'll tell you about the cavalry if you let him. It takes a while. He does all the voices.

@@ -65,6 +65,8 @@
     - **Involuntary growth**: Plants and roots sprout around him when Raging.
     
     He's terrified that if anyone discovers the truth-especially a cleric-they'll try to cure him, by purging the magic with some restoration spell. And if the magic goes, he'll return to being the disappointment.
+
+    ![Stennart pauses with pruning shears in his lap to touch a white blossom growing from his chest.](assets/stennart-goldgift-morning-toilette.png){ width="800" loading="lazy" }
     
     ### Personality
     
