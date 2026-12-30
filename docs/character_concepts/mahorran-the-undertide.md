@@ -78,6 +78,8 @@
     She even keeps two turtles. Found them as hatchlings, brought them in "temporarily," never released them. She doesn't tell anyone they're an extremely rare species, close to extinction. A male and a female. She's protecting them from predators, waiting for them to be old enough to mate and trying to keep conditions for them optimal in the vessel.
     
     Mahorran's typically lying in her hammock strung just above the waterline to not disturb the water, reading cheap literature, doing accounting, adding new shells or salvaged trinkets to her wildly modded corporate outfit, or planning for the next review.
+
+    ![Mahorran reads a werewolf novel in her hammock while a turtle nibbles her toe in the vessel’s saltwater garden](assets/mahorran-the-undertide-vessel.png){ width="600" }
         
     ## Sample Quotes
     
