@@ -19,19 +19,20 @@
 
     **At the Table**
 
-    * Big-sister warmth and a body that runs literally hot: she'll warm up four kids under her cloak, fry a man's pants off, and somehow find a way to make everybody see the fun in it all.
+    * Big-sister warmth and a body that runs literally hot: she'll warm up four kids under her cloak, fry a man's pants off, and somehow find a way to make everybody see the fun in it all. 
     * Snacks constantly, drinks never: fire and alcohol mix poorly. She doesn't *know* she might self-combust, but it's her paranoid fantasy, and she doesn't want to risk it.
     * Treats cities as ecosystems and gutter pigeons as colleagues. Uses directed fire as spraypaint, making crude, smoking tags of soot when she wants to piss the authorities off.
-    * Knows religion, neither respects nor fears it. Shouting zealots are cute, but her tolerance has an edge to it.
+    * Knows religious people. Couldn't tell you where in scripture a preacher got his sermon, but she can tell you exactly when he's going to bring the children up on stage.
+    * Sees respectability as shackles for the soul, but isn't out to provoke anyone. She just wants to live an enjoyable version of her life. Unfortunately, people keep needing things.
 
     **Backstory (Short Form)**
 
-    Raised on the road by an itinerant preacher who took in tiefling children to prove a theological point, Agnes learned the hidden ways of moving people before she could read. When a town garrison killed her foster father over those same people, she burned the barracks down and ran for the druid circle that had once tried to recruit her. Years later, refugees keep arriving at her door, and she keeps moving them. She keeps telling herself she's not involved, not political.
+    Raised with her younger foster brother Trevor on the road by Halek Tollander, an itinerant preacher who took in tiefling children to prove even the most contemptible devilspawn deserve grace. All sorts of shady figures would join the group as they travelled, and Agnes learned the hidden ways of moving people before she could read. When a town garrison finally executed her foster father over those same people, she burned the barracks down and ran for the druid circle that had once tried to recruit her. Years later, refugees keep arriving at her door, and she keeps moving them. She keeps telling herself she's not following in Halek's footsteps, that she's not political.
 
     **Playing Agnes**
 
-    * **Combat:** Prefers to never be seen at all, but if seen, she prefers to be remembered. Flips between stealth and overwhelming force in a heartbeat.
-    * **Roleplay:** Easy physical warmth, blunt mouth, soft eye for the weak, enjoys poking holes in theology or making preachers uncomfortable. Flirts and talks dirty the way other people make small talk. Will eat anything anyone offers her, and most things they don't. 
+    * **Combat:** Prefers to never be seen at all, but if seen, she prefers to be remembered. Flips between stealth and overwhelming fiery force in a heartbeat.
+    * **Roleplay:** Easy physical warmth, blunt mouth, soft eye for the weak. Hates arguing. If you insist on having it out with her, she'll probably let you have the last word and go do what she was going to do anyway. Flirts and talks dirty the way other people make small talk. Will eat anything anyone offers her, and most things they don't.
     * **Party Synergy:** Stealth machine and fiery Striker. With Stealth Expertise, Survival Proficiency, Thieves' Tools, Pass without Trace, Darkness and Fog Cloud, she's here to get the party from A to B in every scenario imaginable.
 
 ---
@@ -74,11 +75,11 @@
 
     The Circle had no scripture, but turned out to be no less orthodox. Soon she learned she was not the sort of initiate they usually sought. Too urban, too entangled. Treated cities as their own ecosystems, saw no meaningful moral distinction between a fox den and a tenement of dockhands. The Circle spoke of destruction and renewal in grand spiritual rhythms. Agnes kept using wildfire magic to heat soup, burn her initials on all surfaces and summon her favorite wildfire spirit pooch.
 
-    They corrected and warned her constantly, but they also fed her, taught her, sat beside her at the fire late into the night, and explained old druidic practices with immense patience. She never became fully one of them. Over time an uneasy understanding emerged: they stopped expecting her to become properly monastic, and she stopped pretending she wanted to. She still visits when she can. Arguments resume almost immediately, but always over tea, and never with voices raised.
+    They corrected and warned her constantly, but they also fed her, taught her, sat beside her at the fire late into the night, and explained old druidic practices with immense patience. She never became fully one of them. Over time an uneasy understanding emerged: they stopped expecting her to become properly monastic, and she stopped pretending she wanted to. She still visits when she can. They usually get through a whole pot of tea before anyone brings up the city. Agnes always offers to put the kettle back on.
 
     **The Flames of War**
 
-    Some members of Tollander's old congregation are still out there. Jasper Voss used to be a peripheral figure in Tollander's retinue: stringy, quiet, intense, subtly magnetic. Agnes barely registered him at the time, but he's become the harder to ignore today. After Tollander died, Jasper took up the wandering ministry and built something Tollander never would have: a military wing of zealots named the **Silver Salamanders**. 
+    Some members of Tollander's old congregation are still out there. Jasper Wadget used to be a peripheral figure in Tollander's retinue: stringy, quiet, intense, subtly magnetic. Agnes barely registered him at the time, but he's become considerably harder to ignore. After Tollander died, Jasper took up the wandering ministry and built something Tollander never would have: a military wing of zealots named the **Silver Salamanders**. 
 
     The faith that once prohibited lying to protect deserters has found, under his guidance, that it also prohibits retreating from those who would harm the faithful. His conclusion — that non-resistance costs too much — has put his movement at the center of a brutal civil war marked by explosive attacks against the military and establishment.
 
@@ -114,25 +115,23 @@
 
     **Sample Quotes**
 
-    *"You seriously want to try frying an egg... on my belly button? That's the most unhinged flirt I ever heard, and I have to try it right now. You provide the egg, and don't get weird about it. We can share the egg if it works! No? Where are you going?"*
+    *"You seriously want to try frying an egg... on my belly button? That's the most unhinged flirt I ever heard. Are you okay? No matter, I have to try it right now. You provide the egg, and don't get weird about it. We can share the egg if it works! No? Where are you going?"*
 
-    *"You stay here, heads low. I'm going to go chat up that guard. I'm sure he has really interesting opinions on the topic of spontaneous self-combustion."*
+    *"Can I eat your goodberry? I already had mine and I'm having the munchies. Or... I guess, the munchies have me."*
 
-    *"Can I eat your goodberry? I already had mine and I'm having the munchies. Or rather... the munchies have me. Yes, it's that bad."*
+    *"Nah, you'll need that money once you're safe. Just find a jackdaw and be kind to it for me. That's plenty."*
 
-    *"Nah, You'll need that money once you're safe, and starting a new life. Just find a jackdaw and be kind to it for me. That's plenty payment."*
-
-    *"You're surprised the daughter of a holy man is called 'Avernus'? He wouldn't be thrilled, that's for sure. But it is striking, yeah?! Trev teases me about it, but I called him Trev the Thiefling first, so that's fair."*
+    *"You need me to take the dog shift again? I didn't sleep at all last night... Ah fuck, okay. Sure. You look tired."*
 
     *"Since you're curious, yes, I did notice my body change a lot at the Circle once I got to eat on a free schedule. For instance, I learned to transform into a goddamn bear."*
 
     *"The winter run night camps are the worst. The children I pull close — I've got heat to spare. Then some bloke decided to test his luck. Had to enforce the difference between smuggling and snuggling real explicit-like. But he's fine, good sport too. Just a lot less hairy these days."*
 
-    *"Nah, don't bother with that crazy zealot, he's just flapping lips and stirring air. Half the street preachers who rant about burning tieflings would rather fuck one, I've learned. But maybe it's holy when *they* do it?"*
+    *"Nah, don't bother with that crazy zealot, he's just flapping lips and stirring air. Half the street preachers who rant about burning tieflings would rather fuck one. Why else do you think they're so obsessed with us? But maybe it's holy when *they* do it?"*
 
     *"Is it rude to say 'I could eat a horse' if you're smuggling a centaur? I'd read it as a compliment."*
 
-    *"I'm not picking sides, okay? Don't know even the basics about war, but it's funny how it keeps showing up at my door with kids' faces and no coats. So I help. Is that 'politics' to you? To me, fire is fire. It spreads, it consumes, anybody thinks they control it, they're lying to themselves. No matter who set it, the burns need treating all the same."*
+    *"I'm not picking sides, right? Don't know even the basics about war, but it's funny how it keeps showing up at my door with kids' faces and no coats. So I help. Is that 'politics' to you? To me, fire is fire. It spreads, it eats. Anybody thinks they control it, they're lying to themselves. No matter who set it, somebody's gotta treat the burns."*
 
 ---
 
@@ -150,9 +149,9 @@
 
     **Trevor's actual loyalties:** Agnes believes Trevor is her unconditional fallback. That may not be the whole truth. He won't mobilize his guild network for her smuggling runs or burn valuable contacts on her behalf. If she ever calls in what she thinks is a standing debt, the gap between her assumption and his reality is a moment worth playing out. Trevor suffered under Tollander's ministry, especially the constant obligation to override his own self-interest in the name of altruism. A small part of him feels he's letting himself down every time he doesn't act on his own needs first, even when it's his sister calling in the favor. Trev doesn't believe in her silly little smuggling runs, even though he respects her skill. He thinks bigger, building networks and setting himself up for long-term success. His one big weakness is other children who are mistreated by religious authorities. As a DM, this could be the leverage that finally lets the party recruit the services of him and his network. 
 
-    **Voss and the barracks fire:** If you run a politically complex campaign, putting Agnes in a room and confronting her with the consequences of her actions as a child might actually be the least dramatic way to use Jasper Voss and the civil war. She's already been paying that price a long time, and the actions of a grief-stricken child don't hold that moral accountability. 
+    **Wadget and the barracks fire:** If you run a politically complex campaign, putting Agnes in a room and confronting her with the consequences of her actions as a child might actually be the least dramatic way to use Jasper Wadget and the civil war. She's already been paying that price a long time, and the actions of a grief-stricken child don't hold that moral accountability. 
 
-    More interestingly, Agnes has the understanding of fire as an element that she knows the Silver Salamanders are igniting an inferno they cannot control. Let her come into her own not as a traumatized survivor but as an expert confronting her past and trying to make them see sense.
+    More interestingly, Agnes understands fire well enough to know the Silver Salamanders are igniting an inferno they cannot control. Let her come into her own not as a traumatized survivor but as an expert confronting her past and trying to make them see sense.
 
 ---
 
@@ -207,6 +206,8 @@
 ??? danger "**Session Zero Considerations**"
 
     **Content Notes:** Agnes's story involves childhood religious trauma, institutional violence against minorities, complicity in the origins of a political conflict, and a grief she has never fully addressed. She's depicted as having legitimate trouble saying 'no' to people in need. Tables sensitive to themes of inherited guilt, political violence, or the costs of compulsive self-sacrifice should discuss this before play.
+
+    **Flirting:** Agree beforehand on what kinds of flirtation are welcome at the table, including between player characters. Flirting doesn't imply consent to anything further.
 
     **Representation Notes:** Agnes is imagined as bisexual and unapologetic about it, without camp or prurience. Her tiefling heritage is a source of external prejudice and personal pride.
 
