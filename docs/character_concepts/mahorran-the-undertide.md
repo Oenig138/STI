@@ -13,7 +13,7 @@
 **Class:** Warlock 5 (The Genie – Marid)  
 **Background:** Charlatan  
 **Age:** 33  
-**Alignment:** Neutral Evil
+**Alignment:** Neutral Evil (leaning Neutral)
 
 ??? info "Quick Intro"
     
@@ -39,7 +39,7 @@
     
     Mahorran's method of piracy is simple and efficient. She scouts ships holding artifacts her patron may want using Detect Magic, stalks them by swimming after or hitching a ride underneath the hull. Then, at night, at the waterline, she moves. An attack with Thorn whip + Telekinetic Pull (Bonus Action) pulls a defender 10+5 ft, and gravity hands them to the ocean. Magical Darkness rolls in over board, she climbs up acrobatically and starts blasting from the Darkness, protected by Mage Armor. Repelling Eldritch Blasts send more defenders overboard.
     
-    Then, a voice booms from the dark, commanding and amplified by Thaumaturgy, issuing instructions: Drop the weapons, fall to your knees, and stay just so... the King of the Sea demands it. If they comply, the fight ends early and Mahorran goes in her dark shroud to collect any Magic items in the cargo. Shoving her Genie's Vessel, a coral ring, through a hatch or window below deck, she disappears into the ring, which plummets discreetly into the water and is collected by her octopus familiar. By the time the Darkness lifts, the deck is quieter, the crew smaller, and no one is quite sure what they were fighting, only that it came from below, and it will likely do so again.
+    Then, a voice booms from the dark, commanding and amplified by Thaumaturgy, issuing instructions: Drop the weapons, fall to your knees, and stay just so... the King of the Sea demands it. If they comply, the fight ends early and Mahorran goes in her dark shroud to collect any Magic items in the cargo. Shoving her Genie's Vessel, a coral ring, through a hatch or window below deck, she disappears into the ring, which plummets discreetly into the water and is collected by her octopus familiar. By the time the Darkness lifts, the deck is quieter, the crew smaller, and no one is quite sure what they were fighting, only that it came from below, and it will likely come again.
 	
 	When the crew fights back, Mahorran resorts to Hypnotic pattern for crowd control, picking the crew off one by one. If they manage to overwhelm her, Thunderstep serves as her final statement before she plummets into the sea and disappears.
     
@@ -61,7 +61,9 @@
     
 	## The Grind
 	
-	Mahorran hasn't really known much of life outside of the organisation of the King of the Sea. She started young as a clipboard recruiter for what she was told was a "maritime logistics collective with excellent vertical mobility." She learned to talk fast, hit quotas, measure up her marks and make the pitch sound appealing. She signed people up for something she didn't fully understand and never bothered to follow up on. By the time she realized what the operation actually was, she was already in too deep, the benefits were too good, and ultimately, her seniors told her it was just business. When she was promoted to third-class "enforcer-collector", it felt like real validation. A step up. She got her own vessel, magical powers, and got to boss  the newbies around whenever she visited the branch office.
+	Mahorran hasn't really known much of life outside of the organisation of the King of the Sea. She started young as a clipboard recruiter for what she was told was a "maritime logistics collective with excellent vertical mobility." Despite her introversion, she learned to talk fast, hit quotas, measure up her marks and make the pitch sound appealing. She signed people up for something she didn't fully understand and never bothered to follow up on. By the time she realized what the operation actually was, she was already in too deep, the benefits were too good, and ultimately, her seniors told her it was just business. 
+
+    When she was promoted to third-class "enforcer-collector", it felt like real validation. A step up. She got a raise, magical powers, and there were fewer people to boss her around whenever she visited the branch office. But more importantly, she finally got her own complimentary vessel. A home, of sorts. It was still fundamentally company property of course, but it felt nice to get some perks. And finally she had some real space to do arts and crafts in her downtime. 
 	
 	Mahorran’s Pact of the Tome serves double duty as a ledger for entering hauls, tracking profit over time and mapping expenses or dips in performance. She has a fixed work schedule, including one designated day off per week, during which she will not undertake adventuring activities unless circumstances force her to.
 
@@ -91,7 +93,7 @@
 	
     "Only one more Magic item from a new monthly record. Gotta admit, you guys haven't been my worst assignment yet."
 	
-	"You want to take me... bar... hopping? Is this extracurricular activities? What's the policy and expectations exactly? And uh, do they serve cider?"
+	"You want to take me... bar... hopping? Is this extracurricular activities? What's the policy and expectations exactly? Do they... serve cider?"
 	
 	"I'd like to meet a werewolf one day. No reason really. Just curious what they smell like when they get wet."
 	
@@ -99,7 +101,7 @@
     
 	[When somebody in the party hits on her] *Genuinely happy, eyes light up*: "You like my outfit? Thanks! I put a lot of effor— *Realizes implications* "So uh, flirting is definitely non-essential to my assignment. Can we keep it professional, or do I need to file a ticket about this?"
     
-    "You're less annoying than most dry-folk." (This is the closest she gets to expressing affection.)
+    "Dry-folk sure talk a lot. It's like you're all trying to sell something."
     
     [When asked about the turtles] "They came with the vessel." (They absolutely did not.)
     
@@ -107,7 +109,7 @@
     
     Mahorran's evil alignment is more professional amorality than active cruelty. She's only possibly dangerous when orders from up top conflict with party interests. 
     
-    The Vessel is her safe place. Her turtle pets are her only truly personal project, her only object of genuine care. Her social awkwardness is intended as both comedy and character work: She has CHA 18 and could be very charming if she wanted to. But she doesn't. That can change. She's likely more fun to play if she participates in party activities unwillingly and badly rather than refusing entirely. 
+    The Vessel is her safe place. Her turtle pets are her only truly personal project, her only object of genuine care. Her social awkwardness is intended as both comedy and character work: She has CHA 18 and could be very charming if she wanted to. But she doesn't. That could change. She's likely more fun to play if she participates in party activities unwillingly and badly rather than refusing entirely.
     
 	A few "hooks" to add to Mahorran's character to help the party pull her out of her shell: Fondness of cider, interest in cryptozoology, the animal magnetism of the werewolf legends, and bad literature. Other such hooks may surely come along during the campaign. She's been living the corporate grind most of her life. She hasn't really *done* a lot.
     
