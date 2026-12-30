@@ -4,7 +4,7 @@
 
 > *"Grain's tripled and the captain of the guard is a cooper's son. We shouldn't linger in this province. Or perhaps we should. There might be opportunities."*
 
-**For six years Peggy Kestrel read the omens for a duke and sold his wagon routes to her husband. Then the duke ordered something she wouldn't put her name to, so she resigned. He'd very much like her back. He still thinks she was the only honest person at court.**
+**For six years Peggy Kestrel worked as Diviner for the duke and secretly sold his wagon routes to her scoundrel husband. Then the duke ordered something she wouldn't put her name to, so she resigned. He'd very much like her back, and still thinks she was the only honest person at court.**
 
 ---
 
@@ -19,20 +19,20 @@
 
     **At the Table**
 
-    * Ask what bread costs. Ask who the captain's father was and when the garrison last got paid. Then tell the party how long they've got.
-    * Straighten a friend's collar while explaining, very affectionately, what an ass he's made of himself.
-    * You're mad about your husband. Everybody's heard about Norman and his girls. Let them talk.
-    * You can forgive a great deal. Break faith with Peggy and she'll never have met you.
+    * Ask about the cost of living. Inquire with charming ease about the family ties of the decision-makers, and when the garrison last got paid. Sniff for opportunities for profit.
+    * Straighten a friend's collar while explaining, affectionately and with infuriating self confidence, what an ass he's made of himself.
+    * Your ego is actually smaller than your vanity, so you can forgive a great deal as long as it doesn't radically inconvenience you. But anybody who breaks your faith in them is dead to you.
+    * On one point, your vanity is replaced with serenity. You're mad about your husband, and your bond is stronger than steel. Everybody's heard about Norman and his girls, and you aren't even going to correct them. Their words mean nothing to you.
 
     **Backstory (Short Form)**
 
-    A librarian promoted to court seer, Peggy read the duke his future and sold his wagon routes to her husband, Norman "Wolfman" Kestrel. When the duke proposed starving out the valley that fed Norman's gang, Peggy warned Norman and resigned. The duke keeps sending fruit.
+    A librarian who dabbled in magic, promoted to court seer by means of luck or faith. Peggy read the duke his future and sold his wagon routes to her criminal husband, Norman "Wolfman" Kestrel. When the duke proposed starving out the valley that fed Norman's gang by means of fire, Peggy warned Norman and resigned citing business elsewhere. The duke keeps sending persuasive bards with fruit baskets.
 
     **Playing Peggy**
 
-    * **Combat:** One well-chosen spell at a time. You've known since breakfast that somebody is going to have a dreadful day. Try to see to it that it's the right person.
-    * **Roleplay:** Warm, curious, hard to scandalize. You explain the fall of kingdoms the way other people explain a recipe. Allow for questions. You love questions.
-    * **Party Synergy:** Negotiate, plan, swap initiative with a friend. Save a good Portent for the roll they can't afford to miss.
+    * **Combat:** One well-chosen spell at a time. You've known since breakfast that somebody is going to have a dreadful day. Try to see to it that it's the right person. You're a control specialist, and will absolutely laugh at other's misfortune from time to time.
+    * **Roleplay:** Warm, curious, classy of the "I speak trans-atlantean dialect effortlessly" type. Hard to scandalize, easy to amuse. You explain the fall of kingdoms the way other people explain a recipe. You love giving presents, but they're more suited to your own idea of who your friend is, not necessarily what they actually need. You're a force of nature, fiercely protective of the small group of people who are close to you. All the others? Not so lucky. 
+    * **Party Synergy:** Negotiate, plan, swap initiative with a friend. Save a good Portent for the roll they can't afford to miss, and make sure they understand you did them a favor.
 
 ---
 
@@ -40,23 +40,19 @@
 
     ## The Librarian
 
-    Peggy's parents sold stationery. Her father extended credit and her mother knew who'd pay. At university Peggy wrote a very good paper on municipal debt.
+    Peregrina's parents sold stationery. Her father extended credit and her mother catalogued who'd pay and who wouldn't. At university Peggy wrote a very insightful paper on municipal debt. In her third year of higher education, the first Duke Edmard took the province with four hundred horse and an obviously forged will. Sensing the way the winds blew, Peggy quickly found work as librarian with the Duke.
 
-    The first Duke Edmard took the province with four hundred horse and a forged will. His son had the will framed, and hired a young scholar to put the rest of the family papers in order.
+    Over supper in her first month, Peggy mentioned to the steward that the tenants at Hob's Ferry would refuse their rents at midsummer. That, they did. The duke sent for her and asked how she'd known.
 
-    Over supper in her first month, Peggy mentioned to the steward that the tenants at Hob's Ferry would refuse their rents at midsummer. They did. The duke sent for her and asked how she'd known.
-
-    She'd brought the rent rolls along to show him. The rents had gone up three years running, and the last two times that happened at Hob's Ferry somebody had ended up in the river. But the duke was leaning forward in his chair, looking so terribly hopeful, and he asked whether it had come to her in a dream.
+    She brought the rent rolls along to show him. The rents had gone up three years running, and the last two times that happened at Hob's Ferry somebody had ended up in the river. But the duke was leaning forward in his chair, looking so terribly hopeful, and he asked whether it had come to her in a dream. Who was she to crush an earnest man's expectations?
 
     She got a tower room, a robe with stars on it and four times the salary.
 
-    For six pleasant years Peggy read chronicles until noon, lit some incense and told the duke what usually happened next. She was right rather more often than his generals. At court she was Mistress Peregrina. Nobody asked for a surname.
+    For six pleasant years Peggy read chronicles until noon, lit some incense and told the duke what usually happened next. She was right rather more often than his generals. At court she was Mistress Peregrina. In the nights, she rummaged his library for the *real* tomes, sensing an opportunity the likes of which she'd never come across again. Few thought you could teach yourself to be a Wizard. Luckily, Peggy didn't hold the opinions of others in high regard.
 
-    She holds that there are really only three dukes. The first one takes it. The second one keeps it. The third one grew up in a warm house and loses it, and then somebody turns up with four hundred horse. She has found this in eleven provinces and two empires. She doesn't think it's right, and she doesn't see what that has to do with it.
+    She has an unromantic view of politics and history. She holds that there are really only three dukes. The first one takes it. The second one keeps it. The third one, grown up in a warm house with few reasons to develop courage, loses it. Because that's when somebody turns up with four hundred horses and a forged will.
 
-    She's spent twelve years trying to establish why six unrelated principalities stopped issuing brass buttons to their infantry in the same summer. If you've a moment, she has a theory.
-
-    ## Wolfman
+    ## The Wolfman
 
     Norman Kestrel broke into the library one night to steal a map of the eastern roads. Peggy looked up from her desk and told him that one was forty years out of date. They'd moved the bridge.
 
@@ -64,127 +60,81 @@
 
     They were married in the spring. Norman robs wagons for a living, and he now had a wife who knew where all of them were going. A quarter of the goods went to her and the rest to the business. As far as Peggy is concerned she never betrayed the duke, because she'd never promised him anything. He paid her for predictions and he got them. There was nothing personal in it.
 
-    Everybody in the trade will tell you that Wolfman has a girl in every town. He's been told so himself, and thinks it's the funniest thing he's ever heard. He has one wife, he's mad about her, and he writes to her from every town.
+    There are plenty of stories on record about how couples like them end, Peggy's read plenty. But all those people weren't them. She's never had to consult her powers to know they were meant to be.
 
     ## The Rules
 
-    The business has rules, and Peggy wrote them. Nobody gets taken to be sold. Nobody does harm to women or children.
+    Their dirty business still has rules. Nobody gets taken to be sold. Nobody does harm to women or children... *"On purpose,"* one of the lads wanted to know, *"or at all?"* She gave it some pragmatic thought, and added, *"You know what we're talking about, I'm sure. Just do what the situation requires. No excesses."*
 
-    *"On purpose,"* one of the lads wanted to know, *"or at all?"*
+    Eleven drivers and outriders were buried in those six years. Peggy could give you the figure without looking it up. But she'd also be quick to tell you that it's low for the trade.
 
-    She gave it some thought, and put in *on purpose*.
+    ## A Little Something 
 
-    Eleven drivers and outriders were buried in those six years. Peggy can give you the figure without looking it up. She can also tell you that it's low for the trade, and what the outfit over in Marrow Cross gets up to in an ordinary month.
+    Peggy likes to have a little money working for her at all times. Her best year as ambulatory opportunist was the year of the salt shortage. Buying low, selling high meant a lot of food ended up spoiling that year. 
 
-    ## A Little Something Put By
-
-    Peggy likes to have a little money working for her. She's particularly fond of commodities that keep.
-
-    Her best year was the year of the salt shortage. She'd bought twelve tons in February, when nobody wanted it, and sold the last of it in November for rather more than she'd paid for the house.
-
-    There was some unpleasantness over the price. Peggy pointed out that she'd assumed a considerable risk, that she'd paid for nine months' storage and that, had she lacked the foresight to lay in a supply, there would have been considerably less salt available in November.
-
-    All of this was true.
-
-    She'd also bought the saltworks.
-
-    Peggy considers it thoroughly dishonest to use *Suggestion* in the course of a commercial negotiation. Consulting *Augury* before making an offer is the least you owe your investors.
+    Peggy considers it thoroughly dishonest to use *Suggestion* in the course of a commercial negotiation. However, consulting *Augury* before making an offer is the least you owe your investors. As long as they pay for the spell components.
 
     ## Upper Sallow
 
-    The duke never found out where his wagons were going, but he did work out who was feeding the people who took them. The valley of Upper Sallow had sold bread to Wolfman's gang for years. That autumn he decided to burn the granaries there, all nine of them, and let the winter do the rest. He asked Peggy whether the omens were favourable.
+    The duke never found out where his wagons were going, but he did work out who was feeding the people who took them. The valley of Upper Sallow had sold bread to Wolfman's gang for years. That autumn he decided to burn the granaries there, all nine of them, and let the winter do the rest. 
 
-    She said she'd have to sleep on it.
+    He asked Peggy whether the omens were favourable, and she replied she'd have to sleep on it.
 
-    That night she told Norman.
-
-    *"Damn waste,"* he said, and had the whole outfit packed by morning. He'd been meaning to try another city anyway.
-
-    At breakfast she informed the duke that the signs were perfectly clear. His house could not prosper until its seer had gone from under its roof. He wept. Then he gave her a horse.
-
-    She'd made her position plain. She left by the east gate, on a bright cold morning, and she didn't look at the hills.
-
-    The omens had neglected to mention for how long. The first messenger brought pears. The second brought pears, a carriage and a physician, in case she was unwell. Peggy has looked into how these things tend to develop, and expects that the next carriage will lock from the outside.
-
-    ## Two Numbers
-
-    She'll tell you that you don't need magic to know the future. You need a decent library.
-
-    She does wake up every morning knowing two things. They aren't visions. It's more like remembering the end of a joke. Somebody is going to put a foot wrong today. Somebody is going to get away with something they shouldn't. She writes both down on a slip of paper before she's had her tea.
-
-    Ask her about it and she'll say that anyone who reads enough begins to notice patterns. Then she'll ask you what you're having for breakfast.
+    Not an hour later she was on a Sending stone with Norman. *"Damn waste,"* he said, and had the whole outfit packed by morning. He'd been meaning to move cities anyway. At breakfast she informed the duke that she had pressing business elsewhere. She left by the east gate before noon.
 
     ## Twenty-five Words
 
-    They write long letters. The Sending Stones are for bedtime, twenty-five words each way.
+    They've been married for years, and write long letters on the regular. The Sending Stones are for bedtime, twenty-five words each way.
 
     > **Peggy:** *"Moved on to Saltmere. Nice garrison, badly paid. Duke's men brought another fruit basket. Pears. Wearing the green thing. You'd hate it. Briefly. Eat something."*
     >
-    > **Norman:** *"Keep the pears. Burn the basket, they're tracking you. New town's lovely. Nobody trusts anybody. Bought you a hat. Take off the green thing. Slowly."*
+    > **Norman:** *"Leave early tomorrow, keep the pears. They're tracking you. New town's lovely. Nobody trusts anybody. Bought you a hat. Take off the green thing. Slowly."*
 
     On a bad night she can ask him for exactly what she wants.
 
     > **Peggy:** *"Hateful day. Made a complete fool of myself in front of the aldermen. Everybody saw. Don't want advice. Tell me something nice about me, please."*
     >
-    > **Norman:** *"You've got lovely knees, you're the cleverest woman alive, and I still have the little paper boat you made me the night we first met."*
-
-    She knows how stories about couples like them end. There are plenty on record. It's the only subject on which she has never once offered a prediction.
+    > **Norman:** *"You've got lovely knees, you're the cleverest woman alive, and I still have the little paper slip you wrote me the night we first met."*
 
     ## Keeping Up Appearances
 
-    On a morning when Peggy's taken some trouble she can be quite startlingly beautiful. On other mornings the duke's men have asked her if she's seen herself. The cloth is always good and the cut is excellent. The duke's robe went to her dressmaker with a little drawing on the back of a tax demand.
+    On a morning when Peggy's taken some trouble she can be quite startlingly beautiful. On other mornings the duke's latest batch of retrievers have asked her if she's seen herself. But the cloth is always good, and the cut is excellent. Compliment her on the embroidery and she'll thank you very prettily. Ask about the pockets, and she'll beam.
 
-    The gown that came back fits her beautifully. Peacock silk, a neat V edged in gold, sleeves cut close to the elbow and gloriously wide below it. A shower of gold shooting stars sweeps from one shoulder to the opposite hip. She wears it with an apricot scarf pinned with a pearl and a broad-brimmed hat heaped with roses.
+    *"Twelve, if you count the little one for the key. And you can put a reasonably sized book in five."*
 
-    Compliment her on the embroidery and she'll thank you very prettily. Ask about the pockets.
+    She always carries a clean handkerchief for somebody, a twist of sugared almonds, papers and ink for sudden insights and receipts. Fine gold spectacles define her gaze, whether directed at people or figures. She keeps prices, dates and errands in immaculate script on the inside of her wrist. If it's particularly important that you remember something, she'll turn your hand over and write it on yours.
 
-    *"Twelve, if you count the little one for the key. And you can put a book in either of these."*
+    Use the wrong glass at dinner and she'll still pass you the wine, plus a discreet helpful note for the next sip. Lose your temper with a magistrate who was just coming round, and she'll take off her spectacles, fold them and put them away. That's basically a skunk stomping. 
 
-    She'll demonstrate. There's usually a clean handkerchief in there for somebody, a twist of sugared almonds and a receipt she wants you to be very careful with.
+    Later, doing up your collar for you, she'll say, *"We had him apologising, darling. Another five minutes and we'd have had the horses as well. And here we are, with nothing to show for it, hmm? How unfortunate."* 
 
-    She peers over fine gold spectacles at people and through them at the figures. She keeps prices, dates and errands on the inside of her wrist. If it's particularly important that you remember something, she'll turn your hand over and write it on yours. Her formal calligraphy is exquisite. Norman's the only person who can read her shopping lists.
-
-    Use the wrong glass at dinner and she'll pass you the wine. Lose your temper with a magistrate who was just coming round, and she'll take off her spectacles, fold them and put them away.
-
-    Later, doing up your collar for you, she'll say, *"You had him apologising, darling. Another five minutes and we'd have had the horses as well."*
-
-    Do it twice and next time you'll find the horses waiting outside and discover that the meeting was yesterday.
-
-    Peggy remembered the boots you admired in a shop window three towns back. She had them sent on ahead, in your size, and she's been looking forward to this all week. If you barely thank her, or if it never occurs to you to bring her so much as a little something from the market, she'll be a bit short with you over breakfast.
-
-    She won't mention the boots again.
-
-    She'll mention them to Norman.
+    Peggy spreads the blessings. She remembers the boots you admired in a shop window last week, and has them sent on ahead, in your size, and is secretly giddy about it. If you barely thank her, or if it never occurs to you to bring her so much as a little something from the market in return, she most assuredly won't mention them ever again. But in her mental ledger, you're in the red.
 
     ## Mechanical Considerations
 
-    **Background adjustment:** Swap the 2024 Criminal's Sleight of Hand and Stealth for Deception and Persuasion. Human Skillful buys Stealth back. Norman does the climbing.
-
-    **Portent:** Write both rolls where everyone can see them. Declare a replacement **before** the roll. Low numbers suit enemy saves against *Suggestion*, *Hold Person* or *Counterspell*. Middling numbers are lovely when you know exactly what you need.
-
-    **Defence:** *Mage Armor* at breakfast (AC 13), *Shield* in emergencies (AC 18). Most of your best tricks compete for Concentration. Pick one and keep it. War Caster helps.
+    **Background adjustment:** Swapped the 2024 Criminal's Sleight of Hand and Stealth for Deception and Persuasion. Stealth is provided from another source, Human *Skillful*.
 
     ## Sample Quotes
 
-    *"Oh, he's a dreadful man. Pays on time, though. You'd be surprised how rarely you get both."*
-
     *"Of course we're going to do something about it. What on earth possessed you to tell him?"*
 
-    *"If the miller wanted the benefit of the autumn price, he was perfectly at liberty to keep it until autumn. He wanted the money in June."*
+    *"If the miller wanted the high season price, he was perfectly at liberty to keep his goods until autumn. Now he needed the money by midsummer, and I happened to be available. Surely that's a better arrangement than starvation?"*
 
-    *"Well. That's extremely interesting."* She gets out a little book. *"Extremely inconvenient, obviously."*
-
-    *"Every girl in every town, yes, so I've heard. He's exhausted, poor lamb. He can't even remember to change his socks."*
+    *"Every girl in every town, yes, so I've heard. He'd be exhausted, poor lamb. He wouldn be in socks unless I reminded him."*
 
     *"What does a loaf go for up in Sallow these days? No reason. I like to keep track."*
 
+    *"Norman would do practically anything I asked of him. That's why I'm rather careful what I ask."*
+
+    *"Oh, don't be precious. I have it on good authority that fortune might be changing for those poor "*
+
     ## Personality Framework
 
-    **Personality Traits:** I always ask what bread costs. I can find something to like in nearly anybody, and I'm seldom in a hurry to find out whether they deserve it.
+    **Personality Traits:** I can find something to like in nearly anybody, as long as I'm invested in them. People who aren't endearing to me might as well not exist.
 
-    **Ideals:** Be sober about shallow relationships, deadly serious about the real ones. 
+    **Ideals:** The gods created a finite amount of gold in this world. Pragmatically speaking, there'll always be more people.
 
-    **Bonds:** Norman. After him, a very short list. If you're on it, you'll never have to ask twice.
+    **Bonds:** Norman. After him, a very short list. If you're on it, you'll notice.
 
     **Flaws:** I've never made anything worse than it was going to be anyway.
 
@@ -192,39 +142,17 @@
 
 ??? info "Key Relationships"
 
-    **Norman "Wolfman" Kestrel:** Wildhunt Shifter, Samurai, beautiful handwriting. Peggy can tell you when a garrison will mutiny. Norman can tell you which of the six men you've just hired is going to get somebody killed. She once talked him out of dismissing one. She won't do that again.
+    **Norman "Wolfman" Kestrel:** Wildhunt Shifter, Criminal ringleader, beautiful handwriting, respected and infamous. Peggy can tell you when a garrison is about to mutiny, but Norman could tell you which of the six men you've just hired is going to get somebody killed. He has uncanny abilities to sniff out trouble.
 
-    He used to guard wagons. Peggy once asked how he could be so sure a convoy would stop at the inn at Eastleigh.
+    **Duke Edmard Rosarian the Second:** Sleeps badly, and takes it out on everyone. He never trusted his captains, his steward and least of all his petty bourgeouis cousins. Nobody's explained the world to him half as well since Mistress Peregrina left. He still has the fire lit in her room in case she turns up in the night.
 
-    *"It's raining."*
+    **Osbert Grist:** A miller from Upper Sallow. He lost the mill, the granary and a year's flour in a single night. Some weeks later a carter told him that the duke's own seer had walked out of court that very morning. Osbert thought about that a good deal over the winter. When he finally caught up with her when she was staying at a nearby inn, he took off his cap, shook her hand for rather a long time and told her what it had meant to them, that *somebody* up there had said no.
 
-    *"Yes, darling, I can see that. But they've been given very particular instructions."*
+    He'd brought a pie with a proper crust on it. Peggy knows exactly what flour costs up there. She thanked him, of course. Anything else was out of the question. Now he writes to her on the regular.
 
-    *"So was I."*
+    Peggy could pay for a new mill wheel. She's had two estimates. Suppose she does, though... When the roof goes, and that's *definitely* in the cards, who does he write to? What happens the first time she has to refuse him? She's seen perfectly pleasant women acquire half a parish that way and spend the rest of their lives deciding who deserved a blanket.
 
-    Halfway through explaining a discrepancy in the accounts, Peggy held out a hand for the ledger. Norman kissed it. She turned under his arm. By the time they'd danced the length of the table he'd sworn to come back from the grave for her.
-
-    *"Oh, my darling, wherever should you find me? I'd have been buried alive with you."*
-
-    *"I'd have dug you out with my teeth, my love."*
-
-    The lads settled the discrepancy themselves.
-
-    **Duke Edmard Rosarian the Second:** Sleeps badly. Never trusted his generals, his steward or his cousins. Nobody's explained the world to him half as well since Mistress Peregrina left. He knows nothing about the wagons. He still has the fire lit in her room in case she turns up in the night.
-
-    **Osbert Grist:** A miller from Upper Sallow. He lost the mill, the granary and a year's flour in a single night. Some weeks later a carter told him that the duke's own seer had walked out of court that very morning. Osbert thought about that a good deal over the winter. When he finally caught up with her at an inn, he took off his cap, shook her hand for rather a long time and told her what it had meant to them, that *somebody* up there had said no.
-
-    He'd brought a pie. It had a proper crust on it. Peggy knows what flour costs up there.
-
-    She thanked him. He writes to her now.
-
-    Peggy could pay for a new mill wheel. She's had two estimates. Suppose she does, though. When the roof goes, who does he write to? What happens the first time she has to refuse him? She's seen perfectly pleasant women acquire half a parish that way and spend the rest of their lives deciding who deserved a blanket.
-
-    She could let the correspondence lapse. People in their respective stations do, quite naturally.
-
-    His last letter was mostly about his daughter's wedding. He'd enclosed a little square of the silk.
-
-    Peggy's been carrying it about for three weeks.
+    She could just let the correspondence lapse. People in their respective stations do, quite naturally. Time could be her ally. His last letter was mostly about his daughter's wedding, a girl Peggy's never met. He enclosed a little square of the wedding silk, and she's been carrying it about for three weeks now.
 
 ---
 
@@ -232,13 +160,11 @@
 
     ## The Family Business
 
-    Norman levels up alongside Peggy. In the new town he has a few trusted hands, a little capital and a great deal to do. Let him acquire a fence, a safe house, reliable carters and eventually a respectable business as play goes on. He's particularly proud of the respectable business.
+    Norman levels up alongside Peggy. In the new town he has a few trusted hands, a little capital and a great deal to do. Let him acquire a fence, a safe house, reliable carters and eventually a respectable business as play goes on. He's a leader character without being traditionally charismatic, with high WIS for a fighter.
 
-    He'll gladly help where he can. His people's livelihoods and safety come first. Usually it's Peggy who'll have to explain this.
+    He'll gladly help where he can. His people's livelihoods and safety come first. Usually it's Peggy who'll have to explain this. It'd be a good idea to coordinate this with your player. 
 
-    *"Norman would do practically anything I asked of him. That's why I'm rather careful what I ask."*
-
-    At bedtime, invite twenty-five words each way. Let his replies carry news of his own adventures. He's faithful, the rumours are the joke, and his occasional visits are in a disguise he believes to be impenetrable. It's usually the hat.
+    At bedtime, invite twenty-five words each way. Let his replies carry news of his own adventures. He's faithful, the rumours are the joke, and his occasional visits are in a disguise he believes to be impenetrable. It's usually the hat. 
 
     ## Running Norman
 
@@ -246,50 +172,30 @@
 
     **Guard · Wildhunt Shifter · Fighter 5 (Samurai)** · AC 18 · HP 44 · Initiative +4 · Speed 30 ft.
 
-    Give him time to listen. When a carter refuses a dangerous job, Norman asks which bit of the road he doesn't like. By the time they've found a way round it, the man's unfolded his own map.
-
     * **Reading people.** Insight and Perception +5 each (passive 15). Peggy has −1 in both. On a failed ability check, Tactical Mind can add 1d10. Spend a use of Second Wind only if that turns it into a success.
-    * **Making terms.** Persuasion, Intimidation and Deception +3 each. Treat Deception as a custom proficiency for this NPC. He carries the other Sending Stone.
+    * **Making terms.** Persuasion, Intimidation and Deception +3 each. Treat Deception as a custom proficiency for this NPC.
     * **Wildhunt (3/long rest).** Bonus Action, 1 minute, 6 temporary HP. Advantage on Wisdom checks. Unless Norman is Incapacitated, creatures within 30 feet can't have Advantage on attacks against him.
     * **Fighting Spirit (3/long rest).** Bonus Action, 5 temporary HP and Advantage on weapon attacks for the rest of his turn. Shift on a different turn. Keep either pool of temporary HP.
     * **In a fight.** Two greatsword attacks at +7 (2d6 + 4 slashing, 4 on a miss with Graze). Action Surge makes it four. Even a graze can force a Concentration save at Disadvantage thanks to Mage Slayer. Once per Short or Long Rest, Guarded Mind turns a failed INT, WIS or CHA save into a success.
-    * **As he advances.** At Fighter 7, Elegant Courtier grants Wisdom save proficiency and adds his Wisdom modifier to Charisma (Persuasion) checks. With his present scores that's +5 to both. If you give him +2 WIS at level 6, both reach +6, as do Insight and Perception.
-
-    ## Using Portent
-
-    Let Peggy explain the loose cobble or the guard's sneeze that spent her Portent. Occasionally give her something no library could have told her.
+    * **As he advances.** At Fighter 7, Elegant Courtier grants Wisdom save proficiency and adds his Wisdom modifier to Charisma (Persuasion) checks. With his present scores that's +5 to both.
 
     ## The Duke's Men
 
-    Escalate politely. A basket, a carriage, a locked carriage. The messengers are courteous, worn out and under orders not to harm a hair on her head, and they'll be punished if they come home without her. The rest of the party isn't covered by those orders.
+    Escalate politely. A basket, a carriage, a locked carriage, a full retinue. The messengers are courteous, worn out and under orders not to harm a hair on her head, and they'll be punished if they come home without her. The rest of the party isn't covered by those orders.
 
     The duke would take her back tomorrow, with a raise. He'd listen to her, too. She could very probably get him to rebuild Upper Sallow. She'd only have to live there and tell him it was in the stars.
 
-    **If he finds out about the wagons:** Don't have him rage. He'd ask her whether any of it was true.
+    **If he finds out about the wagons:** Don't have him rage. He'd ask her whether any of it was true. He'd want it from her lips.
+
+    **The smallest Edmard.** The duke's heir is nine years old, and Peggy taught him to read. By Peggy's regular historical reckoning he's the one who loses it all once Edmard II is gone. He keeps newts and buries them with honours.
 
     ## What They Say in Upper Sallow
 
     Osbert has told the story to everybody he knows, and it's improved with each telling. In the current version the seer cursed the duke to his face. People have started leaving a lit candle in the window on the anniversary of the fire. When the tax men came through in spring, forty people stood in the road and wouldn't move, and somebody said that *she* wouldn't have.
 
-    Peggy has a list of the three things that bring down a duke. Grain triples. The garrison goes unpaid. Then somebody comes along for people to gather around, usually a cousin.
-
-    She's been keeping an eye on the cousins.
-
-    * **A letter from Osbert.** They're going to march on the duke's winter stores, unarmed, at midsummer. He's not asking her for anything. He thought she'd be pleased.
-    * **The question.** Sooner or later Osbert will ask when she found out about the fire. He isn't suspicious. He'd just like to have the story right.
-    * **The smallest Edmard.** The duke's heir is nine years old. He keeps newts and buries them with honours. By Peggy's reckoning he's the one who loses it, and she's told people so for years. She taught him to read.
-
     ## Playing Her Blind Spots
 
-    History +10, Insight −1. Peggy knows what people in Osbert's circumstances usually want from a wealthy lady. Leave room for her to be quite wrong about Osbert.
-
-    She thinks the business has two rules. She'll discover the others by standing on them. Let her explain the unexpected rescue in terms of risk. Her friends will have noticed.
-
-    ## Dramatic Questions
-
-    - What does she say when somebody asks who else she warned?
-    - What happens the day a friend breaks one of the rules?
-    - How long can Osbert go on admiring her before she has to deserve it or stop him?
+    History +10, Insight −1. Peggy knows what people in Osbert's circumstances usually want from a wealthy lady. She's great at spotting patterns, not so great at spotting the exceptions. Leave room for her to be quite wrong about Osbert.
 
 ---
 
@@ -312,13 +218,7 @@
 
     **Armor:** None | **Weapons:** Simple Weapons
 
-    **Tools:** Calligrapher's Supplies | **Languages:** Common, Draconic, Elvish
-
-    ## Key Features
-    - **Portent** (2/Long Rest): Roll two d20s after a Long Rest. Replace any D20 Test made by you or a creature you can see with one of them. Declare it before the roll, once per turn.
-    - **Arcane Recovery** (1/Long Rest): On a Short Rest, recover spell slots with a combined level of up to 3.
-    - **Resourceful** (Human): Gain Heroic Inspiration after each Long Rest.
-    - **Memorize Spell**: Swap one prepared spell after a Short Rest.
+    **Tools:** Calligrapher's Supplies | **Languages:** Common [plus two more languages appropriate to your campaign]
 
     ## Feats
     - **Alert** (Criminal): Add proficiency bonus to Initiative; swap Initiative with a willing ally.
@@ -326,9 +226,9 @@
     - **War Caster**: +1 INT, Advantage on CON saves to maintain Concentration, cast a spell as an opportunity attack, perform somatic components with full hands.
 
     ## Equipment
-    Quarterstaff, 2 Daggers, Tailored silk gown, Spellbook, Calligrapher's Supplies, Backpack, Book, Ink and Ink Pen, Parchment (10), Lamp, Oil (10), Tinderbox, 5 GP
+    Quarterstaff, 2 Daggers, Tailored silk gown, Spellbook, Calligrapher's Supplies
 
-    **Signature Magic Item**
+    **Suggested Magic Item**
 
     - *Sending Stones* (Uncommon; one for Peggy, one for Norman): Cast *Sending* to the other stone, 25 words each way. Once used, the pair can't be used again until the next dawn.
 
