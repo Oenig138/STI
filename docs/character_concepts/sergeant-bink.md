@@ -60,6 +60,8 @@
     He compulsively scribbles and carves hypnotic patterns on every piece of his gear. This led to him accidentally reverse engineering Rune Knight skills from an old book he and Rowan confiscated from a rampaging Goliath (mean drunk, worse sober). He has never received formal Rune Knight training. His successful application of actual runes is a classic case of the hundred monkeys on typewriters, with some inspiration from the pretty drawings he found in that book he could barely read.
     
     ## Daily Life
+
+    ![Bink writes by lamplight at a tiny desk surrounded by carved figures and pinned clues. An untouched pie sits on the windowsill.](assets/sergeant-bink-office.png){ width="800" loading="lazy" }
     
     - Manically fidgets, scribbles and carves. His little Sheriff's office that he used to share with Rowan is now filled to the ceiling with carved figurines and patterns.
     - Talks to his corkboard like it's a coworker, and often falls asleep while updating it with new theories at night after his patrol round.
