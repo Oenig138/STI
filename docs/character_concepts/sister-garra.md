@@ -79,6 +79,8 @@
 	Garra struggles with mundane indulgences. On her rare days off, she typically curls up in a warm place like a house cat for hours, preferring to not think too hard about if this counts as "stagnation". When heisting in rich mansions, her big obstacle isn't magic traps but luxurious feather beds she must try a little longer than necessary, rationalizing it as "meditating on the illusion of comfort." She's also not strictly vegetarian like the other nuns, and has a standing arrangement with a fishmonger who can be relied upon to keep his mouth shut.
 
 	Nadya once had to listen to Garra confess to having spent the better part of an hour in a feather bed. Had she taken the bed with her? No. Had she gone back for another nap? No. "Well, for pity's sake, girl, that was three weeks ago. You're still lugging the bloody thing around."
+
+    ![Garra sleeps curled up in a feather bed beside a sack of stolen silverware and a guttering candle.](assets/sister-garra-feather-bed.png){ width="800" loading="lazy" }
 	
 	Tabaxi raise young communally. Biological parents matter less than the whole community. Every kitten belongs to everyone. This means every Tabaxi in the city is kin to Garra. She's viciously protective, tracks their wellbeing and intervenes when it's threatened.
 	

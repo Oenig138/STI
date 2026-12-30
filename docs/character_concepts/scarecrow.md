@@ -59,6 +59,8 @@
 
     Scarecrow had long since established that the single most reassuring thing it could do for the people of Oldstead Mill was to stand perfectly still.
 
+    [![A girl ties a red ribbon around Scarecrow’s wrist. Decades later she shows it to her grandchildren. The faded ribbon remains beside a snow-covered memorial.](assets/scarecrow-triptych.png){ width="1086" loading="lazy" }](assets/scarecrow-triptych.png)
+
     ### Edric Bell
 
     Then one evening a little girl named Mira Vell came running across the square, pursued by a very drunk and very angry man named Edric Bell.

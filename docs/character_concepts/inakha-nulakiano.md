@@ -92,6 +92,8 @@
     
 	**Patience and Anger Issues**
 	When the food doesn't cooperate, cast iron kettles will be punted into the woods. Uncaring skies will be shouted at. Trees will be punched. Then, stalking into the forest, she might cast Animal Friendship on some unsuspecting deer just to get close enough to wring its neck like a wet sock. She's capable of waiting days for the perfect shot on the hunt, but she can't wait ten minutes for a reduction to develop complexity. She starts fiddling with the steaks instead of letting them rest. She's decisive, forceful, and those qualities serve her in combat but sabotage her in the kitchen.
+
+    ![Inakha punts a kettle into the woods as her companions watch their supper fly past.](assets/inakha-nulakiano-kettle.png){ width="800" loading="lazy" }
     
     ## Sample Quotes
     

@@ -108,6 +108,8 @@
 
     In a fight, when stealth fails and the people she's protecting are exposed, Smooch... changes, much like his owner. The terrier frame stretches, the fur darkens, the jaw extends, and what stands beside her is a pit hound of rage and flame, built to chase, catch and conflagrate.
 
+    ![Agnes and a transforming Smooch face the guards in a blaze of fire as refugees huddle on the snowy rope bridge.](assets/agnes-avernus-rope-bridge.png){ width="800" loading="lazy" }
+
     ---
 
     **Sample Quotes**

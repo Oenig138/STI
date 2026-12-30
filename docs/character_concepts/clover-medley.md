@@ -53,6 +53,8 @@
     Word got around. A few of the villagers who'd always had their suspicions about Clover's infernal ancestry have taken to calling her *the Thiefling*, presumably very pleased with themselves.
 
     Clover doesn't see what all the fuss is about. Frankly, if that's the worst thing she has to do to catch that dragonhorse, she'll count herself lucky.
+
+    ![Clover uses a reed to collect fluid from a growth on a dead boar in a stagnant pond.](assets/clover-medley-field-sample.png){ width="800" loading="lazy" }
 	
 	---
 	

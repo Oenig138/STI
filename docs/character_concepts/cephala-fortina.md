@@ -70,6 +70,8 @@
 
     She offered him a reading, for old times' sake, and laid out three cards. Three identical winged figures, all taking flight. Cephala has counted that deck more times than she can remember. It has never had three of those. It has never had two.
 
+    ![Cephala turns up a third identical winged figure as a timber barge bears down on Morben’s cabin.](assets/cephala-fortina-third-card.png){ width="800" loading="lazy" }
+
     Then a timber barge that had no business on the river at that hour came round the bend. A deckhand caught her arm on the way to the rail. She slapped him into the river and apologised.
 
     Cephala had been casting spells for years. What frightened her was jumping clear of the wreck and finding herself forty feet above the water on a pair of luminous wings.

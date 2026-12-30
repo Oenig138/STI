@@ -45,6 +45,8 @@
     ### The Awakening
     
     The vault years were a primordial darkness. Consciousness didn't ignite with a lightning strike, it fermented, stirred, slept over centuries. The mycelium spread through the Warforged's frame, probing every wire bundle, every corroded joint. When fungal tendrils first brushed against something that made an arm twitch, the network registered it on some level: *action produces result*. Then, a few years later, it happened again. Then it was done deliberately. Trial and error across decades until the spores somehow learned to interface with the metal shell.
+
+    ![Fine threads of mycelium stretch between Cog-Stool’s raised fingertip and the dusty vault floor.](assets/cog-stool-first-movement.png){ width="800" loading="lazy" }
     
     Scrambled Warforged memories flimmered like archaeological fragments—battlefield recordings, intense desperation, battles lost and lives snuffed out. Promises made and never honored. To a distributed intelligence with no concept of individuation, this was just noise. What does a creature that exists as networked communication make of logs from something that experienced itself as an individual? As the same memories kept repeating, the mycelium adapted. The spores learned the shape of the concepts of the world, without yet understanding their meaning.
     
