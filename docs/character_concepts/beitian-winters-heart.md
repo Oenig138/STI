@@ -165,6 +165,8 @@
 	**Skrit**: A filthy little urban Kobold fellow who works as a rat catcher at night and haunts the Dragonchess tables in the day. He plays for copper stakes against anyone foolish enough to sit down. Skrit is more than aware of the stereotypes about Kobolds, and that's exactly why there's nothing he loves more in the world than to humiliate Dragonborn at the board. He dismantles opponents with a style so passive and ugly it borders on contemptuous. No brilliance, no flair. He just doesn't make mistakes. He trades pieces until the board is empty enough that his endgame technique grinds you into paste, always winning with the least possible margin.
 	
 	Betty has played Skrit perhaps thirty times. Her record is approximately two wins (both on time, due to external circumstance), six draws, and the rest clean losses. This is unacceptable. She's a prodigy. She sees eight moves ahead, she finds combinations that make spectators gasp, she plays Dragonchess like it's supposed to be played! As art, as war, as a display of brilliance and grit. Skrit plays it like accounting. If he sees beauty on the board, he kills it. He only cares about that final moment when he removes her final long range piece off the board, and her inevitable resignation. That's the only time anyone has seen him smile.
+
+    ![Betty drops her head onto the table beside her fallen dragon as Skrit counts his winnings and Kazamir hesitates to comfort her.](assets/beitian-winters-heart-skrit.png){ width="800" loading="lazy" }
 	
 ---
 
