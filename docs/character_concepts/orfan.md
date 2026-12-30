@@ -65,6 +65,8 @@
 	Orfan is an obligate vegetarian since long before the Campus incident with the aspiring witch coven. But today, that deep affinity with animals goes one step further: When he sees animals being mistreated, something goes dark and cold in his otherwise friendly eyes.
 	
 	Orfan loves physical movement and music. When someone plays a lively tune, he is quick to stand, clap, skip, or attempt a dance. He is not especially skilled and a bit clumsy with his potbelly, but his enjoyment is genuine and uncomplicated, and he's comfortable in his own body.
+
+    ![Orfan laughs as they dance barefoot. Bellamy’s gaze slips past him to a fawn on a moonlit path.](assets/orfan-dance.png){ width="800" loading="lazy" }
 	
 	He is curious to the point of impracticality. Orfan experiments constantly, often without a clear hypothesis or expectation of success. He tries odd food combinations, unfamiliar preparation methods, and questionable materials simply to see what happens. Most experiments fail outright or didn't even have a clear end goal to begin with. He records the result anyway and moves on without embarrassment. This habit extends to harmless physical experimentation as well. He tests inhaling smoke, mixing saps and resins, or chewing plant fibers and adding to leaf extracts—most often with unpleasant but nonlethal consequences.
 	

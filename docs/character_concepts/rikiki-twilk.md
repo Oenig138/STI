@@ -55,6 +55,8 @@
 
     For a time the circus employed [Calypso "So-So" Sonder](calypso-so-so-sonder.md). Rikiki loved the [Opera of the Open Hand](../traditions/opera-of-the-open-hand.md). He'd seen Dominic bring an entire tent to its feet a hundred times. He'd never seen anyone get that many people to go quiet.
 
+    ![Young Rikiki peeks through the curtains as Calypso holds a silent circus audience spellbound.](assets/rikiki-twilk-quiet-tent.png){ width="800" loading="lazy" }
+
     Calypso believed that people came to the Opera to see what they might aspire to be. This was a considerable revelation to a bird who'd understood that what people wanted, on the whole, was to see him get his comeuppance.
 
     When management let Calypso go on the entirely accurate grounds that he was losing them money, Rikiki volunteered to keep the Opera going. He knew both parts of every Challenge he'd seen. He could reproduce the most difficult sequence of falls, turns and changes of mask without a single error.
