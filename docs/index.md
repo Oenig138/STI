@@ -211,6 +211,16 @@
 </figure>
 
 <figure class="character-card">
+  <img src="assets/characters/orkan-basri.webp"
+       alt="Orkan Basri, a bald Goliath with a windblown beard, holds a glowing barley ward above his palm." loading="lazy">
+  <span class="name" id="name-orkan-basri">Orkan Basri</span>
+  <figcaption id="cap-orkan-basri">
+    Goliath farmer and Abjurer. Local opinion is divided on whether Orkan survived his own beheading. He has very little patience with heroic sacrifice and would like to know how you intend to get off the bridge.
+  </figcaption>
+  <a href="character_concepts/orkan-basri/" aria-labelledby="name-orkan-basri cap-orkan-basri"></a>
+</figure>
+
+<figure class="character-card">
   <img src="assets/characters/lia-amberhorn.webp"
        alt="Lia Amberhorn, satyr sorcerer" loading="lazy">
   <span class="name" id="name-lia-amberhorn">Lia Amberhorn</span>
