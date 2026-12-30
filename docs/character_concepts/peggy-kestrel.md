@@ -30,8 +30,8 @@
 
     **Playing Peggy**
 
-    * **Combat:** One well-chosen spell at a time. You've known since breakfast that somebody is going to have a dreadful day. Try to see to it that it's the right person. You're a control specialist, and will absolutely laugh at other's misfortune from time to time.
-    * **Roleplay:** Warm, curious, classy of the "I speak trans-atlantean dialect effortlessly" type. Hard to scandalize, easy to amuse. You explain the fall of kingdoms the way other people explain a recipe. You love giving presents, but they're more suited to your own idea of who your friend is, not necessarily what they actually need. You're a force of nature, fiercely protective of the small group of people who are close to you. All the others? Not so lucky. 
+    * **Combat:** One well-chosen spell at a time. You've known since breakfast that somebody is going to have a dreadful day. Try to see to it that it's the right person. You're a control specialist, and will absolutely laugh at others' misfortune from time to time.
+    * **Roleplay:** Warm, curious, classy of the "I speak Transatlantic dialect effortlessly" type. Hard to scandalize, easy to amuse. You explain the fall of kingdoms the way other people explain a recipe. You love giving presents, but they're more suited to your own idea of who your friend is, not necessarily what they actually need. You're a force of nature, fiercely protective of the small group of people who are close to you. All the others? Not so lucky. 
     * **Party Synergy:** Negotiate, plan, swap initiative with a friend. Save a good Portent for the roll they can't afford to miss, and make sure they understand you did them a favor.
 
 ---
@@ -40,7 +40,7 @@
 
     ## The Librarian
 
-    Peregrina's parents sold stationery. Her father extended credit and her mother catalogued who'd pay and who wouldn't. At university Peggy wrote a very insightful paper on municipal debt. In her third year of higher education, the first Duke Edmard took the province with four hundred horse and an obviously forged will. Sensing the way the winds blew, Peggy quickly found work as librarian with the Duke.
+    Peregrina's parents sold stationery. Her father extended credit and her mother catalogued who'd pay and who wouldn't. At university Peggy wrote a very insightful paper on municipal debt. In her third year of higher education, the second Duke Edmard took the province with four hundred horse and an obviously forged will. Sensing the way the winds blew, Peggy quickly found work as librarian with the Duke.
 
     Over supper in her first month, Peggy mentioned to the steward that the tenants at Hob's Ferry would refuse their rents at midsummer. That, they did. The duke sent for her and asked how she'd known.
 
@@ -50,13 +50,13 @@
 
     For six pleasant years Peggy read chronicles until noon, lit some incense and told the duke what usually happened next. She was right rather more often than his generals. At court she was Mistress Peregrina. In the nights, she rummaged his library for the *real* tomes, sensing an opportunity the likes of which she'd never come across again. Few thought you could teach yourself to be a Wizard. Luckily, Peggy didn't hold the opinions of others in high regard.
 
-    She has an unromantic view of politics and history. She holds that there are really only three dukes. The first one takes it. The second one keeps it. The third one, grown up in a warm house with few reasons to develop courage, loses it. Because that's when somebody turns up with four hundred horses and a forged will.
+    She has an unromantic view of politics and history. She holds that there are really only three types of rulers, and they often follow on each other in order. The first one takes. The second one keeps. The third one loses. Because that's when some distant cousin turns up with four hundred horses and a forged will. 
 
     ## The Wolfman
 
-    Norman Kestrel broke into the library one night to steal a map of the eastern roads. Peggy looked up from her desk and told him that one was forty years out of date. They'd moved the bridge.
+    Norman Kestrel, shifter, scoundrel and seducer, broke into the library one night to steal a map of the eastern roads. Peggy looked up from her desk and told him that one was forty years out of date. They'd moved the bridge twice, and given the state of the roads, it'd be thrice before the winter.
 
-    He asked if she had a better one. She asked if he'd eaten.
+    Not to be discouraged, he flashed his best smile and asked if she might be persuaded to help him find a better one. She asked if he'd eaten.
 
     They were married in the spring. Norman robs wagons for a living, and he now had a wife who knew where all of them were going. A quarter of the goods went to her and the rest to the business. As far as Peggy is concerned she never betrayed the duke, because she'd never promised him anything. He paid her for predictions and he got them. There was nothing personal in it.
 
@@ -80,7 +80,7 @@
 
     He asked Peggy whether the omens were favourable, and she replied she'd have to sleep on it.
 
-    Not an hour later she was on a Sending stone with Norman. *"Damn waste,"* he said, and had the whole outfit packed by morning. He'd been meaning to move cities anyway. At breakfast she informed the duke that she had pressing business elsewhere. She left by the east gate before noon.
+    Not an hour later she was on a Sending stone with Norman. *"Damn waste,"* he said, and had the whole outfit packed by morning. He'd been meaning to move cities anyway. At breakfast she informed the duke that she had pressing business elsewhere. She left by the east gate before noon, but the duke wept till midnight.
 
     ## Twenty-five Words
 
@@ -120,13 +120,13 @@
 
     *"If the miller wanted the high season price, he was perfectly at liberty to keep his goods until autumn. Now he needed the money by midsummer, and I happened to be available. Surely that's a better arrangement than starvation?"*
 
-    *"Every girl in every town, yes, so I've heard. He'd be exhausted, poor lamb. He wouldn be in socks unless I reminded him."*
+    *"Every girl in every town, yes, so I've heard. He'd be exhausted, poor lamb. He wouldn't be in socks unless I reminded him."*
 
     *"What does a loaf go for up in Sallow these days? No reason. I like to keep track."*
 
-    *"Norman would do practically anything I asked of him. That's why I'm rather careful what I ask."*
+    *"Why, this cloth is breathtaking! Just take in that rich purple. But that price... Say, are we staying here for a few days? No bounties for bugbears and grumpkins? I might have a few errands to run then."*
 
-    *"Oh, don't be precious. I have it on good authority that fortune might be changing for those poor "*
+    *"Norman would do practically anything I asked of him. That's why I'm rather careful what I ask."*
 
     ## Personality Framework
 
@@ -144,7 +144,7 @@
 
     **Norman "Wolfman" Kestrel:** Wildhunt Shifter, Criminal ringleader, beautiful handwriting, respected and infamous. Peggy can tell you when a garrison is about to mutiny, but Norman could tell you which of the six men you've just hired is going to get somebody killed. He has uncanny abilities to sniff out trouble.
 
-    **Duke Edmard Rosarian the Second:** Sleeps badly, and takes it out on everyone. He never trusted his captains, his steward and least of all his petty bourgeouis cousins. Nobody's explained the world to him half as well since Mistress Peregrina left. He still has the fire lit in her room in case she turns up in the night.
+    **Duke Edmard Rosarian the Second:** Sleeps badly, and takes it out on everyone. He never trusted his captains, his steward and least of all his petty bourgeois cousins, damn them. Nobody's explained the world to him half as well since Mistress Peregrina left. He still has the fire lit in her room in case she turns up in the night.
 
     **Osbert Grist:** A miller from Upper Sallow. He lost the mill, the granary and a year's flour in a single night. Some weeks later a carter told him that the duke's own seer had walked out of court that very morning. Osbert thought about that a good deal over the winter. When he finally caught up with her when she was staying at a nearby inn, he took off his cap, shook her hand for rather a long time and told her what it had meant to them, that *somebody* up there had said no.
 
@@ -164,7 +164,7 @@
 
     He'll gladly help where he can. His people's livelihoods and safety come first. Usually it's Peggy who'll have to explain this. It'd be a good idea to coordinate this with your player. 
 
-    At bedtime, invite twenty-five words each way. Let his replies carry news of his own adventures. He's faithful, the rumours are the joke, and his occasional visits are in a disguise he believes to be impenetrable. It's usually the hat. 
+    Occasionally at bedtime, invite twenty-five words each way. Let his replies carry news of his own adventures. He's utterly faithful, the rumours are the joke, and his occasional visits are in a disguise he believes to be impenetrable. It's usually the hat. 
 
     ## Running Norman
 
@@ -181,7 +181,7 @@
 
     ## The Duke's Men
 
-    Escalate politely. A basket, a carriage, a locked carriage, a full retinue. The messengers are courteous, worn out and under orders not to harm a hair on her head, and they'll be punished if they come home without her. The rest of the party isn't covered by those orders.
+    Escalate politely. A basket, a carriage, a locked carriage, a full retinue. The messengers are courteous, worn out and under orders not to harm a hair on her head, and they'll also be punished if they come home without her. The rest of the party isn't covered by those orders.
 
     The duke would take her back tomorrow, with a raise. He'd listen to her, too. She could very probably get him to rebuild Upper Sallow. She'd only have to live there and tell him it was in the stars.
 
