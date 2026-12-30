@@ -53,6 +53,8 @@
 
     Her infernal legacy announced itself early. Tollander managed it like just another inconvenience, making clear her fiery cantrips were not of divine origin and as such not a thing of pride or honor. When he showed his two well-behaved tiefling children on the village square, Agnes wore bowties on her horns and sweated buckets under layers of thick, prudish frieze cloth. Not a single time did she fail to vividly imagine setting the stage on fire. Her body was a furnace. She snacked constantly without gaining weight; it all radiated as body heat. Tollander disapproved, called it lack of temperance. His attempts to control her food intake ended poorly.
 
+    ![Halek preaches in the market square with a hand on Trevor's shoulder. Agnes, wearing yellow bows on her horns, studies a wisp of smoke curling from the planks at her feet.](assets/agnes-avernus-market-square.png){ width="800" loading="lazy" }
+
     The year she turned fifteen, a delegation from the Circle of Wildfire found them on the road and asked that she be given over for proper training. Tollander refused. Their pagan methods would corrupt more than they cultivated. Agnes was never asked for her opinion. The delegation left, and she watched them go, and felt something shift inside her.
 
     **The Inciting Fire**
