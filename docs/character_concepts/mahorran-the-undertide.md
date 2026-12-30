@@ -1,6 +1,6 @@
 # Mahorran the Undertide
 
-![Mahorran the Undertide](assets/mahorran-the-undertide.png){ width="300" }
+![Mahorran stands on a moonlit deck in a cloak of scales and seashells](assets/mahorran-the-undertide-2.png){ width="300" }
 
 > *"I'm here because the King of the Sea told me to. I'm his agent. And as long as he wants me with you, I'll keep blasting and saving your as... that is, providing adequate protection. But this is a strictly professional relationship."*
 
@@ -64,6 +64,8 @@
 	Mahorran hasn't really known much of life outside of the organisation of the King of the Sea. She started young as a clipboard recruiter for what she was told was a "maritime logistics collective with excellent vertical mobility." She learned to talk fast, hit quotas, measure up her marks and make the pitch sound appealing. She signed people up for something she didn't fully understand and never bothered to follow up on. By the time she realized what the operation actually was, she was already in too deep, the benefits were too good, and ultimately, her seniors told her it was just business. When she was promoted to third-class "enforcer-collector", it felt like real validation. A step up. She got her own vessel, magical powers, and got to boss  the newbies around whenever she visited the branch office.
 	
 	Mahorran’s Pact of the Tome serves double duty as a ledger for entering hauls, tracking profit over time and mapping expenses or dips in performance. She has a fixed work schedule, including one designated day off per week, during which she will not undertake adventuring activities unless circumstances force her to.
+
+    ![Mahorran checks her ledger while Pierre slumps over a stack of paperwork](assets/mahorran-the-undertide.png){ width="300" }
 	
 	Her patron evaluates her performance through regular reviews from the branch manager Nikita Costas. Mahorran is acutely aware of the review metrics even in combat situations, occasionally adjusting tactics based on what she believes will "read well".
 	
@@ -245,8 +247,6 @@
     ---
     
     📄 [Download Level 5 Character Sheet (PDF)](assets/mahorran-the-undertide-lv5.pdf)
-    
-    [Mahorran the Undertide](assets/mahorran-the-undertide-2.png){ width="300" }
 	
 ---
 
