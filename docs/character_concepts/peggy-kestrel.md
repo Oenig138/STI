@@ -1,3 +1,9 @@
+---
+title: "Peregrina \"Peggy\" Kestrel | Human Divination Wizard for D&D 5e"
+description: "For six years the duke’s diviner sold his wagon routes to her scoundrel of a husband. Level 5 Human Divination Wizard with a PDF sheet."
+character: "Peregrina \"Peggy\" Kestrel"
+portrait: "assets/characters/peggy-kestrel.webp"
+---
 # Peregrina "Peggy" Kestrel
 
 ![Norman kisses Peggy’s hand as she looks over her gold spectacles, ledger in hand.](../assets/characters/peggy-kestrel.webp){ width="300" }

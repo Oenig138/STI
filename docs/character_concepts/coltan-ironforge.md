@@ -1,3 +1,9 @@
+---
+title: "Coltan the Magnificent | Aasimar Armorer Artificer for D&D 5e"
+description: "A struggling writer takes up adventuring in a suit of armour. He narrates his own fights. Level 5 Aasimar Armorer Artificer with a PDF sheet."
+character: "Coltan the Magnificent"
+portrait: "assets/characters/coltan-ironforge.webp"
+---
 # Coltan the Magnificent
 
 ![Coltan Ironforge](assets/coltan-ironforge.png){ width="300" }

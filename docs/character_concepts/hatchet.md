@@ -1,3 +1,9 @@
+---
+title: "Hatchet | Warforged Battle Master Fighter for D&D 5e"
+description: "An ancient mage hunter wakes up barely functional in a world where magic has become perfectly ordinary. Level 5 Warforged Battle Master Fighter with a PDF sheet."
+character: "Hatchet"
+portrait: "assets/characters/hatchet.webp"
+---
 # Hatchet
 
 ![Hatchet](assets/hatchet.png){ width="300" }

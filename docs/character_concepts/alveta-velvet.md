@@ -1,3 +1,9 @@
+---
+title: "Alveta \"Velvet\" | Air Genasi Glory Paladin for D&D 5e"
+description: "A childhood invention got a boy killed. Now Velvet has sworn to make her imaginary fighting style work. Level 5 Air Genasi Glory Paladin with a PDF sheet."
+character: "Alveta \"Velvet\""
+portrait: "assets/characters/alveta-velvet.webp"
+---
 # Alveta "Velvet"
 
 ![Alveta "Velvet"](assets/alveta-velvet.png){ width="300" }

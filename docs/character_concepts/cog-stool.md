@@ -1,3 +1,9 @@
+---
+title: "Cog-Stool | Warforged Spores Druid for D&D 5e"
+description: "An abandoned war machine and a fungus have spent centuries getting to know each other. Now they share a body. Level 5 Warforged Spores Druid with a PDF sheet."
+character: "Cog-Stool"
+portrait: "assets/characters/cog-stool.webp"
+---
 # Cog-Stool
 
 ![Cog-Stool](assets/cog-stool.png){ width="300" }

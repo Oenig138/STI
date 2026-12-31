@@ -1,3 +1,9 @@
+---
+title: "Orkan Basri | Goliath Abjuration Wizard for D&D 5e"
+description: "A farmer with a scar all the way round his neck takes a professional interest in how he survived it. Level 5 Goliath Abjuration Wizard with a PDF sheet."
+character: "Orkan Basri"
+portrait: "assets/characters/orkan-basri.webp"
+---
 # Orkan Basri
 
 ![Wind lifts Orkan’s beard to reveal the scar around his neck. A ward bearing an ear of barley shines above his palm.](../assets/characters/orkan-basri.webp){ width="300" }

@@ -1,3 +1,7 @@
+---
+title: "The Opera of the Open Hand | D&D Martial Theatre"
+description: "Two rival companies debate the good life through masked martial theatre. Bring a tavern performance and a dispute over a field to your D&D campaign."
+---
 # The Opera of the Open Hand
 
 > *“At every Challenge, three companies take the stage. Two enter through the gates. The third is already seated.”*

@@ -1,3 +1,9 @@
+---
+title: "Scarecrow | Warforged Whispers Bard for D&D 5e"
+description: "Scarecrow spent centuries in the village square quietly recording every family tree. Gives excellent hugs. Level 5 Warforged Whispers Bard with a PDF sheet."
+character: "Scarecrow"
+portrait: "assets/characters/scarecrow.webp"
+---
 # Scarecrow
 
 ![Scarecrow](assets/scarecrow.png){ width="300" }

@@ -1,3 +1,9 @@
+---
+title: "Inakha Nulakiano | Goliath Hunter Ranger for D&D 5e"
+description: "Inakha hunts monsters with a greataxe and a legendary cookbook to restore her family’s culinary reputation. Level 5 Goliath Hunter Ranger with a PDF sheet."
+character: "Inakha Nulakiano"
+portrait: "assets/characters/inakha-nulakiano.webp"
+---
 # Inakha Nulakiano
 
 ![Inakha Nulakiano](assets/inakha-nulakiano.png){ width="300" }

@@ -1,3 +1,9 @@
+---
+title: "Tormin Remus | Changeling Fiend Warlock for D&D 5e"
+description: "Tormin sold his soul to impersonate anyone. Now a surprising number of people are impersonating him. Level 5 Changeling Fiend Warlock with a PDF sheet."
+character: "Tormin Remus"
+portrait: "assets/characters/tormin-remus.webp"
+---
 # Tormin Remus
 
 ![Tormin Remus](assets/tormin-remus.png){ width="300" }

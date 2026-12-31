@@ -1,3 +1,9 @@
+---
+title: "Iblit | Kobold Celestial Warlock for D&D 5e"
+description: "A teenage kobold and an archangel are bound to each other. Neither is especially pleased with the arrangement. Level 5 Kobold Celestial Warlock with a PDF sheet."
+character: "Iblit"
+portrait: "assets/characters/iblit.webp"
+---
 # Iblit
 
 ![Iblit](assets/iblit.png){ width="300" }

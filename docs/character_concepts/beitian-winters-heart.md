@@ -1,3 +1,9 @@
+---
+title: "Beitian \"Betty\" Winter's Heart | Dragonborn Soulknife Rogue for D&D 5e"
+description: "Betty is a deaf dragonchess prodigy with a weakness for gossip and a small fortune to win back. Level 5 Dragonborn Soulknife Rogue with a PDF sheet."
+character: "Beitian \"Betty\" Winter's Heart"
+portrait: "assets/characters/beitian-winters-heart.webp"
+---
 # Beitian "Betty" Winter's Heart
 
 ![Beitian "Betty" Winter's Heart](assets/beitian-winters-heart.png){ width="300" }

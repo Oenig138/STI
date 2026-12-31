@@ -1,3 +1,9 @@
+---
+title: "Agnes Avernus | Tiefling Wildfire Druid for D&D 5e"
+description: "Agnes smuggles refugees along the back roads she travelled as a preacher’s favourite sermon illustration. Level 5 Tiefling Wildfire Druid with a PDF sheet."
+character: "Agnes Avernus"
+portrait: "assets/characters/agnes-avernus.webp"
+---
 # Agnes Avernus
 
 ![Agnes Avernus](assets/agnes-avernus.png){ width="300" }

@@ -1,3 +1,9 @@
+---
+title: "Calypso \"So-So\" Sonder | Human Open Hand Monk for D&D 5e"
+description: "An ageing masked wrestler guards the dignity of his art and eats the party’s share of the protein. Level 5 Human Open Hand Monk with a PDF sheet."
+character: "Calypso \"So-So\" Sonder"
+portrait: "assets/characters/calypso-so-so-sonder.webp"
+---
 # Calypso "So-So" Sonder
 
 ![Calypso "So-So" Sonder](assets/calypso-so-so-sonder.png){ width="300" }

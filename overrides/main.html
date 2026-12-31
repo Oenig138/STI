@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  {{ super() }}
+  {% if page and page.meta.description and page.canonical_url %}
+    {% set image = config.site_url ~ page.meta.portrait if page.meta.portrait else none %}
+    <meta property="og:site_name" content="{{ config.site_name | e }}">
+    <meta property="og:title" content="{{ page.meta.title | e }}">
+    <meta property="og:description" content="{{ page.meta.description | e }}">
+    <meta property="og:url" content="{{ page.canonical_url | e }}">
+    <meta property="og:type" content="website">
+    {% if image %}
+      <meta property="og:image" content="{{ image | e }}">
+      <meta property="og:image:alt" content="{{ page.meta.character | e }}">
+    {% endif %}
+    {% set data = {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage" if page.is_homepage else "WebPage",
+      "name": page.meta.title,
+      "url": page.canonical_url,
+      "inLanguage": "en",
+      "description": page.meta.description,
+      "isPartOf": {"@type": "WebSite", "name": config.site_name, "url": config.site_url}
+    } %}
+    {% if page.meta.character %}
+      {% set _ = data.update({"mainEntity": {"@type": "CreativeWork", "name": page.meta.character, "image": image, "genre": "Fantasy", "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"}}) %}
+    {% endif %}
+    <script type="application/ld+json">{{ data | tojson }}</script>
+  {% endif %}
+{% endblock %}

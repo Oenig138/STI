@@ -1,3 +1,9 @@
+---
+title: "Cephala Fortina | Aasimar Dance Bard for D&D 5e"
+description: "Cephala reads fortunes, plays folk music and makes matches. She’s also an incorrigible gossip. Level 5 Aasimar Dance Bard with a PDF sheet."
+character: "Cephala Fortina"
+portrait: "assets/characters/cephala-fortina.webp"
+---
 # Cephala Fortina
 
 ![Cephala Fortina](assets/cephala-fortina.png){ width="300" }

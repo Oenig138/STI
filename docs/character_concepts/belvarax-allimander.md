@@ -1,3 +1,9 @@
+---
+title: "Belvarax \"Gobsmack\" Allimander | Dragonborn Devotion Paladin for D&D 5e"
+description: "Belvarax suspects his oath obliges him to protect the goblins from the mining companies funding his order. Level 5 Dragonborn Devotion Paladin with a PDF sheet."
+character: "Belvarax \"Gobsmack\" Allimander"
+portrait: "assets/characters/belvarax-gobsmack-allimander.webp"
+---
 # Belvarax "Gobsmack" Allimander
 
 ![Belvarax meets the eyes of a boy hesitating with a tomato in his hand](assets/belvarax-village.webp){ width="400" }

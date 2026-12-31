@@ -1,3 +1,7 @@
+---
+title: "The Caretaker Network | D&D Adventure Hook"
+description: "Ask the university janitor for directions and uncover a network of ancient spies. A D&D adventure hook for Scarecrow, the warforged bard."
+---
 # The Caretaker Network
 
 *An optional adventure hook for the DM, featuring [Scarecrow](../character_concepts/scarecrow.md).*

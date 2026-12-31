@@ -1,3 +1,9 @@
+---
+title: "Stennart Goldgift | Dwarf World Tree Barbarian for D&D 5e"
+description: "A mediocre merchant becomes a hero overnight and is gradually turning into a World Tree seedling. Level 5 Dwarf World Tree Barbarian with a PDF sheet."
+character: "Stennart Goldgift"
+portrait: "assets/characters/stennart-goldgift.webp"
+---
 # Stennart Goldgift
 
 ![Stennart Goldgift](assets/stennart-goldgift.png){ width="300" }

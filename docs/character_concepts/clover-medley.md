@@ -1,3 +1,9 @@
+---
+title: "Clover Medley | Tiefling Monster Slayer Ranger for D&D 5e"
+description: "Back home in Clover’s valley, even the pigs grunt in Abyssal. Some neighbours blame her. Level 5 Tiefling Monster Slayer Ranger with a PDF sheet."
+character: "Clover Medley"
+portrait: "assets/characters/clover-medley.webp"
+---
 # Clover Medley
 
 ![Clover Medley](assets/clover-medley.png){ width="300" }

@@ -68,13 +68,23 @@
   transform: translateY(0);
 }
 
-/* Make the whole card clickable via an empty link stretched over it */
-.character-card a {
+/* Stretch the accessible name link over the entire card. */
+.character-card a.name {
+  position: static;
+  z-index: 1;
+  color: #fff;
+}
+.character-card a.name::after {
+  content: "";
+  z-index: 1;
   position: absolute;
   inset: 0;
   text-decoration: none;
   color: inherit;
-  outline: none;
+}
+
+.character-card:focus-within {
+  outline: 3px solid var(--md-accent-fg-color);
 }
 
 /* Phone/tablet: no hover, so keep captions visible */

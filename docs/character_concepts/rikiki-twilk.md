@@ -1,3 +1,9 @@
+---
+title: "Rikiki Twilk | Aarakocra Berserker Barbarian for D&D 5e"
+description: "Rikiki carries a maul and a written moral code. A contract once obliged him to cheat in front of hundreds of children. Level 5 Aarakocra Berserker Barbarian with a PDF sheet."
+character: "Rikiki Twilk"
+portrait: "assets/characters/rikiki-twilk.webp"
+---
 # Rikiki Twilk
 
 ![Rikiki Twilk](../assets/characters/rikiki-twilk.webp){ width="300" }

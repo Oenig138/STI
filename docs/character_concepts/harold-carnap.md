@@ -1,3 +1,9 @@
+---
+title: "Harold Carnap | Halfling Fiend Warlock for D&D 5e"
+description: "Grandpa Harold has turned blood rituals into potluck dinners. Bring a dish and judge for yourself. Level 5 Halfling Fiend Warlock with a PDF sheet."
+character: "Harold Carnap"
+portrait: "assets/characters/harold-carnap.webp"
+---
 # Harold Carnap
 
 ![Harold Carnap](assets/harold-carnap.png){ width="300" }

@@ -1,3 +1,9 @@
+---
+title: "Yawp Cumuluni | Goliath Valor Bard for D&D 5e"
+description: "Raised in silence, Yawp plays bagpipes in thunderstorms and dreams of making the heavens echo her back. Level 5 Goliath Valor Bard with a PDF sheet."
+character: "Yawp Cumuluni"
+portrait: "assets/characters/yawp-cumuluni.webp"
+---
 # Yawp Cumuluni
 
 ![Yawp Cumuluni](assets/yawp-cumuluni.png){ width="300" }

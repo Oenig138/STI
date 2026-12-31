@@ -1,3 +1,9 @@
+---
+title: "Salynna \"Sally\" Tarrant | Human Redemption Paladin for D&D 5e"
+description: "Sally spent ten years stealing cutlery at boarding school. Play a trickster with a homebrew take on redemption. Level 5 Human Redemption Paladin with a PDF sheet."
+character: "Salynna \"Sally\" Tarrant"
+portrait: "assets/characters/salynna-sally-tarrant.webp"
+---
 # Salynna "Sally" Tarrant
 
 ![Salynna "Sally" Tarrant](assets/salynna-sally-tarrant.png){ width="300" }

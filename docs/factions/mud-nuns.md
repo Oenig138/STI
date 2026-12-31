@@ -1,3 +1,7 @@
+---
+title: "The Mud Nuns | D&D Faction and Heist Hooks"
+description: "Meet the Mud Nuns, a mendicant order practising mercy through larceny. A D&D faction for urban heists featuring Sister Garra, a playable tabaxi cleric."
+---
 # The Mud Nuns
 
 ![The Mud Nuns' Holy Symbol](assets/logo.png){ width="300" }

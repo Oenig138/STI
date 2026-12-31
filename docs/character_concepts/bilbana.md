@@ -1,3 +1,9 @@
+---
+title: "Bilbana | Tortle Rogue / Artificer for D&D 5e"
+description: "For six happy years, Bilbana ran a university collection nobody thought to inspect. Level 5 Tortle Rogue / Artificer with a PDF sheet."
+character: "Bilbana"
+portrait: "assets/characters/bilbana.webp"
+---
 # Bilbana
 
 ![Bilbana laughs astride a galloping giant hare as Footnote clings to her shoulder and stares straight at you.](../assets/characters/bilbana.webp){ width="300" }

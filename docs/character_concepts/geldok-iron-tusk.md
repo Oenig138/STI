@@ -1,3 +1,9 @@
+---
+title: "Geldok Iron Tusk | Orc Life Cleric for D&D 5e"
+description: "An ex-raider takes orders from the mysterious Big Boss and solves problems on the street corner. Level 5 Orc Life Cleric with a PDF sheet."
+character: "Geldok Iron Tusk"
+portrait: "assets/characters/geldok-iron-tusk.webp"
+---
 # Geldok Iron Tusk
 
 ![Geldok Iron Tusk](assets/geldok-iron-tusk.png){ width="300" }

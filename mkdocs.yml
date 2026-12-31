@@ -1,8 +1,10 @@
 site_name: Steal These Ideas
+site_description: Free level 5 D&D 5e characters with printable PDF sheets, portraits, dialogue and adventure hooks. Play a character, borrow an NPC or steal a detail for your campaign.
 site_url: https://oenig138.github.io/STI/
 
 theme:
   name: material
+  custom_dir: overrides
   palette:
     scheme: slate  # Default to dark mode
     toggle:

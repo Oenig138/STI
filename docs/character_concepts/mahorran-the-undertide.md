@@ -1,3 +1,9 @@
+---
+title: "Mahorran the Undertide | Sea Elf Genie Warlock for D&D 5e"
+description: "Mahorran runs a one-woman pirate crew for a marid. She has her eye on a branch manager position. Level 5 Sea Elf Genie Warlock with a PDF sheet."
+character: "Mahorran the Undertide"
+portrait: "assets/characters/mahorran-the-undertide.webp"
+---
 # Mahorran the Undertide
 
 ![Mahorran stands on a moonlit deck in a cloak of scales and seashells](assets/mahorran-the-undertide-2.png){ width="300" }

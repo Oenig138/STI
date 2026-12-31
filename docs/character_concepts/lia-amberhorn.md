@@ -1,3 +1,9 @@
+---
+title: "Lia Amberhorn | Satyr Wild Magic Sorcerer for D&D 5e"
+description: "Lia has an excellent aim and a habit of believing what her merchant family told her about herself. Level 5 Satyr Wild Magic Sorcerer with a PDF sheet."
+character: "Lia Amberhorn"
+portrait: "assets/characters/lia-amberhorn.webp"
+---
 # Lia Amberhorn
 
 ![Lia Amberhorn](assets/lia-amberhorn.png){ width="300" }

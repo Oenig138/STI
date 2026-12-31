@@ -1,3 +1,9 @@
+---
+title: "Sister Garra | Tabaxi Trickery Cleric for D&D 5e"
+description: "Sister Garra smuggles refugees and redistributes wealth with the Mud Nuns. She leaves receipts. Level 5 Tabaxi Trickery Cleric with a PDF sheet."
+character: "Sister Garra"
+portrait: "assets/characters/sister-garra.webp"
+---
 # Sister Garra
 
 ![Sister Garra](assets/sister-garra.png){ width="300" }

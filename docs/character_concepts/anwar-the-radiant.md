@@ -1,3 +1,9 @@
+---
+title: "Anwar the Radiant | Human Mercy Monk for D&D 5e"
+description: "Anwar dances, officiates ceremonies and tells people exactly what they owe each other. Level 5 Human Mercy Monk with a PDF sheet."
+character: "Anwar the Radiant"
+portrait: "assets/characters/anwar-the-radiant.webp"
+---
 # Anwar the Radiant
 
 ![Anwar the Radiant](assets/anwar-the-radiant.png){ width="300" }

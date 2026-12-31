@@ -1,3 +1,9 @@
+---
+title: "Basil Tenebrian | Shifter Bladesinger Wizard for D&D 5e"
+description: "The brother who taught Basil to take pride in his tail has put his seal on the order for his execution. Level 5 Shifter Bladesinger Wizard with a PDF sheet."
+character: "Basil Tenebrian"
+portrait: "assets/characters/basil-tenebrian.webp"
+---
 # Basil Tenebrian
 
 ![Basil Tenebrian](assets/basil-tenebrian.png){ width="300" }

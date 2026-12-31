@@ -1,3 +1,9 @@
+---
+title: "Sergeant Bink | Bugbear Rune Knight Fighter for D&D 5e"
+description: "A sheriff who sees patterns everywhere, talks to his corkboard and eats his own paperwork. Level 5 Bugbear Rune Knight Fighter with a PDF sheet."
+character: "Sergeant Bink"
+portrait: "assets/characters/sergeant-bink.webp"
+---
 # Sergeant Bink
 
 ![Sergeant Bink](assets/sergeant-bink.png){ width="300" }

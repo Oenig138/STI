@@ -1,3 +1,9 @@
+---
+title: "Donner | Harengon Battle Master Fighter for D&D 5e"
+description: "Donner sacrificed his apprentice to escape a Revenant. Keeping his new companions alive may be insurance or penance. Level 5 Harengon Battle Master Fighter with a PDF sheet."
+character: "Donner"
+portrait: "assets/characters/donner.webp"
+---
 # Donner
 
 ⚠️ *Content Warning: Body horror, survivor's guilt, sacrifice of innocents. Session Zero this character.*

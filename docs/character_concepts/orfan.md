@@ -1,3 +1,9 @@
+---
+title: "Orfan | Firbolg Draconic Sorcerer for D&D 5e"
+description: "An archaeologist dismissed by the academy has acquired draconic powers through dubious fieldwork. Level 5 Firbolg Draconic Sorcerer with a PDF sheet."
+character: "Orfan"
+portrait: "assets/characters/orfan.webp"
+---
 # Orfan
 
 ![Orfan](assets/orfan.png){ width="300" }

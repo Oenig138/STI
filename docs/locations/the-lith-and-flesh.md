@@ -1,3 +1,7 @@
+---
+title: "Lith & Flesh | D&D Magic Shop and NPC"
+description: "A luxury boutique selling altered petrified creatures. Drop this D&D location into an urban campaign for satire, body horror and a remarkably persistent NPC."
+---
 # Lith & Flesh: Exotic Furnishings for the Discerning Noble
 
 ![The Lith & Flesh](../assets/lith-and-flesh.png){ width="600" }
