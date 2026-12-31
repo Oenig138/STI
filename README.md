@@ -16,7 +16,7 @@ You can play Agnes. You can also have her knock on the party’s door at four in
 [<img src="docs/assets/characters/donner.webp" width="30%" alt="Donner, harengon Battle Master">](https://oenig138.github.io/STI/character_concepts/donner/)
 [<img src="docs/assets/characters/yawp-cumuluni.webp" width="30%" alt="Yawp Cumuluni, goliath bard">](https://oenig138.github.io/STI/character_concepts/yawp-cumuluni/)
 
-[**Donner**](https://oenig138.github.io/STI/character_concepts/donner/) is a camp cook who sacrificed his apprentice to escape a Revenant. He takes excellent care of his new companions. He’d like to think he knows why.
+[**Donner**](https://oenig138.github.io/STI/character_concepts/donner/) is a camp cook who sacrificed his apprentice to escape a Revenant. It’s still after him. He’ll have your boots mended by morning. He noticed you were favouring your left foot.
 
 [**Yawp Cumuluni**](https://oenig138.github.io/STI/character_concepts/yawp-cumuluni/) is a goliath bard raised in silence. She plays the bagpipes in thunderstorms. Her ambition is to climb the highest mountain in the world and make the heavens echo her back.
 
