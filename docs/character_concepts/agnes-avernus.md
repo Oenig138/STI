@@ -140,6 +140,8 @@ portrait: "assets/characters/agnes-avernus.webp"
 
     *"Can I eat your goodberry? I already had mine and I'm having the munchies. Or... I guess, the munchies have me."*
 
+    *"Right, everyone, listen up. I'll distract the guard. You wait till we're out of sight, then you walk calmly across that bridge like you own it. No scurrying, no skulking. Once you're across, give it another mile, then find the meadow and wait for me. I'll catch up."*
+
     *"Nah, you'll need that money once you're safe. Just find a jackdaw and be kind to it for me. That's plenty."*
 
     *"You need me to take the dog shift again? I didn't sleep at all last night... Ah fuck, okay. Sure. You look tired."*
