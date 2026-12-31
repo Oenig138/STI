@@ -6,7 +6,7 @@
 
 > *"You're still not too old for me to tell you to finish your kale like a good boy. I made plum tea for dessert. Clean your mug first, you filthy ape."*
 
-**A camp cook who spent ten years watching heroes die for glory, then sacrificed his own apprentice to escape the thing that killed them. Now he keeps new companions alive with grim stories and good stew, and can't tell anymore if it's care or just making sure someone's around to throw behind him when the Revenant catches up.**
+**A gruff, unlucky Harengon camp cook turned Battle Master. He sacrificed his apprentice to escape an ancient hunger spirit and has been running from both his deed and the approaching Revenant ever since. Keeping a party around and keeping them alive may be his insurance, or a penance he never consciously chose.**
 
 ---
 
@@ -23,7 +23,7 @@
     
     * Gruff and blunt, with an endless supply of war stories from his decade as a servant to doomed adventuring parties—most of which end with someone dying stupidly. 
     * Obsessively frugal; will mend a torn hem mid-conversation and gets genuinely angry when the party leaves usable salvage behind. 
-    * Cooks hardy, nutritious meals and insists everyone eat properly, though whether this is care or something colder is an open question. 
+    * Cooks hearty meals and insists everyone eat properly. Knows who skipped breakfast.
     * Currently dodging two revenants: the ancient Lizardfolk spirit that wants his flesh, and a younger sister who wants her brother back. He can't decide which reunion frightens him more.
     
     **Backstory (Short Form)**
@@ -32,8 +32,8 @@
     
     **Playing Donner**
     
-    * **Combat:** Tactical bruiser who controls the battlefield through positioning and preparation. Protects allies not out of sentiment but because dead companions slow you down.
-    * **Roleplay:** Speaks in dark humor and grim practicality. Low Charisma means he's bad at lying about what he is—the cynicism is right on the surface. But he keeps doing kind things anyway, and refuses to explain why.
+    * **Combat:** Tactical bruiser who controls the battlefield through positioning and preparation. Ask him why he went back for you and he'll tell you how much longer it takes to carry a corpse.
+    * **Roleplay:** Gives practical advice in the form of grisly anecdotes. If someone thanks him for mending their boots, he'll want to know how long they thought they could get away with walking like that.
     * **Party Synergy:** The reluctant dad who feeds you, criticizes your footwork, and keeps you alive despite his worldview that everyone's ultimately on their own.
 
 ---
@@ -58,7 +58,7 @@
     
     Donner is Lawful Evil, but not in any way that involves cruelty or master plans. He simply believes the world is predatory and acts accordingly: keep your head down, think ahead, mind your own business, and don't sacrifice others unless you're desperate. That's what passes for decency in his world.
 	
-    What Donner doesn't recognize is how poorly his philosophy maps to his behavior. He spends hours each day cooking meals, mending gear, keeping watch for the party. He'd call this "basic upkeep". If you asked him why, he'd shrug: "Because someone's got to, and these dumb fucks would make a mess of it." To him, that upkeep doesn't register as generosity, that's just labor. The party may see him more clearly than he sees himself: a man who insists he's a selfish bastard while actively keeping everyone alive and fed. His self-image is a cursed Harengon who brings misfortune wherever he goes. 
+    Donner spends hours each day cooking meals, mending gear and keeping watch for the party. He calls it "basic upkeep". If you asked him why, he'd shrug. "Because someone's got to, and these dumb fucks would make a mess of it." He spent ten years working off the debt he owed Gilliam for saving his life. He has no idea how much work he owes Glein.
 	
 	Spilling his stew or scraping leftovers in the bushes earns you a thwap with the ladle: Waste not, want not. He scrapes every pot clean, mends clothes mid-conversation, and gets genuinely angry when the party leaves usable salvage behind, because *someone made that*. Letting things spoil is obscene to him.
 	
@@ -96,7 +96,9 @@
 	
     *"You think you've seen death? You haven't. Not like this. The Revenant doesn't strike you down. It... takes you apart. Slow. Starts at the belly, keeps you alive for the worst of it. Pulls you open like a doll splitting at the seams, stuffing splatting on the ground. Tongue like a rope... sliding inside the chest cavity, pulling until it's slurping your insides like a bowl of goddamn noodles. And you don't die quick. In the end there's nothing left of you but a wet slab of meat, too raw to even scream. I watched it. I let it happen. Gave it my assistant, so it wouldn't take me. Judge me all you want, but that's how I got away. That's why I'm still breathing. One day, it'll be me. And I'll know exactly what's coming. Gods... Glein... He was just a boy."*
     
-	This reframes every moment of gruff caretaking with the party. When Donner bullies someone into eating their vegetables, when he patches a wound with irritated competence, there's now a ghost of a question underneath: is this care, or is is just husbandry? Is he keeping the party healthy and alive because they mean something to him, or because surrounding himself with people might mean he gets another chance to survive, feeding the Revenant someone else? Donner probably doesn't know the answer himself anymore. The assistant certainly didn't know, right up until the moment he learned.
+	On bad nights, Donner has a word for what he does for the party. Husbandry. Feed them well, keep them healthy, make sure there's someone else within reach when the Revenant catches up. He remembers how fond he was of Glein, too.
+
+	Glein was learning to cook from him. Sometimes, when one of the others comes over to help with supper, Donner finds himself explaining things the way he used to.
 	
 ---
 
