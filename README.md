@@ -6,6 +6,10 @@
 >
 > — [Agnes Avernus](https://oenig138.github.io/STI/character_concepts/agnes-avernus/), tiefling Wildfire Druid
 
+> “I think I like grapes. I used to, but I had a different tongue then. Or was that me? You know what, you look hungry. Keep them.”
+>
+> — [Tormin Remus](https://oenig138.github.io/STI/character_concepts/tormin-remus/), changeling Warlock
+
 Agnes knows the back roads from the years she spent travelling with her foster father, an itinerant preacher. She was his favourite sermon illustration. These days she uses the same roads to smuggle refugees.
 
 You can play Agnes. You can also have her knock on the party’s door at four in the morning. Or you could just steal the bit about the preacher.
@@ -18,7 +22,9 @@ You can play Agnes. You can also have her knock on the party’s door at four in
 
 [**Donner**](https://oenig138.github.io/STI/character_concepts/donner/) is a camp cook who sacrificed his apprentice to escape a Revenant. It’s still after him. He’ll have your boots mended by morning. He noticed you were favouring your left foot.
 
-[**Yawp Cumuluni**](https://oenig138.github.io/STI/character_concepts/yawp-cumuluni/) is a goliath bard raised in silence. She plays the bagpipes in thunderstorms. Her ambition is to climb the highest mountain in the world and make the heavens echo her back.
+[**Yawp Cumuluni**](https://oenig138.github.io/STI/character_concepts/yawp-cumuluni/) is a goliath bard raised in silence. She plays the bagpipes in thunderstorms.
+
+> “Oh honey, your voice can shatter glass? That’s cute. Mine kills wildlife.”
 
 ## At the table
 
