@@ -4,7 +4,7 @@
 
 > *"Another run? I just came back, and everything I own smells! How many, ten? Ah, fuck, fine then. This once. Any kids?"*
 
-**A religiously scarred Wildfire Druid who does smuggling runs through hidden roads. Warm, urban, sober, and trying not to think about the night she may have ignited the very fire that still brings refugees to her doorstep.**
+**An urban Wildfire Druid with a filthy mouth, a soft spot for strays and constant munchies. Unfortunately, she can't say 'no', and now smuggles refugees along the same roads she travelled as a child, when her foster father was a wandering preacher and she was his favourite sermon illustration.**
 
 ---
 

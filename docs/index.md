@@ -25,7 +25,7 @@
        alt="Agnes Avernus, Tiefling Wildfire Druid" loading="lazy">
   <span class="name" id="name-agnes-avernus">Agnes Avernus</span>
   <figcaption id="cap-agnes-avernus">
-    Tiefling Wildfire Druid smuggling refugees through hidden roads, treating cities as wild ecosystems and pigeons as colleagues. Warm-bodied, sober, and trying not to think about whether the holy war filling her doorstep with strays traces back to a fire she set as a grieving teen.
+    An urban Wildfire Druid with a filthy mouth, a soft spot for strays and constant munchies. Unfortunately, she can't say 'no', and now smuggles refugees along the same roads she travelled as a child, when her foster father was a wandering preacher and she was his favourite sermon illustration.
   </figcaption>
   <a href="character_concepts/agnes-avernus" aria-labelledby="name-agnes-avernus cap-agnes-avernus"></a>
 </figure>
