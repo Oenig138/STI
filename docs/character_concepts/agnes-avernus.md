@@ -39,6 +39,7 @@ portrait: "assets/characters/agnes-avernus.webp"
 
     * **Combat:** Prefers to never be seen at all, but if seen, she prefers to be remembered. Flips between stealth and overwhelming fiery force in a heartbeat.
     * **Roleplay:** Easy physical warmth, blunt mouth, soft eye for the weak. Hates arguing. If you insist on having it out with her, she'll probably let you have the last word and go do what she was going to do anyway. Flirts and talks dirty the way other people make small talk. Will eat anything anyone offers her, and most things they don't.
+    * **Tracking:** Agnes can follow a fire through a row of tenements. Ask the DM for a Wisdom (Survival) check to trace its path or work out where it's headed next.
     * **Party Synergy:** Stealth machine and fiery Striker. With Stealth Expertise, Survival Proficiency, Thieves' Tools, Pass without Trace, Darkness and Fog Cloud, she's here to get the party from A to B in every scenario imaginable.
 
 ---
@@ -49,7 +50,7 @@ portrait: "assets/characters/agnes-avernus.webp"
 
     Agnes's earliest memories are the road, Halek Tollander, and Trevor.
 
-    Tollander was an itinerant preacher of the old school: stern, spartan, possessed of a faith that drove him to walk the roads between towns with a shifting retinue of the marginal and the penitent, preaching grace through unlikely vessels. Tiefling children were his particular calling. He saw in them proof of his theology, that the divine worked most clearly through those least deserving of grace. When he found Agnes, he took the toddler in to prove a point. She was never neglected, and treated with patience and care, but never with love.
+    Tollander was an itinerant preacher of the old school: stern, spartan, possessed of a faith that drove him to walk the roads between towns with a shifting retinue of the marginal and the penitent, preaching grace through unlikely vessels. Tiefling children were his particular calling. He saw in them proof of his theology, that the divine worked most clearly through those least deserving of grace. When he found Agnes, he took the toddler in to prove a point. He was patient with her and took good care of her. Whether he loved her is a question on which Agnes and Trevor have never quite agreed.
 
     Trevor came a year later. Swept up from a different town, different story, same logic. They decided to be siblings, in the way children decide things.
 
@@ -111,6 +112,18 @@ portrait: "assets/characters/agnes-avernus.webp"
 
     Agnes has seen a lot for her age and doesn't snap easily. But she still remembers the continual allure of her childhood, of setting the stage and everyone on it ablaze. Once her patience is up, she's not above more primal approaches to problem solving.
 
+    **The Fires of the City**
+
+    Agnes wants to learn to blow glass. Specifically, she wants to make a set of six wineglasses so fine you can see the seams in the table through the foot of each one. She's made a perfectly serviceable little vase, which was going to be the first of the six until the stem went. She's put down a deposit on a winter's tuition at the glassworks and twice had to ask if they'd mind awfully keeping it for another year.
+
+    The glassblower is one of a growing number of people Agnes consults on matters of druidic interest. She spent eleven evenings on the rounds with a municipal lamplighter who could tell her, to within a street or two, where the wind would change on its way up from the docks. She's been trying to get Brenn to come along for an evening. There's a stretch by the fish market where you can watch a whole row of flames bow to one another in succession.
+
+    She's a good tracker and can follow a fire through a building much as she'd follow a fox through a henhouse. A kitchen goes up, the family gets out, the neighbours get a bucket line going. Agnes is halfway down the street banging on doors. She's seen where the joists run and there's smoke coming up between the floorboards of a house three doors down.
+
+    What she'd dearly love to get her hands on are the old fires. The bakers in the tanners' district reckon they've kept theirs going for four hundred years, through three occupations and a plague. When the old bakehouse came down, somebody carried a pan of live coals across the street to the new one. Agnes wants to know how far afield the fire has travelled over the years. She's been asking around about the old custom of sending a daughter off on her wedding day with a covered pot of embers from the family hearth.
+
+    So far she's traced it to a laundry, two private homes and a rather good pie shop.
+
     **Smooch the Pooch**
     
     Agnes's Wildfire Spirit manifests as a terrier mutt. Small, scrappy, slightly singed around the ears, with a tongue that lolls out of a mouth that glows faintly orange when it pants. It begs. It rolls over. It tries to curl up on people's laps and leaves scorch marks on their trousers. Agnes calls it Smooch, and treats it exactly the way she treats every other stray that follows her home. The Circle has opinions about this. The Wildfire Spirit is supposed to embody a primal cycle of destruction and renewal so the forest can breathe. It is emphatically *not* supposed to do tricks for jerky. 
@@ -137,7 +150,9 @@ portrait: "assets/characters/agnes-avernus.webp"
 
     *"Nah, don't bother with that crazy zealot, he's just flapping lips and stirring air. Half the street preachers who rant about burning tieflings would rather fuck one. Why else do you think they're so obsessed with us? But maybe it's holy when *they* do it?"*
 
-    *"Is it rude to say 'I could eat a horse' if you're smuggling a centaur? I'd read it as a compliment."*
+    *"You fancy the lad? He's got pretty hands. Bet he's never done a day's labour in his life. Fancy's a question livin' in your body, love. You know just where to find the answer. So why're you here talking to me? I might move on him first if you don't hurry. I'll give you... to the bottom of this teacup. Get on with it! Muster!"*
+
+    *"Four hundred years. Think about that. Someone had to get up every morning, even when the whole street was dying, and see to that fire. I'd give a lot to know what a flame remembers."*
 
     *"I'm not picking sides, right? Don't know even the basics about war, but it's funny how it keeps showing up at my door with kids' faces and no coats. So I help. Is that 'politics' to you? To me, fire is fire. It spreads, it eats. Anybody thinks they control it, they're lying to themselves. No matter who set it, somebody's gotta treat the burns."*
 
@@ -148,6 +163,12 @@ portrait: "assets/characters/agnes-avernus.webp"
     **Trevor:** Little brother by decision, not blood. Today he's guild-connected, careful, and almost certainly smarter than she is, though she keeps noticing he doesn't seem happier for it. He always was the quiet, observant one who killed a room with a well-delivered one-liner. These days he doesn't even drop those. She only notices them as glints in his eyes. Agnes considers him her last and most faithful fallback. After all, she'd do anything for him, so it must go both ways. 
 
     It does, mostly. Trevor will warn her, advise her, help when the cost is manageable. But he has never once put himself at real risk on her behalf. He has also never refused her outright, so Agnes has never had reason to start keeping count.
+
+    The yellow bows on her horns drive him mad.
+
+    *"Why do you keep those? Don't you remember why he tied those to you?"*
+
+    *"I do. But I fancy the way they frame my face, if that's okay with you, Trev?"*
 
     **Brenn of the Wildfire Circle:** She fed Agnes at the fire her very first, vulnerable night in the woods, and has been telling her she's getting it all wrong ever since: "You can't fix the world!" Brenn is older, broad-shouldered, slow-spoken, and profoundly clear-eyed about what happens when a single druid activist, no matter how gifted, goes up against the world. She doesn't moralize when she watches Agnes come back from another run, smelling of smoke and somebody else's perfume, hands still shaking from whatever happened in the last alley. Brenn knows some fires just need to be allowed to burn all the way out for something new to grow. Their argument never resolves. Agnes goes back to the city. Brenn keeps the tea kettle on.
 
