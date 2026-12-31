@@ -145,7 +145,7 @@
        alt="Donner, harengon Battle Master" loading="lazy">
   <span class="name" id="name-donner">Donner</span>
   <figcaption id="cap-donner">
-    Sacrificed his apprentice to escape the Revenant that killed the rest. Keeps new companions alive with grim stories and good stew — and can't tell anymore if it's care or just keeping someone around to throw when it catches up.
+    A gruff, unlucky Harengon camp cook turned Battle Master. He sacrificed his apprentice to escape an ancient hunger spirit and has been running from both his deed and the approaching Revenant ever since. Keeping a party around and keeping them alive may be his insurance, or a penance he never consciously chose.
   </figcaption>
   <a href="character_concepts/donner" aria-labelledby="name-donner cap-donner"></a>
 </figure>
