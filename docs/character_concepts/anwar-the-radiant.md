@@ -109,6 +109,8 @@ portrait: "assets/characters/anwar-the-radiant.webp"
 
     Give her a chipped saucer, a little water and a few cut flowers and she'll be happily occupied for the better part of an hour. She'll turn a stem between two fingers until she's found the angle at which it wants to lean, trim it, then sit back on her heels and consider the space she's left between it and its neighbour. She's particularly fond of a flower just heavy enough to bow its head under its own weight. If a petal falls while she's working, she'll often move the whole arrangement a little to accommodate it where it fell.
 
+    ![Anwar crouches at floor level to adjust a saucer of flowers beside a fallen red petal](assets/anwar-the-radiant-the-fallen-petal.webp "The Fallen Petal"){ width="768" }
+
     Her funeral rites are spare and honest, and she always brings a flower. Those who've seen her lay one beside the cheek of the deceased may find it a little unsettling to watch her take exactly the same care over the flowers in a bride's hair.
 
     ### All That Energy Must Go Somewhere
@@ -116,6 +118,8 @@ portrait: "assets/characters/anwar-the-radiant.webp"
     Anwar's hands are like the end of the tail of a cat, never fully still. She adjusts the prayer streamers on her sleeves, traces calligraphy in the air, rolls small objects across her knuckles, taps rhythms on surfaces, feels textures, rearranges objects at random. She has accidentally pickpocketed people, and had to return the items with a composure she did not entirely feel. She constantly misplaces her calligraphy brush, more often than not placing it behind her ear or improvising it into a hair bun without even realising it.
 
     She is acutely aware of this nervous habit, and she does not enjoy it. It embarrasses her: evidence she hasn't yet found discipline and self-mastery. But in combat, the same quality becomes something else entirely: her hand moves to block at angles that seem impossible, her kicks describe arcs that arrive from unexpected directions. 
+
+    ![Anwar climbs headfirst down a bridge brace to meet a frog’s gaze while one passing companion glances down](assets/anwar-the-radiant-just-tuesday.webp "Just Tuesday"){ width="768" }
 
     ## The Prayer Streamers
 
