@@ -142,6 +142,15 @@ description: "Free level 5 D&D 5e characters with printable PDF sheets, portrait
 </figure>
 
 <figure class="character-card">
+  <img src="assets/characters/gallidan-rizen.webp"
+       alt="Gallidan Rizen, Centaur Paladin of the Ancients" loading="lazy">
+  <a class="name" id="name-gallidan-rizen" href="character_concepts/gallidan-rizen/">Gallidan Rizen</a>
+  <figcaption id="cap-gallidan-rizen">
+    The Green Knight has spent centuries travelling the Green Roads, settling disputes between mortals and the Fey. He's seventeen, has a terrible sweet tooth and would very much like to find the man who murdered him.
+  </figcaption>
+</figure>
+
+<figure class="character-card">
   <img src="assets/characters/geldok-iron-tusk.webp"
        alt="Geldok Iron Tusk, orc cleric" loading="lazy">
   <a class="name" id="name-geldok-iron-tusk" href="character_concepts/geldok-iron-tusk/">Geldok Iron Tusk</a>
