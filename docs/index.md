@@ -44,10 +44,10 @@ description: "Free level 5 D&D 5e characters with printable PDF sheets, portrait
 
 <figure class="character-card">
   <img src="assets/characters/anwar-the-radiant.webp"
-       alt="Anwar the Radiant, Variant Human Monk (Warrior of Mercy)" loading="lazy">
+       alt="Anwar the Radiant, Human Monk (Warrior of Mercy)" loading="lazy">
   <a class="name" id="name-anwar" href="character_concepts/anwar-the-radiant/">Anwar the Radiant</a>
   <figcaption id="cap-anwar">
-    A travelling, dancing Monk of Mercy who gently scare-berates the smallfolk into accountability and carries the trauma of famine through beauty, dignity and goat milk.
+    A barefoot warrior-mystic who officiates weddings, organises disgruntled villagers and has strong opinions about what you owe your neighbours, and yourself.
   </figcaption>
 </figure>
 
